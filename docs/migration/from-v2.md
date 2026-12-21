@@ -2147,4 +2147,4 @@ In each row of the tables above. Every token of a kind is on its own page: [Colo
 
 ### Who do I ask?
 
-[An issue on this repository](https://github.com/finnonemo/rhea/issues). It is public: leave out product plans, customer data and screenshots of unreleased work.
+[An issue on `finnonemo/rhea`](https://github.com/finnonemo/rhea/issues). It is public: leave out product plans, customer data and screenshots of unreleased work.
