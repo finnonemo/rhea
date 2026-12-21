@@ -1,6 +1,6 @@
 # Colors
 
-How to use v3's colour tokens in a product. Values: [Theme tokens](../tokens/theme.md).
+How to use v3's colour tokens in a product. Values: [Theme tokens](tokens/theme.md).
 
 ## Which token
 
@@ -59,7 +59,7 @@ A CSS variable takes the last part of the token's path when that says its group,
 }
 ```
 
-`[data-theme]` is an example: use the switch your product has. The [migration guides](../migration/README.md) list the name of every token.
+`[data-theme]` is an example: use the switch your product has. The [migration guides](../getting-started/migrating/README.md) list the name of every token.
 
 ## Contrast
 

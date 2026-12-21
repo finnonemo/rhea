@@ -7,4 +7,4 @@ Moving a product to v3, one guide per starting point. Each has every v3 token wi
 | v2, the `(v2) Components / Core` library | [Migrating from v2](from-v2.md) |
 | v1 | [Migrating from v1](from-v1.md), straight to v3 |
 
-The tables are generated from the [tokens](../tokens/README.md).
+The tables are generated from the [tokens](../../foundations/tokens/README.md).

@@ -1,6 +1,6 @@
 # Typography
 
-How to use v3's text styles in a product. Every size, at each Dynamic Type level: [Typography tokens](../tokens/typography.md).
+How to use v3's text styles in a product. Every size, at each Dynamic Type level: [Typography tokens](tokens/typography.md).
 
 ## Text styles
 

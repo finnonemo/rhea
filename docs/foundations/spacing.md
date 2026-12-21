@@ -1,6 +1,6 @@
-# Spacing, sizing and radius
+# Spacing
 
-How to use v3's scales in a product. Values: [Scale & Layout tokens](../tokens/scale.md).
+How to use v3's scales in a product. Values: [Scale & Layout tokens](tokens/scale.md).
 
 ## Spacing
 

@@ -1,6 +1,6 @@
 # Migrating from v2
 
-The guide for a product team moving from v2 (the `(v2) Components / Core` library) to v3 (`(v3) Components / Core`). The token tables are generated from the [tokens](../tokens/README.md).
+The guide for a product team moving from v2 (the `(v2) Components / Core` library) to v3 (`(v3) Components / Core`). The token tables are generated from the [tokens](../../foundations/tokens/README.md).
 
 ## Overview
 
@@ -65,7 +65,7 @@ The v3 token is the Figma variable's path (`Text/text-primary`). The **CSS varia
 
 ## Primitives
 
-All values: [Color tokens](../tokens/color.md).
+All values: [Color tokens](../../foundations/tokens/color.md).
 
 Create these first: a Theme token aliases a Primitive and never holds a colour itself, so `--text-primary` is `var(--black-85a)`, not a hex. A product still binds the Theme token. Listed are the steps a Theme or a chart token uses; the palette has more.
 
@@ -347,7 +347,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 
 ## Color
 
-All values: [Theme tokens](../tokens/theme.md).
+All values: [Theme tokens](../../foundations/tokens/theme.md).
 
 **Aliases** is what the token points to in Light / Dark, and the next column the colour that gives. Set the alias in code, not the colour.
 
@@ -542,7 +542,7 @@ All values: [Theme tokens](../tokens/theme.md).
 
 ## Button, Tag, Banner and Notification
 
-All values: [Theme tokens](../tokens/theme.md).
+All values: [Theme tokens](../../foundations/tokens/theme.md).
 
 Theme tokens one component uses. Take them when you build that component in code; nothing else binds them, with one exception.
 
@@ -848,7 +848,7 @@ v2 had no Banner tokens, and gave a tag's icon a colour of its own; in v3 the ic
 
 ## Typography
 
-All values: [Typography tokens](../tokens/typography.md).
+All values: [Typography tokens](../../foundations/tokens/typography.md).
 
 v3 has a second, looser line height for long text, such as an article or terms: the `Leading` mode `Loose`. The table gives `Standard`, the one to use everywhere else; the Loose values are on the page linked above.
 
@@ -877,7 +877,7 @@ v2's values are the text styles of (v2) Foundations / Typography. Figma writes f
 
 ## Spacing, Sizing and Radius
 
-All values: [Scale & Layout tokens](../tokens/scale.md).
+All values: [Scale & Layout tokens](../../foundations/tokens/scale.md).
 
 | v3 token | CSS variable | v2 token | Status | Value | Note |
 |---|---|---|---|---|---|
@@ -918,7 +918,7 @@ All values: [Scale & Layout tokens](../tokens/scale.md).
 
 ## Breakpoint and Layout
 
-All values: [Scale & Layout tokens](../tokens/scale.md).
+All values: [Scale & Layout tokens](../../foundations/tokens/scale.md).
 
 A frame binds `Layout/*`. Its mode is the layout (Simple, Detailed, Content, Immersive, Multi-column), and it reads that layout's `Breakpoint/*` value at the current width. In code, put the `Breakpoint/*` values in media queries; a CSS variable can't be used in the query itself.
 
@@ -1080,7 +1080,7 @@ v2 had four widths and v3 has seven, so a media query moves even where a token's
 
 ## Chart
 
-All values: [Chart tokens](../tokens/chart.md).
+All values: [Chart tokens](../../foundations/tokens/chart.md).
 
 `Chart/*` and `Mutual fund/*` read Light / Dark. `Categorical/*`, `Diverging/*` and `Monochromatic/*` read Option 1 / Option 2 and so on, in Light; where one takes a `chart-line-*` colour, its Dark is that token's Dark.
 
@@ -2088,8 +2088,8 @@ These v3 collections have no rows:
 | Components (Core and Charts) | A component's own sizes and paddings. They come with the component's spec |
 | Theme: `Figma`, `Mode`, `Transparent` | Helpers for drawing in Figma |
 | Safe area, Presentation, Platform, iOS UI Kit | Modes a Figma frame is set to. In code the device or the system gives the value |
-| Type Primitives, Type Scale, Type Dynamic, Type Emphasis, Leading, Letter Spacing, Font Family, Font Weight, Language | What a text style is made of. Use the text style; the values are on [Typography tokens](../tokens/typography.md) |
-| Primitives no Theme or chart token uses | Nothing to migrate to. All of them are on [Color tokens](../tokens/color.md) |
+| Type Primitives, Type Scale, Type Dynamic, Type Emphasis, Leading, Letter Spacing, Font Family, Font Weight, Language | What a text style is made of. Use the text style; the values are on [Typography tokens](../../foundations/tokens/typography.md) |
+| Primitives no Theme or chart token uses | Nothing to migrate to. All of them are on [Color tokens](../../foundations/tokens/color.md) |
 
 And these v2 ones:
 
@@ -2143,7 +2143,7 @@ Every v3 Theme token, and the Chart and Mutual fund chart tokens, has a Dark val
 
 ### Where are the values?
 
-In each row of the tables above. Every token of a kind is on its own page: [Color](../tokens/color.md) (the Primitives palette), [Theme](../tokens/theme.md), [Typography](../tokens/typography.md), [Scale & Layout](../tokens/scale.md) and [Chart](../tokens/chart.md).
+In each row of the tables above. Every token of a kind is on its own page: [Color](../../foundations/tokens/color.md) (the Primitives palette), [Theme](../../foundations/tokens/theme.md), [Typography](../../foundations/tokens/typography.md), [Scale & Layout](../../foundations/tokens/scale.md) and [Chart](../../foundations/tokens/chart.md).
 
 ### Who do I ask?
 

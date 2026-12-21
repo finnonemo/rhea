@@ -10,4 +10,4 @@ Every v3 token and its value. The JSON files are exported from the Figma librari
 | [Scale & Layout](scale.md) | Spacing, Sizing, Radius, breakpoints | [`core/`](core) |
 | [Chart](chart.md) | Chart colours | [`charts/`](charts) |
 
-How to use them: [Colors](../guides/colors.md), [Typography](../guides/typography.md), [Spacing, sizing and radius](../guides/spacing.md).
+How to use them: [Colors](../colors.md), [Typography](../typography.md), [Spacing](../spacing.md).
