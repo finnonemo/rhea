@@ -1,0 +1,38 @@
+{
+  "none": {
+    "Safe area left": {
+      "value": 0,
+      "type": "number",
+      "prefix": "safe_area"
+    },
+    "Safe area right": {
+      "value": 0,
+      "type": "number",
+      "prefix": "safe_area"
+    }
+  },
+  "landscape": {
+    "Safe area left": {
+      "value": 62,
+      "type": "number",
+      "prefix": "safe_area"
+    },
+    "Safe area right": {
+      "value": 62,
+      "type": "number",
+      "prefix": "safe_area"
+    }
+  },
+  "duo_landscape": {
+    "Safe area left": {
+      "value": 16,
+      "type": "number",
+      "prefix": "safe_area"
+    },
+    "Safe area right": {
+      "value": 16,
+      "type": "number",
+      "prefix": "safe_area"
+    }
+  }
+}

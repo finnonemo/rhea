@@ -1,0 +1,56 @@
+{
+  "thai": {
+    "Font family": {
+      "value": "{Primary}",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Reading direction": {
+      "value": "Left to right",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Weight": {
+      "value": "String value",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Secondary font family": {
+      "value": "{Secondary}",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Numeric font family": {
+      "value": "{Numeric}",
+      "type": "fontFamily",
+      "prefix": "language"
+    }
+  },
+  "english": {
+    "Font family": {
+      "value": "{Primary}",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Reading direction": {
+      "value": "Left to right",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Weight": {
+      "value": "String value",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Secondary font family": {
+      "value": "{Secondary}",
+      "type": "fontFamily",
+      "prefix": "language"
+    },
+    "Numeric font family": {
+      "value": "{Numeric}",
+      "type": "fontFamily",
+      "prefix": "language"
+    }
+  }
+}

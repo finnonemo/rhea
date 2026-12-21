@@ -1,0 +1,2207 @@
+{
+  "large": {
+    "Large Title": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Large Title.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Large Title.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Large Title.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Large Title.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Large Title.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Large Title.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Large Title.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 1": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Title 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Title 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Title 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Title 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Title 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Title 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Title 1.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 2": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Title 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Title 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Title 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Title 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Title 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Title 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Title 2.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 3": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Title 3.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Title 3.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Title 3.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Title 3.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Title 3.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Title 3.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Title 3.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Headline": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Headline.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Headline.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Headline.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Headline.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Headline.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Headline.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Headline.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Body": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Body.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Body.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Body.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Body.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Body.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Body.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Body.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Callout": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Callout.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Callout.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Callout.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Callout.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Callout.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Callout.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Callout.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Subheadline": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Subheadline.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Subheadline.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Subheadline.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Subheadline.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Subheadline.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Subheadline.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Subheadline.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Footnote": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Footnote.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Footnote.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Footnote.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Footnote.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Footnote.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Footnote.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Footnote.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Caption 1": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Caption 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Caption 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Caption 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Caption 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Caption 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Caption 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Caption 1.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Caption 2": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Caption 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Caption 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Caption 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Caption 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Caption 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Caption 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.Large (Default).Caption 2.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 1": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Display 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Display 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Display 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Display 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Display 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Display 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 2": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Display 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Display 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Display 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Display 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Display 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Display 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 3": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Display 3.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Display 3.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Display 3.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Display 3.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Display 3.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Display 3.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Paragraph": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Paragraph.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Paragraph.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Paragraph.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Paragraph.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Paragraph.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Paragraph.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Quotation 1": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Quotation 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Quotation 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Quotation 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Quotation 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Quotation 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Quotation 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Quotation 2": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Quotation 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Quotation 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.Large (Default).Quotation 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.Large (Default).Quotation 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.Large (Default).Quotation 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.Large (Default).Quotation 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Icon": {
+      "2XSmall": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.2XSmall.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.2XSmall.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "XSmall": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.XSmall.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.XSmall.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Small": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.Small.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.Small.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Medium": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.Medium.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.Medium.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Large": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.Large.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.Large.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "XLarge": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "2XLarge": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.2XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.2XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "3XLarge": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.3XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.3XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "4XLarge": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.4XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.4XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "5XLarge": {
+        "Size": {
+          "value": "{Dynamic.Large (Default).Icon.5XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.Large (Default).Icon.5XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      }
+    },
+    "Code": {
+      "Size": {
+        "value": "{Dynamic.Large (Default).Code.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.Large (Default).Code.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    }
+  },
+  "xxxlarge": {
+    "Large Title": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Large Title.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Large Title.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Large Title.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Large Title.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Large Title.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Large Title.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Large Title.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 1": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Title 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Title 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Title 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Title 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Title 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Title 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Title 1.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 2": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Title 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Title 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Title 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Title 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Title 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Title 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Title 2.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 3": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Title 3.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Title 3.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Title 3.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Title 3.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Title 3.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Title 3.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Title 3.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Headline": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Headline.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Headline.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Headline.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Headline.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Headline.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Headline.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Headline.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Body": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Body.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Body.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Body.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Body.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Body.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Body.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Body.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Callout": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Callout.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Callout.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Callout.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Callout.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Callout.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Callout.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Callout.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Subheadline": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Subheadline.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Subheadline.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Subheadline.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Subheadline.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Subheadline.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Subheadline.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Subheadline.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Footnote": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Footnote.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Footnote.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Footnote.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Footnote.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Footnote.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Footnote.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Footnote.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Caption 1": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Caption 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Caption 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Caption 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Caption 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Caption 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Caption 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Caption 1.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Caption 2": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Caption 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Caption 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Caption 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Caption 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Caption 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Caption 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.xxxLarge.Caption 2.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 1": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Display 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Display 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Display 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Display 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Display 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Display 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 2": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Display 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Display 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Display 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Display 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Display 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Display 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 3": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Display 3.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Display 3.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Display 3.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Display 3.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Display 3.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Display 3.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Paragraph": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Paragraph.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Paragraph.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Paragraph.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Paragraph.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Paragraph.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Paragraph.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Quotation 1": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Quotation 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Quotation 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Quotation 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Quotation 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Quotation 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Quotation 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Quotation 2": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Quotation 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Quotation 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.xxxLarge.Quotation 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.xxxLarge.Quotation 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.xxxLarge.Quotation 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.xxxLarge.Quotation 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Icon": {
+      "2XSmall": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.2XSmall.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.2XSmall.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "XSmall": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.XSmall.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.XSmall.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Small": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.Small.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.Small.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Medium": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.Medium.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.Medium.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Large": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.Large.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.Large.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "XLarge": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "2XLarge": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.2XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.2XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "3XLarge": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.3XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.3XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "4XLarge": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.4XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.4XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "5XLarge": {
+        "Size": {
+          "value": "{Dynamic.xxxLarge.Icon.5XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.xxxLarge.Icon.5XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      }
+    },
+    "Code": {
+      "Size": {
+        "value": "{Dynamic.xxxLarge.Code.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.xxxLarge.Code.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    }
+  },
+  "ax3": {
+    "Large Title": {
+      "Size": {
+        "value": "{Dynamic.AX3.Large Title.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Large Title.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Large Title.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Large Title.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Large Title.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Large Title.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Large Title.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 1": {
+      "Size": {
+        "value": "{Dynamic.AX3.Title 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Title 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Title 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Title 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Title 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Title 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Title 1.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 2": {
+      "Size": {
+        "value": "{Dynamic.AX3.Title 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Title 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Title 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Title 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Title 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Title 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Title 2.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Title 3": {
+      "Size": {
+        "value": "{Dynamic.AX3.Title 3.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Title 3.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Title 3.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Title 3.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Title 3.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Title 3.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Title 3.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Headline": {
+      "Size": {
+        "value": "{Dynamic.AX3.Headline.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Headline.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Headline.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Headline.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Headline.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Headline.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Headline.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Body": {
+      "Size": {
+        "value": "{Dynamic.AX3.Body.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Body.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Body.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Body.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Body.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Body.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Body.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Callout": {
+      "Size": {
+        "value": "{Dynamic.AX3.Callout.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Callout.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Callout.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Callout.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Callout.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Callout.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Callout.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Subheadline": {
+      "Size": {
+        "value": "{Dynamic.AX3.Subheadline.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Subheadline.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Subheadline.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Subheadline.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Subheadline.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Subheadline.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Subheadline.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Footnote": {
+      "Size": {
+        "value": "{Dynamic.AX3.Footnote.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Footnote.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Footnote.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Footnote.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Footnote.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Footnote.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Footnote.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Caption 1": {
+      "Size": {
+        "value": "{Dynamic.AX3.Caption 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Caption 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Caption 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Caption 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Caption 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Caption 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Caption 1.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Caption 2": {
+      "Size": {
+        "value": "{Dynamic.AX3.Caption 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Caption 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Caption 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Caption 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Caption 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Caption 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height loose": {
+        "value": "{Dynamic.AX3.Caption 2.Line height loose}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 1": {
+      "Size": {
+        "value": "{Dynamic.AX3.Display 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Display 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Display 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Display 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Display 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Display 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 2": {
+      "Size": {
+        "value": "{Dynamic.AX3.Display 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Display 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Display 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Display 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Display 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Display 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Display 3": {
+      "Size": {
+        "value": "{Dynamic.AX3.Display 3.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Display 3.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Display 3.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Display 3.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Display 3.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Display 3.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Paragraph": {
+      "Size": {
+        "value": "{Dynamic.AX3.Paragraph.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Paragraph.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Paragraph.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Paragraph.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Paragraph.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Paragraph.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Quotation 1": {
+      "Size": {
+        "value": "{Dynamic.AX3.Quotation 1.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Quotation 1.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Quotation 1.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Quotation 1.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Quotation 1.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Quotation 1.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Quotation 2": {
+      "Size": {
+        "value": "{Dynamic.AX3.Quotation 2.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Quotation 2.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Letter spacing": {
+        "value": "{Dynamic.AX3.Quotation 2.Letter spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Weight": {
+        "value": "{Dynamic.AX3.Quotation 2.Weight}",
+        "type": "fontFamily",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph spacing": {
+        "value": "{Dynamic.AX3.Quotation 2.Paragraph spacing}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Paragraph indent": {
+        "value": "{Dynamic.AX3.Quotation 2.Paragraph indent}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    },
+    "Icon": {
+      "2XSmall": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.2XSmall.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.2XSmall.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "XSmall": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.XSmall.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.XSmall.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Small": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.Small.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.Small.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Medium": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.Medium.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.Medium.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "Large": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.Large.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.Large.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "XLarge": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "2XLarge": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.2XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.2XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "3XLarge": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.3XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.3XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "4XLarge": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.4XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.4XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      },
+      "5XLarge": {
+        "Size": {
+          "value": "{Dynamic.AX3.Icon.5XLarge.Size}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        },
+        "Line height": {
+          "value": "{Dynamic.AX3.Icon.5XLarge.Line height}",
+          "type": "number",
+          "prefix": "type_dynamic"
+        }
+      }
+    },
+    "Code": {
+      "Size": {
+        "value": "{Dynamic.AX3.Code.Size}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      },
+      "Line height": {
+        "value": "{Dynamic.AX3.Code.Line height}",
+        "type": "number",
+        "prefix": "type_dynamic"
+      }
+    }
+  }
+}

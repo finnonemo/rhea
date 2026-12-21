@@ -1,0 +1,36 @@
+{
+  "full_screen": {
+    "Window inset top": {
+      "value": 0,
+      "type": "number",
+      "prefix": "presentation"
+    },
+    "Sidebar inset": {
+      "value": 0,
+      "type": "number",
+      "prefix": "presentation"
+    },
+    "Sidebar radius": {
+      "value": 0,
+      "type": "number",
+      "prefix": "presentation"
+    }
+  },
+  "window": {
+    "Window inset top": {
+      "value": 10,
+      "type": "number",
+      "prefix": "presentation"
+    },
+    "Sidebar inset": {
+      "value": 8,
+      "type": "number",
+      "prefix": "presentation"
+    },
+    "Sidebar radius": {
+      "value": 34,
+      "type": "number",
+      "prefix": "presentation"
+    }
+  }
+}

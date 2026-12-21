@@ -1,0 +1,52 @@
+{
+  "control-xsmall": {
+    "value": 28,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "control-small": {
+    "value": 36,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "control-medium": {
+    "value": 48,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "control-large": {
+    "value": 56,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "control-xlarge": {
+    "value": 64,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "hit-target": {
+    "value": 48,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "stroke-default": {
+    "value": 1,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "stroke-selected": {
+    "value": 2,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "stroke-field": {
+    "value": 3,
+    "type": "number",
+    "prefix": "sizing"
+  },
+  "focus-ring": {
+    "value": 2,
+    "type": "number",
+    "prefix": "sizing"
+  }
+}

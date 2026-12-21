@@ -1,0 +1,36 @@
+{
+  "detailed": {
+    "Primary": {
+      "value": "{Font families.Finnomena Trek}",
+      "type": "fontFamily",
+      "prefix": "font_family"
+    },
+    "Secondary": {
+      "value": "{Font families.Finnomena Trek}",
+      "type": "fontFamily",
+      "prefix": "font_family"
+    },
+    "Numeric": {
+      "value": "{Font families.Finnomena Trek}",
+      "type": "fontFamily",
+      "prefix": "font_family"
+    }
+  },
+  "article": {
+    "Primary": {
+      "value": "{Font families.Finnomena Trek}",
+      "type": "fontFamily",
+      "prefix": "font_family"
+    },
+    "Secondary": {
+      "value": "{Font families.IBM Plex Sans Thai Looped}",
+      "type": "fontFamily",
+      "prefix": "font_family"
+    },
+    "Numeric": {
+      "value": "{Font families.IBM Plex Sans Thai Looped}",
+      "type": "fontFamily",
+      "prefix": "font_family"
+    }
+  }
+}

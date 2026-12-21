@@ -1,0 +1,160 @@
+{
+  "standard": {
+    "Large Title": {
+      "Line height": {
+        "value": "{Large Title.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Title 1": {
+      "Line height": {
+        "value": "{Title 1.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Title 2": {
+      "Line height": {
+        "value": "{Title 2.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Title 3": {
+      "Line height": {
+        "value": "{Title 3.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Headline": {
+      "Line height": {
+        "value": "{Headline.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Body": {
+      "Line height": {
+        "value": "{Body.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Callout": {
+      "Line height": {
+        "value": "{Callout.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Subheadline": {
+      "Line height": {
+        "value": "{Subheadline.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Footnote": {
+      "Line height": {
+        "value": "{Footnote.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Caption 1": {
+      "Line height": {
+        "value": "{Caption 1.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Caption 2": {
+      "Line height": {
+        "value": "{Caption 2.Line height}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    }
+  },
+  "loose": {
+    "Large Title": {
+      "Line height": {
+        "value": "{Large Title.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Title 1": {
+      "Line height": {
+        "value": "{Title 1.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Title 2": {
+      "Line height": {
+        "value": "{Title 2.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Title 3": {
+      "Line height": {
+        "value": "{Title 3.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Headline": {
+      "Line height": {
+        "value": "{Headline.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Body": {
+      "Line height": {
+        "value": "{Body.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Callout": {
+      "Line height": {
+        "value": "{Callout.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Subheadline": {
+      "Line height": {
+        "value": "{Subheadline.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Footnote": {
+      "Line height": {
+        "value": "{Footnote.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Caption 1": {
+      "Line height": {
+        "value": "{Caption 1.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    },
+    "Caption 2": {
+      "Line height": {
+        "value": "{Caption 2.Line height loose}",
+        "type": "number",
+        "prefix": "leading"
+      }
+    }
+  }
+}

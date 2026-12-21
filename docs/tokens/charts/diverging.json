@@ -1,0 +1,166 @@
+{
+  "option_1": {
+    "10": {
+      "value": "{Blue.45}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "11": {
+      "value": "{Blue.85}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "12": {
+      "value": "{Blue.125}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "13": {
+      "value": "{Blue.135}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "14": {
+      "value": "{Blue.150}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "15": {
+      "value": "{Blue.160}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "16": {
+      "value": "{Blue.175}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "01": {
+      "value": "{Red.160}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "02": {
+      "value": "{Red.140}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "03": {
+      "value": "{Red.125}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "04": {
+      "value": "{Red.85}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "05": {
+      "value": "{Red.60}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "06": {
+      "value": "{Red.35}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "07": {
+      "value": "{Red.20}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "08": {
+      "value": "{Red.8}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "09": {
+      "value": "{Blue.15}",
+      "type": "color",
+      "prefix": "diverging"
+    }
+  },
+  "option_2": {
+    "10": {
+      "value": "{Teal.40}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "11": {
+      "value": "{Teal.75}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "12": {
+      "value": "{Teal.105}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "13": {
+      "value": "{Teal.120}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "14": {
+      "value": "{Teal.140}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "15": {
+      "value": "{Teal.155}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "16": {
+      "value": "{Teal.170}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "01": {
+      "value": "{Violet.135}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "02": {
+      "value": "{Violet.105}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "03": {
+      "value": "{Violet.90}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "04": {
+      "value": "{Violet.75}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "05": {
+      "value": "{Violet.55}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "06": {
+      "value": "{Violet.35}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "07": {
+      "value": "{Violet.20}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "08": {
+      "value": "{Violet.8}",
+      "type": "color",
+      "prefix": "diverging"
+    },
+    "09": {
+      "value": "{Teal.15}",
+      "type": "color",
+      "prefix": "diverging"
+    }
+  }
+}

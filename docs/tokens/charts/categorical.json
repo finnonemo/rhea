@@ -1,0 +1,797 @@
+{
+  "option_1": {
+    "Full": {
+      "10": {
+        "value": "{chart-line-10}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "11": {
+        "value": "{Teal.120}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "12": {
+        "value": "{Navy.95}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "13": {
+        "value": "{Orange.145}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "14": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "01": {
+        "value": "{chart-line-01}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{chart-line-02}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{chart-line-03}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{chart-line-04}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{chart-line-05}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "06": {
+        "value": "{chart-line-06}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "07": {
+        "value": "{chart-line-07}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "08": {
+        "value": "{chart-line-08}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "09": {
+        "value": "{chart-line-09}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "1-color group": {
+      "01": {
+        "value": "{Violet.105}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "2-color group": {
+      "01": {
+        "value": "{Violet.105}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Teal.120}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "3-color group": {
+      "01": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Teal.155}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Magenta.145}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "4-color group": {
+      "01": {
+        "value": "{Magenta.145}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Red.85}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Red.170}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "5-color group": {
+      "01": {
+        "value": "{Violet.105}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Blue.135}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Teal.155}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{Magenta.145}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{Red.170}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    }
+  },
+  "option_2": {
+    "Full": {
+      "10": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "11": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "12": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "13": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "14": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "06": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "07": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "08": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "09": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "1-color group": {
+      "01": {
+        "value": "{Indigo.130}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "2-color group": {
+      "01": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Red.170}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "3-color group": {
+      "01": {
+        "value": "{Magenta.145}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Red.85}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Red.170}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "4-color group": {
+      "01": {
+        "value": "{Violet.105}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Navy.95}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Teal.120}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{Magenta.90}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "5-color group": {
+      "01": {
+        "value": "{Indigo.130}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Teal.120}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Magenta.145}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{Red.170}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    }
+  },
+  "option_3": {
+    "Full": {
+      "10": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "11": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "12": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "13": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "14": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "06": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "07": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "08": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "09": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "1-color group": {
+      "01": {
+        "value": "{Teal.155}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "2-color group": {
+      "01": {
+        "value": "{Magenta.145}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Red.170}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "3-color group": {
+      "01": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Teal.155}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Indigo.130}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "4-color group": {
+      "01": {
+        "value": "{Teal.120}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Indigo.130}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{Magenta.145}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "5-color group": {
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    }
+  },
+  "option_4": {
+    "Full": {
+      "10": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "11": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "12": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "13": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "14": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "06": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "07": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "08": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "09": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "1-color group": {
+      "01": {
+        "value": "{Blue.135}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "2-color group": {
+      "01": {
+        "value": "{Blue.135}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Teal.155}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "3-color group": {
+      "01": {
+        "value": "{Magenta.90}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Blue.135}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Violet.105}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "4-color group": {
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "5-color group": {
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    }
+  },
+  "option_5": {
+    "Full": {
+      "10": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "11": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "12": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "13": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "14": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "06": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "07": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "08": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "09": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "1-color group": {
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "2-color group": {
+      "01": {
+        "value": "{Teal.120}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Indigo.130}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "3-color group": {
+      "01": {
+        "value": "{Navy.95}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{Violet.105}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{Teal.120}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "4-color group": {
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    },
+    "5-color group": {
+      "01": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "02": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "03": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "04": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      },
+      "05": {
+        "value": "{White.100}",
+        "type": "color",
+        "prefix": "categorical"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "01": {
+    "value": "{Red.125}",
+    "type": "color",
+    "prefix": "alert"
+  },
+  "02": {
+    "value": "{Orange.80}",
+    "type": "color",
+    "prefix": "alert"
+  },
+  "03": {
+    "value": "{Yellow.130}",
+    "type": "color",
+    "prefix": "alert"
+  },
+  "04": {
+    "value": "{Green.145}",
+    "type": "color",
+    "prefix": "alert"
+  }
+}

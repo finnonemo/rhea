@@ -1,0 +1,210 @@
+{
+  "option_1": {
+    "10": {
+      "value": "{Indigo.170}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "01": {
+      "value": "{Indigo.5}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "02": {
+      "value": "{Indigo.15}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "03": {
+      "value": "{Indigo.25}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "04": {
+      "value": "{Indigo.40}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "05": {
+      "value": "{Indigo.60}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "06": {
+      "value": "{Indigo.75}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "07": {
+      "value": "{Indigo.90}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "08": {
+      "value": "{Indigo.130}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "09": {
+      "value": "{Indigo.150}",
+      "type": "color",
+      "prefix": "monochromatic"
+    }
+  },
+  "option_2": {
+    "10": {
+      "value": "{Violet.175}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "01": {
+      "value": "{Violet.8}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "02": {
+      "value": "{Violet.20}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "03": {
+      "value": "{Violet.35}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "04": {
+      "value": "{Violet.55}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "05": {
+      "value": "{Violet.75}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "06": {
+      "value": "{Violet.90}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "07": {
+      "value": "{Violet.105}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "08": {
+      "value": "{Violet.135}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "09": {
+      "value": "{Violet.155}",
+      "type": "color",
+      "prefix": "monochromatic"
+    }
+  },
+  "option_3": {
+    "10": {
+      "value": "{Blue.190}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "01": {
+      "value": "{Blue.15}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "02": {
+      "value": "{Blue.45}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "03": {
+      "value": "{Blue.85}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "04": {
+      "value": "{Blue.125}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "05": {
+      "value": "{Blue.135}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "06": {
+      "value": "{Blue.150}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "07": {
+      "value": "{Blue.160}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "08": {
+      "value": "{Blue.175}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "09": {
+      "value": "{Blue.180}",
+      "type": "color",
+      "prefix": "monochromatic"
+    }
+  },
+  "option_4": {
+    "10": {
+      "value": "{Teal.185}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "01": {
+      "value": "{Teal.15}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "02": {
+      "value": "{Teal.40}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "03": {
+      "value": "{Teal.75}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "04": {
+      "value": "{Teal.105}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "05": {
+      "value": "{Teal.120}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "06": {
+      "value": "{Teal.140}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "07": {
+      "value": "{Teal.155}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "08": {
+      "value": "{Teal.170}",
+      "type": "color",
+      "prefix": "monochromatic"
+    },
+    "09": {
+      "value": "{Teal.180}",
+      "type": "color",
+      "prefix": "monochromatic"
+    }
+  }
+}
