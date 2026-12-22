@@ -1,0 +1,70 @@
+{
+  "light": {
+    "payout": {
+      "01": {
+        "value": "{Indigo.25}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "02": {
+        "value": "{Indigo.40}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "03": {
+        "value": "{Indigo.60}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "04": {
+        "value": "{Indigo.85}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "05": {
+        "value": "{Indigo.130}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "none": {
+        "value": "{Navy.8}",
+        "type": "color",
+        "prefix": "dividend"
+      }
+    }
+  },
+  "dark": {
+    "payout": {
+      "01": {
+        "value": "{Indigo.10}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "02": {
+        "value": "{Indigo.25}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "03": {
+        "value": "{Indigo.40}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "04": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "05": {
+        "value": "{Indigo.70}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "none": {
+        "value": "{Grey.80}",
+        "type": "color",
+        "prefix": "dividend"
+      }
+    }
+  }
+}

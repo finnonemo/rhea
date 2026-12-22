@@ -2,7 +2,7 @@
 
 <!-- generated: never edited by hand -->
 
-The `(v3) Extensions / Charts` library's colour tokens. Chart and Mutual fund have Light and Dark; Categorical, Diverging, Monochromatic and Alert have Carbon's Option modes.
+The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and Dividend have Light and Dark; Categorical, Diverging, Monochromatic and Alert have Carbon's Option modes.
 
 ## Chart
 
@@ -63,6 +63,17 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart and Mutual fund ha
 | `reits/03` | `Blue/150` | `Blue/130` |
 | `reits/04` | `Blue/140` | `Blue/100` |
 | `reits/05` | `Blue/135` | `Blue/50` |
+
+## Dividend
+
+| Token | light | dark |
+|---|---|---|
+| `payout/01` | `Indigo/25` | `Indigo/10` |
+| `payout/02` | `Indigo/40` | `Indigo/25` |
+| `payout/03` | `Indigo/60` | `Indigo/40` |
+| `payout/04` | `Indigo/85` | `Indigo/55` |
+| `payout/05` | `Indigo/130` | `Indigo/70` |
+| `payout/none` | `Navy/8` | `Grey/80` |
 
 ## Categorical
 

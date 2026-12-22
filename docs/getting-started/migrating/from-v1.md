@@ -47,7 +47,7 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 933 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 939 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|
@@ -57,8 +57,8 @@ Every product-facing v3 token, one row each, with its value. **NEW** is a token 
 | Typography | 18 | 0 | 8 | 0 | 1 | 9 |
 | Spacing, Sizing and Radius | 34 | 0 | 0 | 0 | 0 | 34 |
 | Breakpoint and Layout | 137 | 0 | 0 | 0 | 0 | 137 |
-| Chart | 109 | 2 | 1 | 0 | 0 | 106 |
-| **All** | 1053 | 32 | 49 | 27 | 12 | 933 |
+| Chart | 115 | 2 | 1 | 0 | 0 | 112 |
+| **All** | 1059 | 32 | 49 | 27 | 12 | 939 |
 
 ### Names in code
 
@@ -1086,7 +1086,7 @@ v1 has no breakpoints on record.
 
 All values: [Chart tokens](../../foundations/tokens/chart.md).
 
-`Chart/*` and `Mutual fund/*` read Light / Dark. `Categorical/*`, `Diverging/*` and `Monochromatic/*` read Option 1 / Option 2 and so on, in Light; where one takes a `chart-line-*` colour, its Dark is that token's Dark.
+`Chart/*`, `Mutual fund/*` and `Dividend/*` read Light / Dark. `Categorical/*`, `Diverging/*` and `Monochromatic/*` read Option 1 / Option 2 and so on, in Light; where one takes a `chart-line-*` colour, its Dark is that token's Dark.
 
 | v3 token | CSS variable | v1 token | Status | Aliases | Value per mode | Note |
 |---|---|---|---|---|---|---|
@@ -1140,6 +1140,12 @@ All values: [Chart tokens](../../foundations/tokens/chart.md).
 | `Mutual fund/reits/03` | `--mutual-fund-reits-03` | – | **NEW** | `Blue/150 / Blue/130` | `#007aa8 / #00aaeb` |  |
 | `Mutual fund/reits/04` | `--mutual-fund-reits-04` | – | **NEW** | `Blue/140 / Blue/100` | `#0092c9 / #50cfff` |  |
 | `Mutual fund/reits/05` | `--mutual-fund-reits-05` | – | **NEW** | `Blue/135 / Blue/50` | `#009eda / #a8e7ff` |  |
+| `Dividend/payout/01` | `--dividend-payout-01` | – | **NEW** | `Indigo/25 / Indigo/10` | `#c5c5f9 / #e8e8fd` |  |
+| `Dividend/payout/02` | `--dividend-payout-02` | – | **NEW** | `Indigo/40 / Indigo/25` | `#a3a2f5 / #c5c5f9` |  |
+| `Dividend/payout/03` | `--dividend-payout-03` | – | **NEW** | `Indigo/60 / Indigo/40` | `#7474f1 / #a3a2f5` |  |
+| `Dividend/payout/04` | `--dividend-payout-04` | – | **NEW** | `Indigo/85 / Indigo/55` | `#3b3aeb / #807ff2` |  |
+| `Dividend/payout/05` | `--dividend-payout-05` | – | **NEW** | `Indigo/130 / Indigo/70` | `#1110a2 / #5d5dee` |  |
+| `Dividend/payout/none` | `--dividend-payout-none` | – | **NEW** | `Navy/8 / Grey/80` | `#ebecee / #333333` |  |
 | `Categorical/1-color group/01` | `--categorical-1-color-group-01` | – | **NEW** | `Violet/105 / Indigo/130 / Teal/155 / Blue/135 / White/100` | `#643ebe / #1110a2 / #1d5a4b / #009eda / #ffffff` |  |
 | `Categorical/2-color group/01` | `--categorical-2-color-group-01` | – | **NEW** | `Violet/105 / Indigo/55 / Magenta/145 / Blue/135 / Teal/120` | `#643ebe / #807ff2 / #9d0651 / #009eda / #34a085` |  |
 | `Categorical/2-color group/02` | `--categorical-2-color-group-02` | – | **NEW** | `Teal/120 / Red/170 / Red/170 / Teal/155 / Indigo/130` | `#34a085 / #560303 / #560303 / #1d5a4b / #1110a2` |  |
