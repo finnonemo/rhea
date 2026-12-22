@@ -33,6 +33,11 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 | `chart-other` | `Navy/50` | `Grey/40` |
 | `chart-positive` | `Green/135` | `Green/115` |
 | `chart-positive-area` | `Green/15A` | `Green/25A` |
+| `chart-tax-saving-ltf` | `Navy/100` | `Navy/65` |
+| `chart-tax-saving-rmf` | `Purple/115` | `Purple/100` |
+| `chart-tax-saving-ssf` | `Blue/135` | `Blue/100` |
+| `chart-tax-saving-thaiesg` | `Green/130` | `Green/100` |
+| `chart-tax-saving-thaiesgx` | `Green/155` | `Green/130` |
 
 ## Mutual fund
 

@@ -47,18 +47,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 939 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 940 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|
 | Primitives | 273 | 0 | 0 | 0 | 0 | 273 |
-| Color | 186 | 16 | 36 | 27 | 11 | 96 |
+| Color | 186 | 16 | 40 | 27 | 7 | 96 |
 | Button, Tag, Banner and Notification | 296 | 14 | 4 | 0 | 0 | 278 |
 | Typography | 18 | 0 | 8 | 0 | 1 | 9 |
 | Spacing, Sizing and Radius | 34 | 0 | 0 | 0 | 0 | 34 |
 | Breakpoint and Layout | 137 | 0 | 0 | 0 | 0 | 137 |
-| Chart | 115 | 2 | 1 | 0 | 0 | 112 |
-| **All** | 1059 | 32 | 49 | 27 | 12 | 939 |
+| Chart | 120 | 4 | 3 | 0 | 0 | 113 |
+| **All** | 1064 | 34 | 55 | 27 | 8 | 940 |
 
 ### Names in code
 
@@ -522,10 +522,10 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Domain/Mutual fund/balanced` | `--domain-mutual-fund-balanced` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
 | `Domain/Mutual fund/reits` | `--domain-mutual-fund-reits` | – | **NEW** | `Blue/135 / Blue/100` | `#009eda / #50cfff` |  |
 | `Domain/Mutual fund/commodities` | `--domain-mutual-fund-commodities` | – | **NEW** | `Yellow/120 / Yellow/100` | `#e7f007 / #f2f93c` |  |
-| `Domain/Tax saving/ssf` | `--domain-tax-saving-ssf` | `element-ssf`, `chart-tax-saving-ssf` | **MERGED** | `Blue/135 / Blue/100` | `#009eda / #50cfff` | v2 dropped v1's tax-saving colours; v3 brings them back as a Domain set. |
-| `Domain/Tax saving/rmf` | `--domain-tax-saving-rmf` | `element-rmf`, `chart-tax-saving-rmf` | **MERGED** | `Purple/115 / Purple/100` | `#9337aa / #aa46c3` |  |
-| `Domain/Tax saving/thaiesg` | `--domain-tax-saving-thaiesg` | `element-tesg`, `chart-tax-saving-tesg` | **MERGED** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
-| `Domain/Tax saving/thaiesgx` | `--domain-tax-saving-thaiesgx` | `element-tesgx`, `chart-tax-saving-tesgx` | **MERGED** | `Green/135 / Green/110` | `#009646 / #00d060` |  |
+| `Domain/Tax saving/ssf` | `--domain-tax-saving-ssf` | `element-ssf` | **UPDATED** | `Blue/135 / Blue/100` | `#009eda / #50cfff` | v2 dropped v1's tax-saving colours; v3 brings them back as a Domain set. |
+| `Domain/Tax saving/rmf` | `--domain-tax-saving-rmf` | `element-rmf` | **UPDATED** | `Purple/115 / Purple/100` | `#9337aa / #aa46c3` |  |
+| `Domain/Tax saving/thaiesg` | `--domain-tax-saving-thaiesg` | `element-tesg` | **UPDATED** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
+| `Domain/Tax saving/thaiesgx` | `--domain-tax-saving-thaiesgx` | `element-tesgx` | **UPDATED** | `Green/135 / Green/110` | `#009646 / #00d060` |  |
 | `Domain/Tax saving/ltf` | `--domain-tax-saving-ltf` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
 | `Risk/Suitability/suitability-01` | `--suitability-01` | – | **NEW** | `Green/130 / Green/130` | `#00a24b / #00a24b` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Suitability/suitability-02` | `--suitability-02` | – | **NEW** | `Green/100 / Green/100` | `#00e76b / #00e76b` | A risk gauge or mark fill, always shown with the level's number or name. |
@@ -1115,6 +1115,11 @@ All values: [Chart tokens](../../foundations/tokens/chart.md).
 | `Chart/chart-other` | `--chart-other` | `chart-miscellaneous` | **UPDATED** | `Navy/50 / Grey/40` | `#808b95 / #999999` |  |
 | `Chart/chart-positive` | `--chart-positive` | – | **NEW** | `Green/135 / Green/115` | `#009646 / #00c45b` |  |
 | `Chart/chart-positive-area` | `--chart-positive-area` | – | **NEW** | `Green/15A / Green/25A` | `#00e76b26 / #00e76b40` |  |
+| `Chart/chart-tax-saving-ltf` | `--chart-tax-saving-ltf` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
+| `Chart/chart-tax-saving-rmf` | `--chart-tax-saving-rmf` | `chart-tax-saving-rmf` | **NO CHANGE** | `Purple/115 / Purple/100` | `#9337aa / #aa46c3` |  |
+| `Chart/chart-tax-saving-ssf` | `--chart-tax-saving-ssf` | `chart-tax-saving-ssf` | **NO CHANGE** | `Blue/135 / Blue/100` | `#009eda / #50cfff` |  |
+| `Chart/chart-tax-saving-thaiesg` | `--chart-tax-saving-thaiesg` | `chart-tax-saving-tesg` | **UPDATED** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
+| `Chart/chart-tax-saving-thaiesgx` | `--chart-tax-saving-thaiesgx` | `chart-tax-saving-tesgx` | **UPDATED** | `Green/155 / Green/130` | `#006830 / #00a24b` |  |
 | `Mutual fund/balanced/01` | `--mutual-fund-balanced-01` | – | **NEW** | `Navy/160 / Navy/65` | `#000911 / #5a6875` |  |
 | `Mutual fund/balanced/02` | `--mutual-fund-balanced-02` | – | **NEW** | `Navy/100 / Navy/60` | `#01172b / #677480` |  |
 | `Mutual fund/balanced/03` | `--mutual-fund-balanced-03` | – | **NEW** | `Navy/90 / Navy/25` | `#1a2e40 / #c0c5ca` |  |
@@ -1271,10 +1276,10 @@ Every v1 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `chart-empty` | `Chart/chart-empty` |  |
 | `chart-miscellaneous` | `Chart/chart-other` |  |
 | `chart-not-classified` | `Chart/chart-not-classified` |  |
-| `chart-tax-saving-rmf` | `Domain/Tax saving/rmf` |  |
-| `chart-tax-saving-ssf` | `Domain/Tax saving/ssf` |  |
-| `chart-tax-saving-tesg` | `Domain/Tax saving/thaiesg` |  |
-| `chart-tax-saving-tesgx` | `Domain/Tax saving/thaiesgx` |  |
+| `chart-tax-saving-rmf` | `Chart/chart-tax-saving-rmf` |  |
+| `chart-tax-saving-ssf` | `Chart/chart-tax-saving-ssf` |  |
+| `chart-tax-saving-tesg` | `Chart/chart-tax-saving-thaiesg` |  |
+| `chart-tax-saving-tesgx` | `Chart/chart-tax-saving-thaiesgx` |  |
 | `element-rmf` | `Domain/Tax saving/rmf` |  |
 | `element-ssf` | `Domain/Tax saving/ssf` |  |
 | `element-tesg` | `Domain/Tax saving/thaiesg` |  |

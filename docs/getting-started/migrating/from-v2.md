@@ -175,7 +175,7 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 426 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 431 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | VALUE CHANGED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|---|
@@ -185,8 +185,8 @@ Every product-facing v3 token, one row each, with its value. **NEW** is a token 
 | Typography | 18 | 0 | 16 | 0 | 0 | 1 | 1 |
 | Spacing, Sizing and Radius | 34 | 0 | 14 | 0 | 0 | 7 | 13 |
 | Breakpoint and Layout | 137 | 0 | 3 | 1 | 4 | 2 | 127 |
-| Chart | 115 | 0 | 35 | 0 | 0 | 0 | 80 |
-| **All** | 1059 | 12 | 476 | 60 | 4 | 81 | 426 |
+| Chart | 120 | 0 | 35 | 0 | 0 | 0 | 85 |
+| **All** | 1064 | 12 | 476 | 60 | 4 | 81 | 431 |
 
 ### Names in code
 
@@ -1245,6 +1245,11 @@ v2's side is (v2) Extensions / Charts, which had Light only. Its asset class, se
 | `Chart/chart-other` | `--chart-other` | `Miscellaneous/miscellaneous` | **UPDATED** | `Navy/50 / Grey/40` | `#808b95 / #999999` | v2 was `#d9dcdf (Light only)`. Its value changed too. |
 | `Chart/chart-positive` | `--chart-positive` | `Performance/Positive/100` | **UPDATED** | `Green/135 / Green/115` | `#009646 / #00c45b` | v2 was `#00e76b (Light only)`. Its value changed too. |
 | `Chart/chart-positive-area` | `--chart-positive-area` | – | **NEW** | `Green/15A / Green/25A` | `#00e76b26 / #00e76b40` |  |
+| `Chart/chart-tax-saving-ltf` | `--chart-tax-saving-ltf` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
+| `Chart/chart-tax-saving-rmf` | `--chart-tax-saving-rmf` | – | **NEW** | `Purple/115 / Purple/100` | `#9337aa / #aa46c3` |  |
+| `Chart/chart-tax-saving-ssf` | `--chart-tax-saving-ssf` | – | **NEW** | `Blue/135 / Blue/100` | `#009eda / #50cfff` |  |
+| `Chart/chart-tax-saving-thaiesg` | `--chart-tax-saving-thaiesg` | – | **NEW** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
+| `Chart/chart-tax-saving-thaiesgx` | `--chart-tax-saving-thaiesgx` | – | **NEW** | `Green/155 / Green/130` | `#006830 / #00a24b` |  |
 | `Mutual fund/balanced/01` | `--mutual-fund-balanced-01` | – | **NEW** | `Navy/160 / Navy/65` | `#000911 / #5a6875` |  |
 | `Mutual fund/balanced/02` | `--mutual-fund-balanced-02` | – | **NEW** | `Navy/100 / Navy/60` | `#01172b / #677480` |  |
 | `Mutual fund/balanced/03` | `--mutual-fund-balanced-03` | – | **NEW** | `Navy/90 / Navy/25` | `#1a2e40 / #c0c5ca` |  |

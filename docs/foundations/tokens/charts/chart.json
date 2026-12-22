@@ -124,6 +124,31 @@
       "value": "{Navy.100}",
       "type": "color",
       "prefix": "chart"
+    },
+    "chart-tax-saving-ssf": {
+      "value": "{Blue.135}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-rmf": {
+      "value": "{Purple.115}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesg": {
+      "value": "{Green.130}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesgx": {
+      "value": "{Green.155}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-ltf": {
+      "value": "{Navy.100}",
+      "type": "color",
+      "prefix": "chart"
     }
   },
   "dark": {
@@ -249,6 +274,31 @@
     },
     "chart-median": {
       "value": "{White.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-ssf": {
+      "value": "{Blue.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-rmf": {
+      "value": "{Purple.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesg": {
+      "value": "{Green.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesgx": {
+      "value": "{Green.130}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-ltf": {
+      "value": "{Navy.65}",
       "type": "color",
       "prefix": "chart"
     }
