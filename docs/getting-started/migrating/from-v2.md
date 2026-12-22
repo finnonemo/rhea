@@ -33,7 +33,136 @@ A v2 token no v3 token takes is in **Removed v2 tokens**, with what to use inste
 
 ### Components
 
-Finnomena DS v3 has components in Figma, not a code package. A designer swaps the component in the Figma file; a developer updates the product's own component to the v3 spec, with the tokens below. These v3 components are already deprecated (🚫) and shouldn't be adopted:
+Finnomena DS v3 has components in Figma, not a code package. A designer swaps the component in the Figma file; a developer updates the product's own component to the v3 spec, with the tokens below.
+
+The tables below give the v3 component for each v2 component.
+
+- **None** means v3 has no component for it.
+- **NEEDS REVIEW** means no v3 rule settles it: ask a designer before you swap.
+- v2 components marked 🚫 aren't listed, nor are parts used only inside another component, such as `Tab Item` or `PIN Slot`: they come with the component.
+- v2 names are spelled as they are in Figma (`Groupped`, `Intricsic`).
+- A size name can stay while its height changes, so compare heights, not names.
+
+#### Buttons and links
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Button, `Type=Text + Icon` | Button | `Style` splits into `Hierarchy` (Primary, Secondary, Tertiary) and `Type` (Default, Brand, Danger). Size `Default` is `Medium`, `Expressive` is `Medium (Expressive)`; the other heights keep their names. New: `State=Focus`, and an `iOS` axis for the glass look. |
+| Button, `Shape=Rect` | Button | New work takes the pill. `Rect button` stays only for v3 screens that already use it. |
+| Button, `Size=Text` | None | **NEEDS REVIEW**: v3 has no 24 px button. The nearest are Link and Button `Hierarchy=Tertiary`, `Size=XSmall` (28). |
+| Button, `Type=Icon` | Icon button | Its own component. `Rect`, `Expressive` and `Text` are gone, and so is a Tertiary Danger; `XLarge` (64) is new. |
+| Links | Link | `Style=Secondary` is gone: use Highlight or Primary. The icon sits after the label, not before it. `Large` is new. |
+| Button Dock - iPhone (Compact), - XR, - iPad (Regular) | Button dock | Three components become one. `Layout` picks the arrangement: Stacked, Two, Three, One, or Split for iPad. The checkbox goes in the accessory. |
+
+#### Fields and selection
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Text Field | Text field | The Description line is gone: use the helper text. New states include Success, Warning, Read-only, Loading and Skeleton. |
+| Number Field - Baht, - Unit, - Percent | Text field | Three components become Text field with `Unit` on; the unit is Baht, Units or Percent. |
+| Amount Field (v1), (v2), (v3), Text Field (v3) | Amount field | For the one large amount a screen is for; an amount in a form is a Text field with `Unit`. `Size` becomes `Text style` (Display 1, Large Title, Title 1). `Suggested` and the clear button are gone. Text Field (v3) is this field holding a word, such as "ทั้งหมด", in place of a number. |
+| Amount Suggestion Item | Button or Selection tag | Under an Amount field, small Secondary Buttons. Use Selection tags where the picked amount must show as selected. |
+| OTP Field, PIN Code (v2) | PIN code | One component: a cell shows a digit for an OTP and a dot for a PIN. `Length` is 6 or 4. One size (48) replaces three. |
+| Search Field | Search field | The Description line is gone. New: Loading, Skeleton and an `iOS` axis. |
+| Select | Select | The Description line is gone. The open list is not part of the component: place a Menu under the field. |
+| Date Picker | Date picker | The field and its calendar. `Type=Range` is new. For a typed date with no calendar, use Date field. |
+| Date Picker Calendar (web, iOS) | Date and time | One calendar for every platform: `Style` Inline or Compact, and `iOS` for the look. The separate month and year views are gone. |
+| Checkbox | Checkbox | One size replaces three. Read-only, Invalid and Warning are gone. `Type` (Full-bleed, Inset, Icon only) and `Alignment` are new. |
+| Radio | Radio | As Checkbox. `Selection=Checked` is now `Selected`. |
+| Checkbox (Groupped), Radio (Groupped) | None | No group component: stack Checkboxes or Radios on the page. The horizontal group is gone. |
+| Toggle | Toggle | `Size=Small` and `Style=Color` are gone. `Style=Toggle only`, `State=Pressed` and an `iOS` axis are new. |
+
+#### Tags
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Display Tag | Display tag | **Sizes are renamed, so `Large` in v2 is not `Large` in v3**: Extra Large → Large (40), Large → Medium (32), Medium → Small (24), Small → XSmall (20). `Style` is `Hierarchy`, `Gray` is `Light Grey`. `Hover` and `Clear` are gone: it can't be tapped. |
+| Selection Tag | Selection tag | The same renames as Display tag. `Selected` is a new axis. `Clear` is `Remove`. |
+| Display Icon Tag, Selection Icon Tag | None | **NEEDS REVIEW**: v3 tags always have a label. Use the tag with a leading icon and a short label, or an Icon button if it is an action. |
+| Rich Text | None | **NEEDS REVIEW**: the nearest is Display tag `Hierarchy=Tertiary`. |
+| AI Label, AI Label - Inline | None | Nothing replaces it in v3. |
+
+#### Messages
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Banner | In-line banner or Contextual banner | Pick by where the action sits: beside the message (In-line) or on its own line under it (Contextual). `Hierachy` High and Low become `Hierarchy` Primary and Secondary. The six statuses stay. |
+| System Banner | None | **NEEDS REVIEW**: v3 has no message for the whole app. The nearest is an In-line banner at the top of the screen, which is meant for one page's state. |
+| Snackbar | Snackbar | It sits at the top of the screen. `Style` splits into `Leading` (Icon, None, Loading) and `Status` (Info, Success, Warning, Error); Failure and Deleted are gone. |
+| Toast | Snackbar or In-line banner | One short message: Snackbar. A title with a paragraph: In-line banner, or Contextual banner when the action needs its own line. `Advise` is gone. |
+| Tooltip | Tooltip or Toggletip | Tooltip names an icon-only button or defines a term, on the web. `Type=Standard`, and any tip opened by a tap, is Toggletip. |
+| Empty State (v1), (v2) | Empty state | No HTTP code or type axis: set the artwork, title, description and button per case. Loading is a Skeleton, not an empty state. |
+
+#### Cards and tiles
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Message Card | Message card | For a campaign, a feature or an offer. **NEEDS REVIEW**: the v2 colours (Yellow, Navy, Gray) and `Hierachy` have no one-to-one `Style` (White, Light, Dark). |
+| Action Card with a status | Contextual banner | `Positive` is `Success` and `Negative` is `Error`; Warning, Info and the two Cautions keep their names. Use `Artwork=Icon`. |
+| Action Card, `Status` Default, Brand, Primary or Highlight | Tile | Not a v3 component: build it in the product from a Tile, with the icon, title, description and button. |
+| Investor Card | None | Not a v3 component. **NEEDS REVIEW**: build it in the product from a Tile. |
+| Tile, `Type=Default` | None | **NEEDS REVIEW**: v3 tiles are always tapped, so a tile that only shows content has no counterpart. |
+| Tile, `Type=Clickable` | Action tile | Tile is two components now; this one opens a place or starts an action. No Disabled state. |
+| Tile, `Type` Single-select, Multi-select or Toggle | Selection tile | The control is `Trailing content` Radio, Checkbox or Toggle, and `Selected` is an axis. No Disabled state. |
+| Payment Lists | List item control | Not a v3 component: rows with a Radio, and the bank mark as the leading artwork. |
+| Balance Link - Error | None | **NEEDS REVIEW**: v3 has no retry link for a balance that failed to load. |
+| Payment Tiles | List item control | Not a v3 component: v3 shows bank accounts and cards as rows, not tiles. |
+
+#### Lists and tables
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Tables: Left / Title, Right / Label + Icon, Right / Detail, Right / Date and Time, Left / Date and Time, Right / Recurring Date, Right / Bank Account | List item or Table | v2 paired cells into a row by hand. In v3 the row is the component: a List item for one term and its detail, a Table for columns. |
+| Tables: Right / Value, Right / Value + Percent | Value | One component. `Class` becomes `Text style`: Label is Body and Footnote stays. **NEEDS REVIEW**: Caption has no counterpart. `Change` is None, Positive, Negative or Zero, `Unit` is Baht, Units or Percent, and `--` is `State=Empty`. |
+| Tables: Left / Value | Value | **NEEDS REVIEW**: Value is the nearest, at `Text style` Title 1 or Large Title; the label and description sit outside it. |
+| Header / Portfolio Value Item | None | Not a v3 component. **NEEDS REVIEW**: build it in the product from Values. |
+| Menu, with its Menu List Item, Search Item and Header Item | Menu | The three sizes are gone, and Destructive is `Danger`. No results is an Empty state inside the menu. |
+| Header Item above a list | Section heading | `Size` Large, Medium and Small become `Hierarchy` Primary, Secondary and Tertiary. |
+| Separator | Divider | It fills its container; `Inset=Start` starts it 16 in. |
+| Dash-line | None | **NEEDS REVIEW**: v3 has no dashed divider. |
+
+#### Sheets and dialogs
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Dialog | Alert | For a short question with two or three answers. Artwork, a logo, a close button or longer content goes in a Sheet. |
+| Sheets - iPhone, Sheets (v2), Sheets - Web (v2) Compact | Sheet - iPhone | `iOS=False` is the Android and web look. Artwork goes in the content. |
+| Sheets - iPad, Sheets - Web (v2) Regular | Sheet - iPad | Centred over the dimming. Page Sheet and Form Sheet are one component. |
+| Sheet Header Item | Toolbar - Top | Comes inside the Sheet, as its header. |
+| Sheet Action Item | Button dock | A sheet's footer. For a short list of choices, use an Action Sheet. |
+| Modal Action Item | Alert | An Alert has its own buttons. |
+| Dimming Overlay | Sheet | Sheet brings its own dimming. Elsewhere, use the `overlay` token. |
+
+#### Navigation
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Navigation Bar - iPhone, - iOS 26 | Toolbar - Top | `iOS=True`. |
+| App Bar - Android, - XR | Toolbar - Top | `iOS=False`, for Android and the web. |
+| Navigation Bar - iPad (Regular), (Compact) | Toolbar - Top - iPad | **NEEDS REVIEW**: whether Compact takes the iPad toolbar or Toolbar - Top. |
+| Controls - Leading, Controls - Trailing | Icon button group | Placed inside a toolbar. |
+| Header, Sub-header (web) | None | **NEEDS REVIEW**: v3 has no web site header. Sidebar is the web's app navigation. |
+| Tabs, Tabs - Intricsic Width, Tabs - XR | Tabs | One component: `Width` is Fixed or Intrinsic. The Warning and Danger tabs are gone: put the status in the content, or use a Badge. |
+| Breadcrumb | Breadcrumbs | `Compact` is gone. **NEEDS REVIEW**: the Overflow item for a long path isn't approved for products yet. |
+
+#### Progress and artwork
+
+| v2 | v3 | What changes |
+|---|---|---|
+| Progress Bar | Progress bar | The stepped bar is Progress steps, `Artwork=Bar`. Cancel and Refund are gone. |
+| Progress Circle | Progress circle | The sizes changed: v2 has 18, 24, 40 and 48; v3 has XSmall 15, Small 24, Medium 36, Large 48 and XLarge 64. `Mode=On Color` is gone. |
+| Progress Indicator (v1), (v2) | Progress steps | `Direction` is Vertical, Vertical reverse (v1's Z->A) or Horizontal. |
+| Avatar | Avatar | XSmall to XLarge keep their sizes (28 to 80). **NEEDS REVIEW**: XXLarge (116) falls between 2XLarge (96) and 3XLarge (128). |
+| Logo / Finnomena | None | Not in the component library: the logos are in `(v3) Foundations / Icons`, on the page `Brand marks / Finnomena`. |
+| Skeleton / Artwork, / Label, / Caption | None | Use the component's own `State=Skeleton`. |
+
+#### New in v3
+
+These have no v2 component: Accordion, Badge, File upload, Narrow action tile, Pagination, Password field, Popover, Segmented control, Sidebar, Slider, Sliding button, Stepper, Tab Bar, Text area, and the charts.
+
+#### Deprecated in v3
+
+These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 | Deprecated | Use instead |
 |---|---|

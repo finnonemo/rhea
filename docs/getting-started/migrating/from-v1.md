@@ -30,7 +30,11 @@ VALUE CHANGED isn't used here, since v1 has no values on record. A v1 token no v
 
 ### Components
 
-Finnomena DS v3 has components in Figma, not a code package. A designer swaps the component in the Figma file; a developer updates the product's own component to the v3 spec, with the tokens below. These v3 components are already deprecated (🚫) and shouldn't be adopted:
+Finnomena DS v3 has components in Figma, not a code package. A designer swaps the component in the Figma file; a developer updates the product's own component to the v3 spec, with the tokens below.
+
+This guide doesn't list v1 components. If yours has the same name in v2, the [v2 component tables](from-v2.md#components) give its v3 component.
+
+These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 | Deprecated | Use instead |
 |---|---|
