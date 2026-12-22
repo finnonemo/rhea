@@ -143,7 +143,7 @@ The tables below give the v3 component for each v2 component.
 | Controls - Leading, Controls - Trailing | Icon button group | Placed inside a toolbar. |
 | Header, Sub-header (web) | None | **NEEDS REVIEW**: v3 has no web site header. Sidebar is the web's app navigation. |
 | Tabs, Tabs - Intricsic Width, Tabs - XR | Tabs | One component: `Width` is Fixed or Intrinsic. The Warning and Danger tabs are gone: put the status in the content, or use a Badge. |
-| Breadcrumb | Breadcrumbs | `Compact` is gone. **NEEDS REVIEW**: the Overflow item for a long path isn't approved for products yet. |
+| Breadcrumb | Breadcrumbs | `Compact` is gone. A path that doesn't fit collapses into the Overflow item (`⋯`), which opens a Menu with the hidden links. |
 
 #### Progress and artwork
 
