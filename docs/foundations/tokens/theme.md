@@ -2,7 +2,7 @@
 
 <!-- generated: never edited by hand -->
 
-The `Theme` collection's tokens, 481 in 19 groups, with each mode's alias and the colour it resolves to. Tag, Banner, Button, Notification are one component's each. Figma's own helpers are left out.
+The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and the colour it resolves to. Tag, Banner, Button, Notification are one component's each. Figma's own helpers are left out.
 
 ## Text
 
@@ -126,6 +126,7 @@ The `Theme` collection's tokens, 481 in 19 groups, with each mode's alias and th
 | `support-caution-major-border` | `Navy/8` (#ebecee) | `Light Grey/15A` (#a6bfcc26) |
 | `notification-caution-minor-background` | `Navy/3` (#f7f8f9) | `Light Grey/8A` (#a6bfcc14) |
 | `support-caution-minor-border` | `Navy/3` (#f7f8f9) | `Light Grey/8A` (#a6bfcc14) |
+| `notification-undefined-background` | `Violet/5` (#f8f6fc) | `Purple/15A` (#aa46c326) |
 
 ## Link
 

@@ -383,6 +383,11 @@
         "value": "{Navy.3}",
         "type": "color",
         "prefix": "color"
+      },
+      "notification-undefined-background": {
+        "value": "{Violet.5}",
+        "type": "color",
+        "prefix": "color"
       }
     },
     "Link": {
@@ -3022,6 +3027,11 @@
       },
       "support-caution-minor-border": {
         "value": "{Light Grey.8A}",
+        "type": "color",
+        "prefix": "color"
+      },
+      "notification-undefined-background": {
+        "value": "{Purple.15A}",
         "type": "color",
         "prefix": "color"
       }

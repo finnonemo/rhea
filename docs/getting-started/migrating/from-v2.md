@@ -175,18 +175,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 419 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 420 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | VALUE CHANGED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|---|
-| Primitives | 271 | 0 | 164 | 0 | 0 | 10 | 97 |
+| Primitives | 273 | 0 | 166 | 0 | 0 | 10 | 97 |
 | Color | 186 | 9 | 57 | 44 | 0 | 30 | 46 |
-| Button, Tag, Banner and Notification | 295 | 3 | 185 | 15 | 0 | 31 | 61 |
+| Button, Tag, Banner and Notification | 296 | 3 | 185 | 15 | 0 | 31 | 62 |
 | Typography | 18 | 0 | 16 | 0 | 0 | 1 | 1 |
 | Spacing, Sizing and Radius | 34 | 0 | 14 | 0 | 0 | 7 | 13 |
 | Breakpoint and Layout | 137 | 0 | 3 | 1 | 4 | 2 | 127 |
 | Chart | 109 | 0 | 35 | 0 | 0 | 0 | 74 |
-| **All** | 1050 | 12 | 474 | 60 | 4 | 81 | 419 |
+| **All** | 1053 | 12 | 476 | 60 | 4 | 81 | 420 |
 
 ### Names in code
 
@@ -368,6 +368,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Purple/130` | `--purple-130` | – | **NEW** | `#792d8c` |  |
 | `Purple/25A` | `--purple-25a` | `purple/25` | **UPDATED** | `#aa46c340` |  |
 | `Purple/18A` | `--purple-18a` | – | **NEW** | `#aa46c32e` |  |
+| `Purple/15A` | `--purple-15a` | `purple/15` | **UPDATED** | `#aa46c326` |  |
 | `Purple/12A` | `--purple-12a` | – | **NEW** | `#aa46c31f` |  |
 | `Purple/0A` | `--purple-0a` | – | **NEW** | `#aa46c300` |  |
 | `Red/5` | `--red-5` | `red-opaque/5` | **UPDATED** | `#fff5f5` |  |
@@ -447,6 +448,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Indigo/20A` | `--indigo-20a` | – | **NEW** | `#1817e733` |  |
 | `Indigo/10A` | `--indigo-10a` | `indigo/10` | **UPDATED** | `#1817e71a` |  |
 | `Indigo/0A` | `--indigo-0a` | – | **NEW** | `#1817e700` |  |
+| `Violet/5` | `--violet-5` | `violet-opaque/5` | **UPDATED** | `#f8f6fc` |  |
 | `Violet/8` | `--violet-8` | – | **NEW** | `#f3f0fa` |  |
 | `Violet/20` | `--violet-20` | – | **NEW** | `#e1daf3` |  |
 | `Violet/35` | `--violet-35` | `violet-opaque/35` | **UPDATED** | `#cbbeea` |  |
@@ -691,6 +693,7 @@ v2 had no Banner tokens, and gave a tag's icon a colour of its own; in v3 the ic
 | `Notification/support-caution-major-border` | `--notification-support-caution-major-border` | – | **NEW** | `Navy/8 / Light Grey/15A` | `#ebecee / #a6bfcc26` |  |
 | `Notification/notification-caution-minor-background` | `--notification-caution-minor-background` | `notification/caution-minor-background` | **VALUE CHANGED** | `Navy/3 / Light Grey/8A` | `#f7f8f9 / #a6bfcc14` | v2 was `#f7f8f9 / #f7f8f9`. |
 | `Notification/support-caution-minor-border` | `--notification-support-caution-minor-border` | – | **NEW** | `Navy/3 / Light Grey/8A` | `#f7f8f9 / #a6bfcc14` |  |
+| `Notification/notification-undefined-background` | `--notification-undefined-background` | – | **NEW** | `Violet/5 / Purple/15A` | `#f8f6fc / #aa46c326` | Violet and purple, as `support-undefined`; v1's was grey. |
 | `Button/button-primary` | `--button-primary` | `button/primary` | **VALUE CHANGED** | `Navy/100 / Navy/75` | `#01172b / #415160` | v2 was `#01172b / #ffffff`. |
 | `Button/button-primary-hover` | `--button-primary-hover` | `button/primary/hover` | **VALUE CHANGED** | `Navy/90 / Navy/65` | `#1a2e40 / #5a6875` | v2 was `#0e2336 / #fffffff2`. |
 | `Button/button-primary-active` | `--button-primary-active` | `button/primary/active` | **VALUE CHANGED** | `Navy/80 / Navy/65` | `#344555 / #5a6875` | v2 was `#273a4b / #ffffffd9`. |
@@ -1664,6 +1667,7 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `purple-opaque/75` | `Purple/75` |  |
 | `purple-opaque/100` | `Purple/100` |  |
 | `purple-opaque/115` | `Purple/115` |  |
+| `purple/15` | `Purple/15A` |  |
 | `purple/25` | `Purple/25A` |  |
 | `purple/100` | `Purple/100` |  |
 | `quotation-01` | `Quotation 1` |  |
@@ -2012,6 +2016,7 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `title-01` | `Title 1` |  |
 | `title-02` | `Title 2` |  |
 | `title-03` | `Title 3` |  |
+| `violet-opaque/5` | `Violet/5` |  |
 | `violet-opaque/35` | `Violet/35` |  |
 | `violet-opaque/55` | `Violet/55` |  |
 | `violet-opaque/65` | `Violet/65` |  |
@@ -2164,14 +2169,14 @@ v2 tokens no v3 token takes, and what to use instead.
 | `navy-opaque/*` (13 tokens) | `Navy/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `orange/*` (11 tokens) | `Orange/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `orange-opaque/*` (13 tokens) | `Orange/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
-| `purple/*` (12 tokens) | `Purple/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
+| `purple/*` (11 tokens) | `Purple/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `purple-opaque/*` (17 tokens) | `Purple/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `red/*` (11 tokens) | `Red/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `red-opaque/*` (12 tokens) | `Red/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `teal/*` (14 tokens) | `Teal/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `teal-opaque/*` (21 tokens) | `Teal/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `violet/*` (13 tokens) | `Violet/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `violet-opaque/*` (17 tokens) | `Violet/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `violet-opaque/*` (16 tokens) | `Violet/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `white/*` (6 tokens) | `White/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `yellow/*` (12 tokens) | `Yellow/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `yellow-opaque/*` (9 tokens) | `Yellow/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |

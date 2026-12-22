@@ -47,18 +47,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 931 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 933 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|
-| Primitives | 271 | 0 | 0 | 0 | 0 | 271 |
+| Primitives | 273 | 0 | 0 | 0 | 0 | 273 |
 | Color | 186 | 16 | 36 | 27 | 11 | 96 |
-| Button, Tag, Banner and Notification | 295 | 14 | 3 | 0 | 0 | 278 |
+| Button, Tag, Banner and Notification | 296 | 14 | 4 | 0 | 0 | 278 |
 | Typography | 18 | 0 | 8 | 0 | 1 | 9 |
 | Spacing, Sizing and Radius | 34 | 0 | 0 | 0 | 0 | 34 |
 | Breakpoint and Layout | 137 | 0 | 0 | 0 | 0 | 137 |
 | Chart | 109 | 2 | 1 | 0 | 0 | 106 |
-| **All** | 1050 | 32 | 48 | 27 | 12 | 931 |
+| **All** | 1053 | 32 | 49 | 27 | 12 | 933 |
 
 ### Names in code
 
@@ -249,6 +249,7 @@ v1 has no palette on record, so every step is NEW.
 | `Purple/130` | `--purple-130` | – | **NEW** | `#792d8c` |  |
 | `Purple/25A` | `--purple-25a` | – | **NEW** | `#aa46c340` |  |
 | `Purple/18A` | `--purple-18a` | – | **NEW** | `#aa46c32e` |  |
+| `Purple/15A` | `--purple-15a` | – | **NEW** | `#aa46c326` |  |
 | `Purple/12A` | `--purple-12a` | – | **NEW** | `#aa46c31f` |  |
 | `Purple/0A` | `--purple-0a` | – | **NEW** | `#aa46c300` |  |
 | `Red/5` | `--red-5` | – | **NEW** | `#fff5f5` |  |
@@ -328,6 +329,7 @@ v1 has no palette on record, so every step is NEW.
 | `Indigo/20A` | `--indigo-20a` | – | **NEW** | `#1817e733` |  |
 | `Indigo/10A` | `--indigo-10a` | – | **NEW** | `#1817e71a` |  |
 | `Indigo/0A` | `--indigo-0a` | – | **NEW** | `#1817e700` |  |
+| `Violet/5` | `--violet-5` | – | **NEW** | `#f8f6fc` |  |
 | `Violet/8` | `--violet-8` | – | **NEW** | `#f3f0fa` |  |
 | `Violet/20` | `--violet-20` | – | **NEW** | `#e1daf3` |  |
 | `Violet/35` | `--violet-35` | – | **NEW** | `#cbbeea` |  |
@@ -572,6 +574,7 @@ v1 had no tokens for tags: they were drawn from shared colours such as `backgrou
 | `Notification/support-caution-major-border` | `--notification-support-caution-major-border` | – | **NEW** | `Navy/8 / Light Grey/15A` | `#ebecee / #a6bfcc26` |  |
 | `Notification/notification-caution-minor-background` | `--notification-caution-minor-background` | – | **NEW** | `Navy/3 / Light Grey/8A` | `#f7f8f9 / #a6bfcc14` |  |
 | `Notification/support-caution-minor-border` | `--notification-support-caution-minor-border` | – | **NEW** | `Navy/3 / Light Grey/8A` | `#f7f8f9 / #a6bfcc14` |  |
+| `Notification/notification-undefined-background` | `--notification-undefined-background` | `support-notification-undefined-background` | **UPDATED** | `Violet/5 / Purple/15A` | `#f8f6fc / #aa46c326` | Violet and purple, as `support-undefined`; v1's was grey. |
 | `Button/button-primary` | `--button-primary` | `button-primary` | **NO CHANGE** | `Navy/100 / Navy/75` | `#01172b / #415160` |  |
 | `Button/button-primary-hover` | `--button-primary-hover` | `button-primary-hover` | **NO CHANGE** | `Navy/90 / Navy/65` | `#1a2e40 / #5a6875` |  |
 | `Button/button-primary-active` | `--button-primary-active` | `button-primary-active` | **NO CHANGE** | `Navy/80 / Navy/65` | `#344555 / #5a6875` |  |
@@ -1293,6 +1296,7 @@ Every v1 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `support-caution-minor` | `Support/support-caution-minor` |  |
 | `support-error` | `Support/support-error` |  |
 | `support-info` | `Support/support-info` |  |
+| `support-notification-undefined-background` | `Notification/notification-undefined-background` |  |
 | `support-success` | `Support/support-success` |  |
 | `support-undefined` | `Support/support-undefined` |  |
 | `support-warning` | `Support/support-warning` |  |
@@ -1347,7 +1351,6 @@ v1 tokens no v3 token takes, and what to use instead.
 | `visualization-performance-neutral-*` (9 tokens) | `Chart/chart-neutral` |
 | `support-*-on-color` (8 tokens) | the `support-*` token of the same status |
 | `support-notification-*-background` (6 tokens) | the `notification-*-background` of the same status |
-| `support-notification-undefined-background` | none: v3 has no undefined notification |
 | `support-brand` | `background-brand` |
 | `support-notification-brand-background` | none: v3 has no brand notification |
 | `border-hover` | `border-strong` |
