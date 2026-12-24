@@ -49,7 +49,7 @@ The tables below give the v3 component for each v2 component.
 |---|---|---|
 | Button, `Type=Text + Icon` | Button | `Style` splits into `Hierarchy` (Primary, Secondary, Tertiary) and `Type` (Default, Brand, Danger). Size `Default` is `Medium`, `Expressive` is `Medium (Expressive)`; the other heights keep their names. New: `State=Focus`, and an `iOS` axis for the glass look. |
 | Button, `Shape=Rect` | Button | New work takes the pill. `Rect button` stays only for v3 screens that already use it. |
-| Button, `Size=Text` | None | **NEEDS REVIEW**: v3 has no 24 px button. The nearest are Link and Button `Hierarchy=Tertiary`, `Size=XSmall` (28). |
+| Button, `Size=Text` | Link or Button | v3 has no 24 px button. Use Link if the tap goes somewhere, or Button `Size=XSmall` (28) if it does something: `Hierarchy=Secondary`, or Tertiary to cancel or skip. |
 | Button, `Type=Icon` | Icon button | Its own component. `Rect`, `Expressive` and `Text` are gone, and so is a Tertiary Danger; `XLarge` (64) is new. |
 | Links | Link | `Style=Secondary` is gone: use Highlight or Primary. The icon sits after the label, not before it. `Large` is new. |
 | Button Dock - iPhone (Compact), - XR, - iPad (Regular) | Button dock | Three components become one. `Layout` picks the arrangement: Stacked, Two, Three, One, or Split for iPad. The checkbox goes in the accessory. |
@@ -78,8 +78,8 @@ The tables below give the v3 component for each v2 component.
 |---|---|---|
 | Display Tag | Display tag | **Sizes are renamed, so `Large` in v2 is not `Large` in v3**: Extra Large → Large (40), Large → Medium (32), Medium → Small (24), Small → XSmall (20). `Style` is `Hierarchy`, `Gray` is `Light Grey`. `Hover` and `Clear` are gone: it can't be tapped. |
 | Selection Tag | Selection tag | The same renames as Display tag. `Selected` is a new axis. `Clear` is `Remove`. |
-| Display Icon Tag, Selection Icon Tag | None | **NEEDS REVIEW**: v3 tags always have a label. Use the tag with a leading icon and a short label, or an Icon button if it is an action. |
-| Rich Text | None | **NEEDS REVIEW**: the nearest is Display tag `Hierarchy=Tertiary`. |
+| Display Icon Tag, Selection Icon Tag | Display tag or Selection tag | v3 tags always have a label: add one of one or two words after the icon. If it is an action, use an Icon button. |
+| Rich Text | Display tag | `Hierarchy=Tertiary`. If `Clear` is on, use a Selection tag with `Remove` on. |
 | AI Label, AI Label - Inline | None | Nothing replaces it in v3. |
 
 #### Messages
@@ -97,15 +97,15 @@ The tables below give the v3 component for each v2 component.
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Message Card | Message card | For a campaign, a feature or an offer. **NEEDS REVIEW**: the v2 colours (Yellow, Navy, Gray) and `Hierachy` have no one-to-one `Style` (White, Light, Dark). |
+| Message Card | Message card | For a campaign, a feature or an offer. Default and Gray become `Style=White`, Yellow becomes Light and Navy becomes Dark. `Hierachy` is gone. |
 | Action Card with a status | Contextual banner | `Positive` is `Success` and `Negative` is `Error`; Warning, Info and the two Cautions keep their names. Use `Artwork=Icon`. |
 | Action Card, `Status` Default, Brand, Primary or Highlight | Tile | Not a v3 component: build it in the product from a Tile, with the icon, title, description and button. |
-| Investor Card | None | Not a v3 component. **NEEDS REVIEW**: build it in the product from a Tile. |
-| Tile, `Type=Default` | None | **NEEDS REVIEW**: v3 tiles are always tapped, so a tile that only shows content has no counterpart. |
+| Investor Card | None | Not a v3 component: build it in the product. If the card is tapped, use an Action tile; if not, see Tile, `Type=Default`. |
+| Tile, `Type=Default` | None | Put content that isn't tapped on the page itself, with a Section heading and List items. If it has one button, use an Action tile with the Button in its Slot; the tile itself isn't tapped. |
 | Tile, `Type=Clickable` | Action tile | Tile is two components now; this one opens a place or starts an action. No Disabled state. |
 | Tile, `Type` Single-select, Multi-select or Toggle | Selection tile | The control is `Trailing content` Radio, Checkbox or Toggle, and `Selected` is an axis. No Disabled state. |
 | Payment Lists | List item control | Not a v3 component: rows with a Radio, and the bank mark as the leading artwork. |
-| Balance Link - Error | None | **NEEDS REVIEW**: v3 has no retry link for a balance that failed to load. |
+| Balance Link - Error | None | Show a Value at `State=Empty` (`-- ฿`) with a Button `Hierarchy=Secondary`, `Size=XSmall` that loads it again, and Skeleton while it loads. If the whole section failed, use an Empty state. |
 | Payment Tiles | List item control | Not a v3 component: v3 shows bank accounts and cards as rows, not tiles. |
 
 #### Lists and tables
@@ -113,13 +113,13 @@ The tables below give the v3 component for each v2 component.
 | v2 | v3 | What changes |
 |---|---|---|
 | Tables: Left / Title, Right / Label + Icon, Right / Detail, Right / Date and Time, Left / Date and Time, Right / Recurring Date, Right / Bank Account | List item or Table | v2 paired cells into a row by hand. In v3 the row is the component: a List item for one term and its detail, a Table for columns. |
-| Tables: Right / Value, Right / Value + Percent | Value | One component. `Class` becomes `Text style`: Label is Body and Footnote stays. **NEEDS REVIEW**: Caption has no counterpart. `Change` is None, Positive, Negative or Zero, `Unit` is Baht, Units or Percent, and `--` is `State=Empty`. |
-| Tables: Left / Value | Value | **NEEDS REVIEW**: Value is the nearest, at `Text style` Title 1 or Large Title; the label and description sit outside it. |
-| Header / Portfolio Value Item | None | Not a v3 component. **NEEDS REVIEW**: build it in the product from Values. |
+| Tables: Right / Value, Right / Value + Percent | Value | One component. `Class` becomes `Text style`: Label is Body and Footnote stays. Caption becomes Footnote, the smallest. `Change` is None, Positive, Negative or Zero, `Unit` is Baht, Units or Percent, and `--` is `State=Empty`. |
+| Tables: Left / Value | Value | `Text style=Large Title` for the screen's one total, Title 1 where room is tight, such as a sheet, and Body in a row. The label and description sit outside it. |
+| Header / Portfolio Value Item | None | Not a v3 component: build it in the product, a label with each Value. A gain or loss takes `Change`; an API error takes `State=Empty`. |
 | Menu, with its Menu List Item, Search Item and Header Item | Menu | The three sizes are gone, and Destructive is `Danger`. No results is an Empty state inside the menu. |
 | Header Item above a list | Section heading | `Size` Large, Medium and Small become `Hierarchy` Primary, Secondary and Tertiary. |
 | Separator | Divider | It fills its container; `Inset=Start` starts it 16 in. |
-| Dash-line | None | **NEEDS REVIEW**: v3 has no dashed divider. |
+| Dash-line | Divider | v3 has no dashed line. Where space already sets the groups apart, use no line. |
 
 #### Sheets and dialogs
 
@@ -139,9 +139,9 @@ The tables below give the v3 component for each v2 component.
 |---|---|---|
 | Navigation Bar - iPhone, - iOS 26 | Toolbar - Top | `iOS=True`. |
 | App Bar - Android, - XR | Toolbar - Top | `iOS=False`, for Android and the web. |
-| Navigation Bar - iPad (Regular), (Compact) | Toolbar - Top - iPad | **NEEDS REVIEW**: whether Compact takes the iPad toolbar or Toolbar - Top. |
+| Navigation Bar - iPad (Regular), (Compact) | Toolbar - Top - iPad | Both take the iPad toolbar. In a column under 600 wide, its Slots hold fewer buttons. |
 | Controls - Leading, Controls - Trailing | Icon button group | Placed inside a toolbar. |
-| Header, Sub-header (web) | None | **NEEDS REVIEW**: v3 has no web site header. Sidebar is the web's app navigation. |
+| Header, Sub-header (web) | None | v3 has no web site header: build it in the product. A web app uses Toolbar - Top `iOS=False` with a Sidebar. |
 | Tabs, Tabs - Intricsic Width, Tabs - XR | Tabs | One component: `Width` is Fixed or Intrinsic. The Warning and Danger tabs are gone: put the status in the content, or use a Badge. |
 | Breadcrumb | Breadcrumbs | `Compact` is gone. A path that doesn't fit collapses into the Overflow item (`⋯`), which opens a Menu with the hidden links. |
 
@@ -152,7 +152,7 @@ The tables below give the v3 component for each v2 component.
 | Progress Bar | Progress bar | The stepped bar is Progress steps, `Artwork=Bar`. Cancel and Refund are gone. |
 | Progress Circle | Progress circle | The sizes changed: v2 has 18, 24, 40 and 48; v3 has XSmall 15, Small 24, Medium 36, Large 48 and XLarge 64. `Mode=On Color` is gone. |
 | Progress Indicator (v1), (v2) | Progress steps | `Direction` is Vertical, Vertical reverse (v1's Z->A) or Horizontal. |
-| Avatar | Avatar | XSmall to XLarge keep their sizes (28 to 80). **NEEDS REVIEW**: XXLarge (116) falls between 2XLarge (96) and 3XLarge (128). |
+| Avatar | Avatar | XSmall to XLarge keep their sizes (28 to 80). XXLarge (116) becomes 3XLarge (128), or 2XLarge (96) where room is tight. |
 | Logo / Finnomena | None | Not in the component library: the logos are in `(v3) Foundations / Icons`, on the page `Brand marks / Finnomena`. |
 | Skeleton / Artwork, / Label, / Caption | None | Use the component's own `State=Skeleton`. |
 
