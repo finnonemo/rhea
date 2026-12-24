@@ -91,6 +91,11 @@
       "value": "IBM Plex Mono",
       "type": "fontFamily",
       "prefix": "type_primitives"
+    },
+    "Google Sans": {
+      "value": "Google Sans",
+      "type": "fontFamily",
+      "prefix": "type_primitives"
     }
   },
   "Dynamic": {

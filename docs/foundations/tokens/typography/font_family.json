@@ -18,17 +18,17 @@
   },
   "article": {
     "Primary": {
-      "value": "{Font families.Finnomena Trek}",
+      "value": "{Font families.Google Sans}",
       "type": "fontFamily",
       "prefix": "font_family"
     },
     "Secondary": {
-      "value": "{Font families.IBM Plex Sans Thai Looped}",
+      "value": "{Font families.Google Sans}",
       "type": "fontFamily",
       "prefix": "font_family"
     },
     "Numeric": {
-      "value": "{Font families.IBM Plex Sans Thai Looped}",
+      "value": "{Font families.Google Sans}",
       "type": "fontFamily",
       "prefix": "font_family"
     }

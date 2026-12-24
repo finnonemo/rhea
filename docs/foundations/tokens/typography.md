@@ -31,7 +31,7 @@
 
 ## Dynamic Type
 
-Each style's size and line heights at every Dynamic Type level (`Type Primitives`, 1634 variables).
+Each style's size and line heights at every Dynamic Type level (`Type Primitives`, 1635 variables).
 
 | Text style | Property | Large (Default) | xSmall | Small | Medium | xLarge | xxLarge | xxxLarge | AX1 | AX2 | AX3 | AX4 | AX5 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -170,9 +170,9 @@ Each style's size and line heights at every Dynamic Type level (`Type Primitives
 
 | Variable | detailed | article |
 |---|---|---|
-| `Primary` | `{Font families.Finnomena Trek}` | `{Font families.Finnomena Trek}` |
-| `Secondary` | `{Font families.Finnomena Trek}` | `{Font families.IBM Plex Sans Thai Looped}` |
-| `Numeric` | `{Font families.Finnomena Trek}` | `{Font families.IBM Plex Sans Thai Looped}` |
+| `Primary` | `{Font families.Finnomena Trek}` | `{Font families.Google Sans}` |
+| `Secondary` | `{Font families.Finnomena Trek}` | `{Font families.Google Sans}` |
+| `Numeric` | `{Font families.Finnomena Trek}` | `{Font families.Google Sans}` |
 
 ## Font weight
 
