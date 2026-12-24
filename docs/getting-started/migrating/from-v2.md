@@ -38,7 +38,6 @@ Finnomena DS v3 has components in Figma, not a code package. A designer swaps th
 The tables below give the v3 component for each v2 component.
 
 - **None** means v3 has no component for it.
-- **NEEDS REVIEW** means no v3 rule settles it: ask a designer before you swap.
 - v2 components marked 🚫 aren't listed, nor are parts used only inside another component, such as `Tab Item` or `PIN Slot`: they come with the component.
 - v2 names are spelled as they are in Figma (`Groupped`, `Intricsic`).
 - A size name can stay while its height changes, so compare heights, not names.
@@ -87,7 +86,7 @@ The tables below give the v3 component for each v2 component.
 | v2 | v3 | What changes |
 |---|---|---|
 | Banner | In-line banner or Contextual banner | Pick by where the action sits: beside the message (In-line) or on its own line under it (Contextual). `Hierachy` High and Low become `Hierarchy` Primary and Secondary. The six statuses stay. |
-| System Banner | None | **NEEDS REVIEW**: v3 has no message for the whole app. The nearest is an In-line banner at the top of the screen, which is meant for one page's state. |
+| System Banner | None | v3 has no message for the whole app, and a banner isn't used for one. An account's status, such as an expired KYC, takes a Contextual banner. Maintenance that stops the app takes an Empty state over the whole page. Something the user must acknowledge first takes an Alert. A notice in advance or a lost connection has no v3 component: ask a designer. |
 | Snackbar | Snackbar | It sits at the top of the screen. `Style` splits into `Leading` (Icon, None, Loading) and `Status` (Info, Success, Warning, Error); Failure and Deleted are gone. |
 | Toast | Snackbar or In-line banner | One short message: Snackbar. A title with a paragraph: In-line banner, or Contextual banner when the action needs its own line. `Advise` is gone. |
 | Tooltip | Tooltip or Toggletip | Tooltip names an icon-only button or defines a term, on the web. `Type=Standard`, and any tip opened by a tap, is Toggletip. |
