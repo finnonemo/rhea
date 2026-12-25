@@ -12,7 +12,7 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 | `chart-band-downside` | `Green/110` | `Green/145` |
 | `chart-band-normal` | `Green/60` | `Green/160` |
 | `chart-band-upside` | `Green/20` | `Green/175` |
-| `chart-empty` | `Navy/8` | `Grey/80` |
+| `chart-empty` | `Navy/8` | `Grey/75` |
 | `chart-gridline` | `Navy/12A` | `White/15A` |
 | `chart-gridline-subtle` | `Navy/5A` | `White/8A` |
 | `chart-line-01` | `Violet/105` | `Violet/65` |
@@ -29,11 +29,11 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 | `chart-negative` | `Red/125` | `Red/115` |
 | `chart-negative-area` | `Red/15A` | `Red/25A` |
 | `chart-neutral` | `Navy/55` | `Grey/50` |
-| `chart-not-classified` | `Navy/25` | `Grey/75` |
+| `chart-not-classified` | `Navy/25` | `Grey/70` |
 | `chart-other` | `Navy/50` | `Grey/40` |
 | `chart-positive` | `Green/135` | `Green/115` |
 | `chart-positive-area` | `Green/15A` | `Green/25A` |
-| `chart-tax-saving-ltf` | `Navy/100` | `Navy/65` |
+| `chart-tax-saving-ltf` | `Navy/100` | `Navy/60` |
 | `chart-tax-saving-rmf` | `Purple/115` | `Purple/100` |
 | `chart-tax-saving-ssf` | `Blue/135` | `Blue/100` |
 | `chart-tax-saving-thaiesg` | `Green/130` | `Green/100` |
@@ -78,7 +78,7 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 | `payout/03` | `Indigo/60` | `Indigo/40` |
 | `payout/04` | `Indigo/85` | `Indigo/55` |
 | `payout/05` | `Indigo/130` | `Indigo/70` |
-| `payout/none` | `Navy/8` | `Grey/80` |
+| `payout/none` | `Navy/8` | `Grey/75` |
 
 ## Categorical
 

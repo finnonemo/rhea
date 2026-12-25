@@ -61,7 +61,7 @@
         "prefix": "dividend"
       },
       "none": {
-        "value": "{Grey.80}",
+        "value": "{Grey.75}",
         "type": "color",
         "prefix": "dividend"
       }

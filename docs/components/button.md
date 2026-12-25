@@ -90,7 +90,7 @@ Danger is for actions that permanently remove data ([rule 5](../hierarchy.md)). 
 | Inverse | Primary · Secondary · Tertiary | on `background-inverse` (Snackbar) and over maps, photos and headers, where a floating, background-safe button is needed (Base's Background safe) |
 
 - Tertiary Inverse only on `Background/background-inverse` (Snackbar), for a single quiet action or Close; Primary Inverse there for a filled call.
-- Primary and Secondary Inverse are also the white buttons over maps, photos and headers; Toolbars, Tab bars and Segmented controls use them on `iOS=False`. Primary Inverse on `iOS=False` carries the effect style `Elevation/Button inverse`. In Dark both are dark grey (`Grey/90`, `Grey/80`), following `background-secondary` and `background-tertiary`.
+- Primary and Secondary Inverse are also the white buttons over maps, photos and headers; Toolbars, Tab bars and Segmented controls use them on `iOS=False`. Primary Inverse on `iOS=False` carries the effect style `Elevation/Button inverse`. In Dark both are dark grey: `Grey/90`, as `background-secondary`, and `Grey/75`, a step lighter than `background-tertiary` since `Grey` became iOS's ladder.
 
 ## Sizes
 

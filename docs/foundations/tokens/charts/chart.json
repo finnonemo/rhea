@@ -198,12 +198,12 @@
       "prefix": "chart"
     },
     "chart-not-classified": {
-      "value": "{Grey.75}",
+      "value": "{Grey.70}",
       "type": "color",
       "prefix": "chart"
     },
     "chart-empty": {
-      "value": "{Grey.80}",
+      "value": "{Grey.75}",
       "type": "color",
       "prefix": "chart"
     },
@@ -298,7 +298,7 @@
       "prefix": "chart"
     },
     "chart-tax-saving-ltf": {
-      "value": "{Navy.65}",
+      "value": "{Navy.60}",
       "type": "color",
       "prefix": "chart"
     }

@@ -47,18 +47,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 940 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 943 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|
-| Primitives | 273 | 0 | 0 | 0 | 0 | 273 |
+| Primitives | 276 | 0 | 0 | 0 | 0 | 276 |
 | Color | 186 | 16 | 40 | 27 | 7 | 96 |
 | Button, Tag, Banner and Notification | 296 | 14 | 4 | 0 | 0 | 278 |
 | Typography | 18 | 0 | 8 | 0 | 1 | 9 |
 | Spacing, Sizing and Radius | 34 | 0 | 0 | 0 | 0 | 34 |
 | Breakpoint and Layout | 137 | 0 | 0 | 0 | 0 | 137 |
 | Chart | 120 | 4 | 3 | 0 | 0 | 113 |
-| **All** | 1064 | 34 | 55 | 27 | 8 | 940 |
+| **All** | 1067 | 34 | 55 | 27 | 8 | 943 |
 
 ### Names in code
 
@@ -104,15 +104,16 @@ v1 has no palette on record, so every step is NEW.
 | `White/5A` | `--white-5a` | – | **NEW** | `#ffffff0d` |  |
 | `White/3A` | `--white-3a` | – | **NEW** | `#ffffff08` |  |
 | `Grey/0` | `--grey-0` | – | **NEW** | `#ffffff` |  |
-| `Grey/5` | `--grey-5` | – | **NEW** | `#f2f2f2` |  |
-| `Grey/10` | `--grey-10` | – | **NEW** | `#e6e6e6` |  |
-| `Grey/15` | `--grey-15` | – | **NEW** | `#d9d9d9` |  |
-| `Grey/40` | `--grey-40` | – | **NEW** | `#999999` |  |
-| `Grey/50` | `--grey-50` | – | **NEW** | `#808080` |  |
-| `Grey/75` | `--grey-75` | – | **NEW** | `#404040` |  |
-| `Grey/80` | `--grey-80` | – | **NEW** | `#333333` |  |
-| `Grey/85` | `--grey-85` | – | **NEW** | `#262626` |  |
-| `Grey/90` | `--grey-90` | – | **NEW** | `#1a1a1a` |  |
+| `Grey/5` | `--grey-5` | – | **NEW** | `#f2f2f7` |  |
+| `Grey/10` | `--grey-10` | – | **NEW** | `#e5e5ea` |  |
+| `Grey/15` | `--grey-15` | – | **NEW** | `#d9d9de` |  |
+| `Grey/40` | `--grey-40` | – | **NEW** | `#99999e` |  |
+| `Grey/50` | `--grey-50` | – | **NEW** | `#7c7c80` |  |
+| `Grey/70` | `--grey-70` | – | **NEW** | `#3a3a3c` |  |
+| `Grey/75` | `--grey-75` | – | **NEW** | `#333335` |  |
+| `Grey/80` | `--grey-80` | – | **NEW** | `#2c2c2e` |  |
+| `Grey/85` | `--grey-85` | – | **NEW** | `#242426` |  |
+| `Grey/90` | `--grey-90` | – | **NEW** | `#1c1c1e` |  |
 | `Grey/100` | `--grey-100` | – | **NEW** | `#000000` |  |
 | `Yellow/5` | `--yellow-5` | – | **NEW** | `#fefff5` |  |
 | `Yellow/10` | `--yellow-10` | – | **NEW** | `#fefeec` |  |
@@ -240,6 +241,7 @@ v1 has no palette on record, so every step is NEW.
 | `Purple/50` | `--purple-50` | – | **NEW** | `#d5a3e1` |  |
 | `Purple/55` | `--purple-55` | – | **NEW** | `#d099de` |  |
 | `Purple/60` | `--purple-60` | – | **NEW** | `#cc90db` |  |
+| `Purple/70` | `--purple-70` | – | **NEW** | `#c47ed5` |  |
 | `Purple/75` | `--purple-75` | – | **NEW** | `#bf74d2` |  |
 | `Purple/80` | `--purple-80` | – | **NEW** | `#bb6bcf` |  |
 | `Purple/90` | `--purple-90` | – | **NEW** | `#b359c9` |  |
@@ -291,6 +293,7 @@ v1 has no palette on record, so every step is NEW.
 | `Orange/75` | `--orange-75` | – | **NEW** | `#f58b4f` |  |
 | `Orange/80` | `--orange-80` | – | **NEW** | `#f58343` |  |
 | `Orange/90` | `--orange-90` | – | **NEW** | `#f3742b` |  |
+| `Orange/95` | `--orange-95` | – | **NEW** | `#f36c20` |  |
 | `Orange/100` | `--orange-100` | – | **NEW** | `#f26414` |  |
 | `Orange/105` | `--orange-105` | – | **NEW** | `#ec5d0d` |  |
 | `Orange/115` | `--orange-115` | – | **NEW** | `#d3540c` |  |
@@ -372,8 +375,8 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Text/text-on-color-disabled` | `--text-on-color-disabled` | `text-on-color-disabled` | **NO CHANGE** | `White/45A / White/45A` | `#ffffff73 / #ffffff73` |  |
 | `Text/text-on-brand` | `--text-on-brand` | – | **NEW** | `Black/85A / Black/85A` | `#000000d9 / #000000d9` | Text on `button-brand` and `background-brand`. v2 used `text/primary` there. |
 | `Text/text-helper` | `--text-helper` | `text-helper` | **SPLIT** | `Black/65A / White/65A` | `#000000a6 / #ffffffa6` |  |
-| `Text/text-positive` | `--text-positive` | `text-positive`, `order-buy` | **MERGED** | `Green/155 / Green/110` | `#006830 / #00d060` | Buy colours are positive in v3. |
-| `Text/text-negative` | `--text-negative` | `text-negative`, `order-sell` | **MERGED** | `Red/145 / Red/50` | `#9d0606 / #fb9999` | Error and sell text are negative in v3; an error message's icon takes `icon-negative`. |
+| `Text/text-positive` | `--text-positive` | `text-positive`, `order-buy` | **MERGED** | `Green/155 / Green/105` | `#006830 / #00db66` | Buy colours are positive in v3. |
+| `Text/text-negative` | `--text-negative` | `text-negative`, `order-sell` | **MERGED** | `Red/145 / Red/45` | `#9d0606 / #fba3a3` | Error and sell text are negative in v3; an error message's icon takes `icon-negative`. |
 | `Text/text-inverse` | `--text-inverse` | `text-on-color` | **SPLIT** | `White/100 / Black/85A` | `#ffffff / #000000d9` |  |
 | `Text/text-disabled` | `--text-disabled` | `text-disabled` | **SPLIT** | `Black/45A / White/45A` | `#00000073 / #ffffff73` |  |
 | `Text/text-inverse-disabled` | `--text-inverse-disabled` | – | **NEW** | `White/45A / Black/45A` | `#ffffff73 / #00000073` |  |
@@ -384,7 +387,7 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Icon/icon-on-color-disabled` | `--icon-on-color-disabled` | `text-on-color` | **SPLIT** | `White/45A / White/45A` | `#ffffff73 / #ffffff73` |  |
 | `Icon/icon-on-brand` | `--icon-on-brand` | – | **NEW** | `Black/85A / Black/85A` | `#000000d9 / #000000d9` |  |
 | `Icon/icon-positive` | `--icon-positive` | `order-buy` | **SPLIT** | `Green/135 / Green/115` | `#009646 / #00c45b` |  |
-| `Icon/icon-warning` | `--icon-warning` | – | **NEW** | `Orange/115 / Orange/100` | `#d3540c / #f26414` |  |
+| `Icon/icon-warning` | `--icon-warning` | – | **NEW** | `Orange/115 / Orange/95` | `#d3540c / #f36c20` |  |
 | `Icon/icon-negative` | `--icon-negative` | `text-negative`, `order-sell` | **MERGED** | `Red/145 / Red/50` | `#9d0606 / #fb9999` |  |
 | `Icon/icon-inverse` | `--icon-inverse` | `text-on-color` | **SPLIT** | `White/100 / Black/85A` | `#ffffff / #000000d9` |  |
 | `Icon/icon-disabled` | `--icon-disabled` | `text-disabled` | **SPLIT** | `Black/45A / White/45A` | `#00000073 / #ffffff73` |  |
@@ -402,7 +405,7 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Border/border-inverse` | `--border-inverse` | – | **NEW** | `White/100 / Black/100` | `#ffffff / #000000` |  |
 | `Border/border-disabled` | `--border-disabled` | `border-disabled` | **NO CHANGE** | `Navy/45A / White/45A` | `#01172b73 / #ffffff73` |  |
 | `Support/support-success` | `--support-success` | `support-success` | **NO CHANGE** | `Green/135 / Green/115` | `#009646 / #00c45b` |  |
-| `Support/support-warning` | `--support-warning` | `support-warning` | **NO CHANGE** | `Orange/115 / Orange/100` | `#d3540c / #f26414` |  |
+| `Support/support-warning` | `--support-warning` | `support-warning` | **NO CHANGE** | `Orange/115 / Orange/95` | `#d3540c / #f36c20` |  |
 | `Support/support-error` | `--support-error` | `support-error` | **NO CHANGE** | `Red/125 / Red/115` | `#d60808 / #f30909` |  |
 | `Support/support-info` | `--support-info` | `support-info` | **NO CHANGE** | `Indigo/100 / Indigo/50` | `#1817e7 / #8c8bf3` |  |
 | `Support/support-caution-major` | `--support-caution-major` | `support-caution-major` | **NO CHANGE** | `Navy/150 / Navy/35` | `#000b16 / #a6aeb5` |  |
@@ -413,27 +416,27 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Focus/focus-inverse` | `--focus-inverse` | – | **NEW** | `White/100 / Black/100` | `#ffffff / #000000` |  |
 | `Status/status-primary` | `--status-primary` | – | **NEW** | `Green/125 / White/100` | `#00ad50 / #ffffff` | Status dots and badges. Each `status-*` aliases its `support-*` token. |
 | `Status/status-success` | `--status-success` | – | **NEW** | `support-success / support-success` | `#009646 / #00c45b` |  |
-| `Status/status-warning` | `--status-warning` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f26414` |  |
+| `Status/status-warning` | `--status-warning` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f36c20` |  |
 | `Status/status-error` | `--status-error` | – | **NEW** | `support-error / support-error` | `#d60808 / #f30909` |  |
 | `Status/status-info` | `--status-info` | – | **NEW** | `support-info / support-info` | `#1817e7 / #8c8bf3` |  |
 | `Status/status-caution-major` | `--status-caution-major` | – | **NEW** | `support-caution-major / support-caution-major` | `#000b16 / #a6aeb5` |  |
 | `Status/status-caution-minor` | `--status-caution-minor` | – | **NEW** | `support-caution-minor / support-caution-minor` | `#01172b / #808b95` |  |
-| `Skeleton/skeleton-element` | `--skeleton-element` | `layer-selected-hover` | **SPLIT** | `Navy/15 / Grey/80` | `#d9dcdf / #333333` |  |
-| `Skeleton/skeleton-background` | `--skeleton-background` | `layer-selected` | **SPLIT** | `Navy/10 / Grey/85` | `#e6e8ea / #262626` |  |
-| `Skeleton/skeleton-element-inverse` | `--skeleton-element-inverse` | – | **NEW** | `Grey/80 / Navy/15` | `#333333 / #d9dcdf` |  |
+| `Skeleton/skeleton-element` | `--skeleton-element` | `layer-selected-hover` | **SPLIT** | `Navy/15 / Grey/70` | `#d9dcdf / #3a3a3c` |  |
+| `Skeleton/skeleton-background` | `--skeleton-background` | `layer-selected` | **SPLIT** | `Navy/10 / Grey/80` | `#e6e8ea / #2c2c2e` |  |
+| `Skeleton/skeleton-element-inverse` | `--skeleton-element-inverse` | – | **NEW** | `Grey/75 / Navy/15` | `#333335 / #d9dcdf` |  |
 | `Miscellaneous/highlight` | `--miscellaneous-highlight` | `text-hightlight` | **UPDATED** | `Indigo/10A / Indigo/25A` | `#1817e71a / #1817e740` |  |
 | `Miscellaneous/interactive` | `--miscellaneous-interactive` | `text-highlight`, `order-switch` | **MERGED** | `Indigo/75 / Indigo/50` | `#5251ed / #8c8bf3` | For a highlight, an interactive icon or a mark that isn't a link; a link is `Link/link-primary`. |
 | `Miscellaneous/overlay` | `--miscellaneous-overlay` | `miscellaneous-overlay` | **NO CHANGE** | `Black/20A / Black/50A` | `#00000033 / #00000080` |  |
-| `Miscellaneous/toggle-off` | `--miscellaneous-toggle-off` | `toggle-off` | **NO CHANGE** | `Grey/50 / Grey/50` | `#808080 / #808080` |  |
+| `Miscellaneous/toggle-off` | `--miscellaneous-toggle-off` | `toggle-off` | **NO CHANGE** | `Grey/50 / Grey/50` | `#7c7c80 / #7c7c80` |  |
 | `Miscellaneous/segmented-control-selected` | `--miscellaneous-segmented-control-selected` | – | **NEW** | `White/100 / White/25A` | `#ffffff / #ffffff40` |  |
 | `Link/link-primary` | `--link-primary` | `text-highlight`, `order-switch` | **MERGED** | `Indigo/100 / Indigo/50` | `#1817e7 / #8c8bf3` | For a link: a highlight that isn't one is `Miscellaneous/interactive`. v3's link is indigo, v2's `link/highlight`. v2's navy `link/primary` has no v3 token: a navy link is `text-primary` underlined. |
 | `Link/link-primary-hover` | `--link-primary-hover` | `text-highlight` | **SPLIT** | `Indigo/115 / Indigo/20` | `#1414c4 / #d1d1fa` |  |
 | `Link/link-inverse` | `--link-inverse` | `text-on-color` | **SPLIT** | `Indigo/50 / Indigo/100` | `#8c8bf3 / #1817e7` |  |
 | `Link/link-secondary` | `--link-secondary` | `link-secondary` | **NO CHANGE** | `Indigo/115 / Indigo/20` | `#1414c4 / #d1d1fa` |  |
-| `Link/link-visited` | `--link-visited` | `link-visited` | **NO CHANGE** | `Violet/100 / Purple/75` | `#6b46c3 / #bf74d2` |  |
-| `Layer/layer-01` | `--layer-01` | `layer-enabled` | **UPDATED** | `White/100 / Grey/90` | `#ffffff / #1a1a1a` |  |
-| `Layer/layer-02` | `--layer-02` | – | **NEW** | `Navy/5 / Grey/85` | `#f2f3f4 / #262626` |  |
-| `Layer/layer-03` | `--layer-03` | – | **NEW** | `Navy/10 / Grey/75` | `#e6e8ea / #404040` |  |
+| `Link/link-visited` | `--link-visited` | `link-visited` | **NO CHANGE** | `Violet/100 / Purple/70` | `#6b46c3 / #c47ed5` |  |
+| `Layer/layer-01` | `--layer-01` | `layer-enabled` | **UPDATED** | `White/100 / Grey/90` | `#ffffff / #1c1c1e` |  |
+| `Layer/layer-02` | `--layer-02` | – | **NEW** | `Navy/5 / Grey/80` | `#f2f3f4 / #2c2c2e` |  |
+| `Layer/layer-03` | `--layer-03` | – | **NEW** | `Navy/10 / Grey/70` | `#e6e8ea / #3a3a3c` |  |
 | `Layer/layer-hover-01` | `--layer-hover-01` | `layer-hover` | **UPDATED** | `Navy/5A / White/8A` | `#01172b0d / #ffffff14` |  |
 | `Layer/layer-hover-02` | `--layer-hover-02` | – | **NEW** | `Navy/5A / White/8A` | `#01172b0d / #ffffff14` |  |
 | `Layer/layer-hover-03` | `--layer-hover-03` | – | **NEW** | `Navy/5A / White/8A` | `#01172b0d / #ffffff14` |  |
@@ -449,11 +452,11 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Layer/layer-selected-inverse` | `--layer-selected-inverse` | – | **NEW** | `Grey/100 / Grey/0` | `#000000 / #ffffff` |  |
 | `Layer/layer-selected-disabled` | `--layer-selected-disabled` | – | **NEW** | `Navy/15A / White/15A` | `#01172b26 / #ffffff26` |  |
 | `Background/background-primary` | `--background-primary` | `background-primary` | **NO CHANGE** | `Grey/0 / Grey/100` | `#ffffff / #000000` |  |
-| `Background/background-secondary` | `--background-secondary` | `background-secondary` | **NO CHANGE** | `Grey/5 / Grey/90` | `#f2f2f2 / #1a1a1a` |  |
-| `Background/background-tertiary` | `--background-tertiary` | `background-tertiary` | **NO CHANGE** | `Grey/0 / Grey/80` | `#ffffff / #333333` |  |
+| `Background/background-secondary` | `--background-secondary` | `background-secondary` | **NO CHANGE** | `Grey/5 / Grey/90` | `#f2f2f7 / #1c1c1e` |  |
+| `Background/background-tertiary` | `--background-tertiary` | `background-tertiary` | **NO CHANGE** | `Grey/0 / Grey/80` | `#ffffff / #2c2c2e` |  |
 | `Background/background-inverse` | `--background-inverse` | – | **NEW** | `Grey/100 / Grey/0` | `#000000 / #ffffff` |  |
 | `Background/background-brand` | `--background-brand` | `background-yellow-100` | **SPLIT** | `Yellow/100 / Yellow/100` | `#f2f93c / #f2f93c` |  |
-| `Background/background-grouped` | `--background-grouped` | – | **NEW** | `Grey/5 / Grey/100` | `#f2f2f2 / #000000` |  |
+| `Background/background-grouped` | `--background-grouped` | – | **NEW** | `Grey/5 / Grey/100` | `#f2f2f7 / #000000` |  |
 | `Accent/Yellow/25` | `--accent-yellow-25` | `background-yellow-25` | **UPDATED** | `Yellow/25 / Yellow/25` | `#fcfece / #fcfece` |  |
 | `Accent/Yellow/50` | `--accent-yellow-50` | `background-yellow-50` | **UPDATED** | `Yellow/50 / Yellow/50` | `#f9fc9e / #f9fc9e` |  |
 | `Accent/Yellow/75` | `--accent-yellow-75` | `background-yellow-75` | **UPDATED** | `Yellow/75 / Yellow/75` | `#f5fb6d / #f5fb6d` |  |
@@ -506,12 +509,12 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Domain/Asset allocation/unit-trust` | `--domain-asset-allocation-unit-trust` | – | **NEW** | `Yellow/130 / Yellow/100` | `#cad206 / #f2f93c` |  |
 | `Domain/Asset allocation/derivatives` | `--domain-asset-allocation-derivatives` | – | **NEW** | `Red/145 / Red/100` | `#9d0606 / #f73232` |  |
 | `Domain/Asset allocation/warrant` | `--domain-asset-allocation-warrant` | – | **NEW** | `Purple/100 / Purple/100` | `#aa46c3 / #aa46c3` |  |
-| `Domain/Asset allocation/miscellaneous` | `--domain-asset-allocation-miscellaneous` | – | **NEW** | `Navy/50 / Grey/40` | `#808b95 / #999999` |  |
+| `Domain/Asset allocation/miscellaneous` | `--domain-asset-allocation-miscellaneous` | – | **NEW** | `Navy/50 / Grey/40` | `#808b95 / #99999e` |  |
 | `Domain/Multi-asset/equity` | `--domain-multi-asset-equity` | – | **NEW** | `Purple/100 / Purple/100` | `#aa46c3 / #aa46c3` |  |
 | `Domain/Multi-asset/thai-equity` | `--domain-multi-asset-thai-equity` | – | **NEW** | `Indigo/100 / Indigo/75` | `#1817e7 / #5251ed` |  |
 | `Domain/Multi-asset/gold` | `--domain-multi-asset-gold` | – | **NEW** | `Yellow/120 / Yellow/100` | `#e7f007 / #f2f93c` |  |
 | `Domain/Multi-asset/cash` | `--domain-multi-asset-cash` | – | **NEW** | `Green/150 / Green/110` | `#007435 / #00d060` |  |
-| `Domain/Multi-asset/mutual-fund` | `--domain-multi-asset-mutual-fund` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
+| `Domain/Multi-asset/mutual-fund` | `--domain-multi-asset-mutual-fund` | – | **NEW** | `Navy/100 / Navy/60` | `#01172b / #677480` |  |
 | `Domain/Multi-asset/tax-saving` | `--domain-multi-asset-tax-saving` | – | **NEW** | `Blue/135 / Blue/100` | `#009eda / #50cfff` |  |
 | `Domain/Multi-asset/esavings` | `--domain-multi-asset-esavings` | – | **NEW** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
 | `Domain/Multi-asset/cryptocurrency` | `--domain-multi-asset-cryptocurrency` | – | **NEW** | `Red/135 / Red/110` | `#ba0707 / #f61515` |  |
@@ -519,14 +522,14 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Domain/Multi-asset/p2p-lending` | `--domain-multi-asset-p2p-lending` | – | **NEW** | `Orange/100 / Orange/100` | `#f26414 / #f26414` |  |
 | `Domain/Mutual fund/equity` | `--domain-mutual-fund-equity` | – | **NEW** | `Purple/100 / Purple/100` | `#aa46c3 / #aa46c3` |  |
 | `Domain/Mutual fund/fixed-income` | `--domain-mutual-fund-fixed-income` | – | **NEW** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
-| `Domain/Mutual fund/balanced` | `--domain-mutual-fund-balanced` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
+| `Domain/Mutual fund/balanced` | `--domain-mutual-fund-balanced` | – | **NEW** | `Navy/100 / Navy/60` | `#01172b / #677480` |  |
 | `Domain/Mutual fund/reits` | `--domain-mutual-fund-reits` | – | **NEW** | `Blue/135 / Blue/100` | `#009eda / #50cfff` |  |
 | `Domain/Mutual fund/commodities` | `--domain-mutual-fund-commodities` | – | **NEW** | `Yellow/120 / Yellow/100` | `#e7f007 / #f2f93c` |  |
 | `Domain/Tax saving/ssf` | `--domain-tax-saving-ssf` | `element-ssf` | **UPDATED** | `Blue/135 / Blue/100` | `#009eda / #50cfff` | v2 dropped v1's tax-saving colours; v3 brings them back as a Domain set. |
 | `Domain/Tax saving/rmf` | `--domain-tax-saving-rmf` | `element-rmf` | **UPDATED** | `Purple/115 / Purple/100` | `#9337aa / #aa46c3` |  |
 | `Domain/Tax saving/thaiesg` | `--domain-tax-saving-thaiesg` | `element-tesg` | **UPDATED** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
 | `Domain/Tax saving/thaiesgx` | `--domain-tax-saving-thaiesgx` | `element-tesgx` | **UPDATED** | `Green/135 / Green/110` | `#009646 / #00d060` |  |
-| `Domain/Tax saving/ltf` | `--domain-tax-saving-ltf` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
+| `Domain/Tax saving/ltf` | `--domain-tax-saving-ltf` | – | **NEW** | `Navy/100 / Navy/60` | `#01172b / #677480` |  |
 | `Risk/Suitability/suitability-01` | `--suitability-01` | – | **NEW** | `Green/130 / Green/130` | `#00a24b / #00a24b` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Suitability/suitability-02` | `--suitability-02` | – | **NEW** | `Green/100 / Green/100` | `#00e76b / #00e76b` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Suitability/suitability-03` | `--suitability-03` | – | **NEW** | `Yellow/120 / Yellow/100` | `#e7f007 / #f2f93c` | A risk gauge or mark fill, always shown with the level's number or name. |
@@ -550,7 +553,7 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Risk/Credit rating/credit-bbb-plus` | `--credit-bbb-plus` | – | **NEW** | `Orange/65 / Orange/45` | `#f79a66 / #f9b995` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Credit rating/credit-bbb` | `--credit-bbb` | – | **NEW** | `Orange/100 / Orange/75` | `#f26414 / #f58b4f` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Credit rating/credit-bbb-minus` | `--credit-bbb-minus` | – | **NEW** | `Orange/125 / Orange/105` | `#ba4a0a / #ec5d0d` | A risk gauge or mark fill, always shown with the level's number or name. |
-| `Risk/Credit rating/credit-other` | `--credit-other` | – | **NEW** | `Navy/25 / Grey/50` | `#c0c5ca / #808080` | A risk gauge or mark fill, always shown with the level's number or name. |
+| `Risk/Credit rating/credit-other` | `--credit-other` | – | **NEW** | `Navy/25 / Grey/50` | `#c0c5ca / #7c7c80` | A risk gauge or mark fill, always shown with the level's number or name. |
 
 ## Button, Tag, Banner and Notification
 
@@ -593,17 +596,17 @@ v1 had no tokens for tags: they were drawn from shared colours such as `backgrou
 | `Button/button-disabled` | `--button-disabled` | `button-disabled` | **NO CHANGE** | `Navy/10A / White/10A` | `#01172b1a / #ffffff1a` |  |
 | `Button/button-tertiary-inverse-hover` | `--button-tertiary-inverse-hover` | – | **NEW** | `White/12A / Navy/12A` | `#ffffff1f / #01172b1f` |  |
 | `Button/button-tertiary-inverse-active` | `--button-tertiary-inverse-active` | – | **NEW** | `White/15A / Navy/15A` | `#ffffff26 / #01172b26` |  |
-| `Button/button-inverse` | `--button-inverse` | – | **NEW** | `Grey/0 / Grey/90` | `#ffffff / #1a1a1a` | On a fill that inverts with the mode. |
-| `Button/button-inverse-hover` | `--button-inverse-hover` | – | **NEW** | `Grey/10 / Grey/85` | `#e6e6e6 / #262626` |  |
-| `Button/button-inverse-active` | `--button-inverse-active` | – | **NEW** | `Grey/15 / Grey/80` | `#d9d9d9 / #333333` |  |
+| `Button/button-inverse` | `--button-inverse` | – | **NEW** | `Grey/0 / Grey/90` | `#ffffff / #1c1c1e` | On a fill that inverts with the mode. |
+| `Button/button-inverse-hover` | `--button-inverse-hover` | – | **NEW** | `Grey/10 / Grey/85` | `#e5e5ea / #242426` |  |
+| `Button/button-inverse-active` | `--button-inverse-active` | – | **NEW** | `Grey/15 / Grey/75` | `#d9d9de / #333335` |  |
 | `Button/button-inverse-disabled` | `--button-inverse-disabled` | – | **NEW** | `White/10A / Navy/10A` | `#ffffff1a / #01172b1a` |  |
-| `Button/button-secondary-inverse` | `--button-secondary-inverse` | – | **NEW** | `Grey/0 / Grey/80` | `#ffffff / #333333` | Solid in v3; v2's let the fill through. |
-| `Button/button-secondary-inverse-hover` | `--button-secondary-inverse-hover` | – | **NEW** | `Grey/10 / Grey/75` | `#e6e6e6 / #404040` |  |
-| `Button/button-secondary-inverse-active` | `--button-secondary-inverse-active` | – | **NEW** | `Grey/15 / Grey/75` | `#d9d9d9 / #404040` |  |
+| `Button/button-secondary-inverse` | `--button-secondary-inverse` | – | **NEW** | `Grey/0 / Grey/75` | `#ffffff / #333335` | Solid in v3; v2's let the fill through. |
+| `Button/button-secondary-inverse-hover` | `--button-secondary-inverse-hover` | – | **NEW** | `Grey/10 / Grey/70` | `#e5e5ea / #3a3a3c` |  |
+| `Button/button-secondary-inverse-active` | `--button-secondary-inverse-active` | – | **NEW** | `Grey/15 / Grey/70` | `#d9d9de / #3a3a3c` |  |
 | `Tag/White/Primary/background` | `--tag-white-primary-background` | – | **NEW** | `Navy/25 / Navy/25` | `#c0c5ca / #c0c5ca` |  |
 | `Tag/White/Primary/background-hover` | `--tag-white-primary-background-hover` | – | **NEW** | `Navy/35 / Navy/35` | `#a6aeb5 / #a6aeb5` |  |
 | `Tag/White/Primary/background-disabled` | `--tag-white-primary-background-disabled` | – | **NEW** | `Navy/5 / Light Grey/12A` | `#f2f3f4 / #a6bfcc1f` |  |
-| `Tag/White/Primary/border` | `--tag-white-primary-border` | – | **NEW** | `Grey/100 / Grey/50` | `#000000 / #808080` |  |
+| `Tag/White/Primary/border` | `--tag-white-primary-border` | – | **NEW** | `Grey/100 / Grey/50` | `#000000 / #7c7c80` |  |
 | `Tag/White/Primary/border-disabled` | `--tag-white-primary-border-disabled` | – | **NEW** | `Tag/White/Primary/background-disabled / Tag/White/Primary/background-disabled` | `#f2f3f4 / #a6bfcc1f` |  |
 | `Tag/White/Primary/color` | `--tag-white-primary-color` | – | **NEW** | `Navy/100 / Navy/100` | `#01172b / #01172b` |  |
 | `Tag/White/Primary/color-disabled` | `--tag-white-primary-color-disabled` | – | **NEW** | `text-disabled / text-disabled` | `#00000073 / #ffffff73` |  |
@@ -670,17 +673,17 @@ v1 had no tokens for tags: they were drawn from shared colours such as `backgrou
 | `Tag/Light Grey/Primary/border-disabled` | `--tag-light-grey-primary-border-disabled` | – | **NEW** | `Tag/Light Grey/Primary/background-disabled / Tag/Light Grey/Primary/background-disabled` | `#fbfcfc / #ffffff1f` |  |
 | `Tag/Light Grey/Primary/color` | `--tag-light-grey-primary-color` | – | **NEW** | `text-on-color / text-on-color` | `#ffffff / #ffffff` |  |
 | `Tag/Light Grey/Primary/color-disabled` | `--tag-light-grey-primary-color-disabled` | – | **NEW** | `text-disabled / text-disabled` | `#00000073 / #ffffff73` |  |
-| `Tag/Light Grey/Secondary/background` | `--tag-light-grey-secondary-background` | – | **NEW** | `Grey/5 / White/12A` | `#f2f2f2 / #ffffff1f` |  |
-| `Tag/Light Grey/Secondary/background-hover` | `--tag-light-grey-secondary-background-hover` | – | **NEW** | `Grey/10 / White/18A` | `#e6e6e6 / #ffffff2e` |  |
+| `Tag/Light Grey/Secondary/background` | `--tag-light-grey-secondary-background` | – | **NEW** | `Grey/5 / White/12A` | `#f2f2f7 / #ffffff1f` |  |
+| `Tag/Light Grey/Secondary/background-hover` | `--tag-light-grey-secondary-background-hover` | – | **NEW** | `Grey/10 / White/18A` | `#e5e5ea / #ffffff2e` |  |
 | `Tag/Light Grey/Secondary/background-disabled` | `--tag-light-grey-secondary-background-disabled` | – | **NEW** | `Light Grey/5 / White/12A` | `#fbfcfc / #ffffff1f` |  |
 | `Tag/Light Grey/Secondary/border` | `--tag-light-grey-secondary-border` | – | **NEW** | `Tag/Light Grey/Secondary/color / Tag/Light Grey/Secondary/color` | `#436476 / #bccfd9` |  |
 | `Tag/Light Grey/Secondary/border-disabled` | `--tag-light-grey-secondary-border-disabled` | – | **NEW** | `Tag/Light Grey/Secondary/background-disabled / Tag/Light Grey/Secondary/background-disabled` | `#fbfcfc / #ffffff1f` |  |
 | `Tag/Light Grey/Secondary/color` | `--tag-light-grey-secondary-color` | – | **NEW** | `Light Grey/150 / Light Grey/75` | `#436476 / #bccfd9` |  |
 | `Tag/Light Grey/Secondary/color-disabled` | `--tag-light-grey-secondary-color-disabled` | – | **NEW** | `text-disabled / text-disabled` | `#00000073 / #ffffff73` |  |
 | `Tag/Light Grey/Tertiary/background` | `--tag-light-grey-tertiary-background` | – | **NEW** | `White/0 / White/0` | `#ffffff00 / #ffffff00` |  |
-| `Tag/Light Grey/Tertiary/background-hover` | `--tag-light-grey-tertiary-background-hover` | – | **NEW** | `Grey/10 / White/18A` | `#e6e6e6 / #ffffff2e` |  |
+| `Tag/Light Grey/Tertiary/background-hover` | `--tag-light-grey-tertiary-background-hover` | – | **NEW** | `Grey/10 / White/18A` | `#e5e5ea / #ffffff2e` |  |
 | `Tag/Light Grey/Tertiary/background-disabled` | `--tag-light-grey-tertiary-background-disabled` | – | **NEW** | `White/0 / White/0` | `#ffffff00 / #ffffff00` |  |
-| `Tag/Light Grey/Tertiary/border` | `--tag-light-grey-tertiary-border` | – | **NEW** | `Grey/15 / White/25A` | `#d9d9d9 / #ffffff40` |  |
+| `Tag/Light Grey/Tertiary/border` | `--tag-light-grey-tertiary-border` | – | **NEW** | `Grey/15 / White/25A` | `#d9d9de / #ffffff40` |  |
 | `Tag/Light Grey/Tertiary/border-disabled` | `--tag-light-grey-tertiary-border-disabled` | – | **NEW** | `Light Grey/10 / White/18A` | `#f6f9fa / #ffffff2e` |  |
 | `Tag/Light Grey/Tertiary/color` | `--tag-light-grey-tertiary-color` | – | **NEW** | `Light Grey/150 / Light Grey/75` | `#436476 / #bccfd9` |  |
 | `Tag/Light Grey/Tertiary/color-disabled` | `--tag-light-grey-tertiary-color-disabled` | – | **NEW** | `text-disabled / text-disabled` | `#00000073 / #ffffff73` |  |
@@ -825,7 +828,7 @@ v1 had no tokens for tags: they were drawn from shared colours such as `backgrou
 | `Banner/Warning/Secondary/background` | `--banner-warning-secondary-background` | – | **NEW** | `background-primary / background-primary` | `#ffffff / #000000` |  |
 | `Banner/Warning/Secondary/border` | `--banner-warning-secondary-border` | – | **NEW** | `border-subtle / border-subtle` | `#0000001f / #ffffff2e` |  |
 | `Banner/Warning/Secondary/text` | `--banner-warning-secondary-text` | – | **NEW** | `text-primary / text-primary` | `#000000d9 / #ffffff` |  |
-| `Banner/Warning/Secondary/icon` | `--banner-warning-secondary-icon` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f26414` |  |
+| `Banner/Warning/Secondary/icon` | `--banner-warning-secondary-icon` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f36c20` |  |
 | `Banner/Error/Primary/background` | `--banner-error-primary-background` | – | **NEW** | `notification-error-background / notification-error-background` | `#fff5f5 / #f7323226` |  |
 | `Banner/Error/Primary/border` | `--banner-error-primary-border` | – | **NEW** | `notification-error-background / Red/0A` | `#fff5f5 / #f7323200` |  |
 | `Banner/Error/Primary/text` | `--banner-error-primary-text` | – | **NEW** | `text-primary / text-primary` | `#000000d9 / #ffffff` |  |
@@ -1094,7 +1097,7 @@ All values: [Chart tokens](../../foundations/tokens/chart.md).
 | `Chart/chart-band-downside` | `--chart-band-downside` | – | **NEW** | `Green/110 / Green/145` | `#00d060 / #007f3b` |  |
 | `Chart/chart-band-normal` | `--chart-band-normal` | – | **NEW** | `Green/60 / Green/160` | `#66f1a6 / #005c2b` |  |
 | `Chart/chart-band-upside` | `--chart-band-upside` | – | **NEW** | `Green/20 / Green/175` | `#ccfae1 / #003a1b` |  |
-| `Chart/chart-empty` | `--chart-empty` | `chart-empty` | **NO CHANGE** | `Navy/8 / Grey/80` | `#ebecee / #333333` |  |
+| `Chart/chart-empty` | `--chart-empty` | `chart-empty` | **NO CHANGE** | `Navy/8 / Grey/75` | `#ebecee / #333335` |  |
 | `Chart/chart-gridline` | `--chart-gridline` | – | **NEW** | `Navy/12A / White/15A` | `#01172b1f / #ffffff26` |  |
 | `Chart/chart-gridline-subtle` | `--chart-gridline-subtle` | – | **NEW** | `Navy/5A / White/8A` | `#01172b0d / #ffffff14` |  |
 | `Chart/chart-line-01` | `--chart-line-01` | – | **NEW** | `Violet/105 / Violet/65` | `#643ebe / #9f87d8` | The same place in the order, a new colour. |
@@ -1110,12 +1113,12 @@ All values: [Chart tokens](../../foundations/tokens/chart.md).
 | `Chart/chart-median` | `--chart-median` | – | **NEW** | `Navy/100 / White/100` | `#01172b / #ffffff` |  |
 | `Chart/chart-negative` | `--chart-negative` | – | **NEW** | `Red/125 / Red/115` | `#d60808 / #f30909` |  |
 | `Chart/chart-negative-area` | `--chart-negative-area` | – | **NEW** | `Red/15A / Red/25A` | `#f7323226 / #f7323240` |  |
-| `Chart/chart-neutral` | `--chart-neutral` | – | **NEW** | `Navy/55 / Grey/50` | `#737f8a / #808080` |  |
-| `Chart/chart-not-classified` | `--chart-not-classified` | `chart-not-classified` | **NO CHANGE** | `Navy/25 / Grey/75` | `#c0c5ca / #404040` |  |
-| `Chart/chart-other` | `--chart-other` | `chart-miscellaneous` | **UPDATED** | `Navy/50 / Grey/40` | `#808b95 / #999999` |  |
+| `Chart/chart-neutral` | `--chart-neutral` | – | **NEW** | `Navy/55 / Grey/50` | `#737f8a / #7c7c80` |  |
+| `Chart/chart-not-classified` | `--chart-not-classified` | `chart-not-classified` | **NO CHANGE** | `Navy/25 / Grey/70` | `#c0c5ca / #3a3a3c` |  |
+| `Chart/chart-other` | `--chart-other` | `chart-miscellaneous` | **UPDATED** | `Navy/50 / Grey/40` | `#808b95 / #99999e` |  |
 | `Chart/chart-positive` | `--chart-positive` | – | **NEW** | `Green/135 / Green/115` | `#009646 / #00c45b` |  |
 | `Chart/chart-positive-area` | `--chart-positive-area` | – | **NEW** | `Green/15A / Green/25A` | `#00e76b26 / #00e76b40` |  |
-| `Chart/chart-tax-saving-ltf` | `--chart-tax-saving-ltf` | – | **NEW** | `Navy/100 / Navy/65` | `#01172b / #5a6875` |  |
+| `Chart/chart-tax-saving-ltf` | `--chart-tax-saving-ltf` | – | **NEW** | `Navy/100 / Navy/60` | `#01172b / #677480` |  |
 | `Chart/chart-tax-saving-rmf` | `--chart-tax-saving-rmf` | `chart-tax-saving-rmf` | **NO CHANGE** | `Purple/115 / Purple/100` | `#9337aa / #aa46c3` |  |
 | `Chart/chart-tax-saving-ssf` | `--chart-tax-saving-ssf` | `chart-tax-saving-ssf` | **NO CHANGE** | `Blue/135 / Blue/100` | `#009eda / #50cfff` |  |
 | `Chart/chart-tax-saving-thaiesg` | `--chart-tax-saving-thaiesg` | `chart-tax-saving-tesg` | **UPDATED** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
@@ -1150,7 +1153,7 @@ All values: [Chart tokens](../../foundations/tokens/chart.md).
 | `Dividend/payout/03` | `--dividend-payout-03` | – | **NEW** | `Indigo/60 / Indigo/40` | `#7474f1 / #a3a2f5` |  |
 | `Dividend/payout/04` | `--dividend-payout-04` | – | **NEW** | `Indigo/85 / Indigo/55` | `#3b3aeb / #807ff2` |  |
 | `Dividend/payout/05` | `--dividend-payout-05` | – | **NEW** | `Indigo/130 / Indigo/70` | `#1110a2 / #5d5dee` |  |
-| `Dividend/payout/none` | `--dividend-payout-none` | – | **NEW** | `Navy/8 / Grey/80` | `#ebecee / #333333` |  |
+| `Dividend/payout/none` | `--dividend-payout-none` | – | **NEW** | `Navy/8 / Grey/75` | `#ebecee / #333335` |  |
 | `Categorical/1-color group/01` | `--categorical-1-color-group-01` | – | **NEW** | `Violet/105 / Indigo/130 / Teal/155 / Blue/135 / White/100` | `#643ebe / #1110a2 / #1d5a4b / #009eda / #ffffff` |  |
 | `Categorical/2-color group/01` | `--categorical-2-color-group-01` | – | **NEW** | `Violet/105 / Indigo/55 / Magenta/145 / Blue/135 / Teal/120` | `#643ebe / #807ff2 / #9d0651 / #009eda / #34a085` |  |
 | `Categorical/2-color group/02` | `--categorical-2-color-group-02` | – | **NEW** | `Teal/120 / Red/170 / Red/170 / Teal/155 / Indigo/130` | `#34a085 / #560303 / #560303 / #1d5a4b / #1110a2` |  |

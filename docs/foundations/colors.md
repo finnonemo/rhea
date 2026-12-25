@@ -45,7 +45,7 @@ A CSS variable takes the last part of the token's path when that says its group,
   /* Primitives: the only place a hex is written */
   --black-85a: #000000d9;
   --white-100: #ffffff;
-  --grey-90: #1a1a1a;
+  --grey-90: #1c1c1e;
   --green-100: #00e76b;
 
   /* Theme */

@@ -15,8 +15,8 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `text-on-color-disabled` | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) |
 | `text-on-brand` | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) |
 | `text-helper` | `Black/65A` (#000000a6) | `White/65A` (#ffffffa6) |
-| `text-positive` | `Green/155` (#006830) | `Green/110` (#00d060) |
-| `text-negative` | `Red/145` (#9d0606) | `Red/50` (#fb9999) |
+| `text-positive` | `Green/155` (#006830) | `Green/105` (#00db66) |
+| `text-negative` | `Red/145` (#9d0606) | `Red/45` (#fba3a3) |
 | `text-inverse` | `White/100` (#ffffff) | `Black/85A` (#000000d9) |
 | `text-disabled` | `Black/45A` (#00000073) | `White/45A` (#ffffff73) |
 | `text-inverse-disabled` | `White/45A` (#ffffff73) | `Black/45A` (#00000073) |
@@ -32,7 +32,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `icon-on-color-disabled` | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) |
 | `icon-on-brand` | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) |
 | `icon-positive` | `Green/135` (#009646) | `Green/115` (#00c45b) |
-| `icon-warning` | `Orange/115` (#d3540c) | `Orange/100` (#f26414) |
+| `icon-warning` | `Orange/115` (#d3540c) | `Orange/95` (#f36c20) |
 | `icon-negative` | `Red/145` (#9d0606) | `Red/50` (#fb9999) |
 | `icon-inverse` | `White/100` (#ffffff) | `Black/85A` (#000000d9) |
 | `icon-disabled` | `Black/45A` (#00000073) | `White/45A` (#ffffff73) |
@@ -65,7 +65,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | Token | Light | Dark |
 |---|---|---|
 | `support-success` | `Green/135` (#009646) | `Green/115` (#00c45b) |
-| `support-warning` | `Orange/115` (#d3540c) | `Orange/100` (#f26414) |
+| `support-warning` | `Orange/115` (#d3540c) | `Orange/95` (#f36c20) |
 | `support-error` | `Red/125` (#d60808) | `Red/115` (#f30909) |
 | `support-info` | `Indigo/100` (#1817e7) | `Indigo/50` (#8c8bf3) |
 | `support-caution-major` | `Navy/150` (#000b16) | `Navy/35` (#a6aeb5) |
@@ -86,7 +86,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 |---|---|---|
 | `status-primary` | `Green/125` (#00ad50) | `White/100` (#ffffff) |
 | `status-success` | `support-success` (#009646) | `support-success` (#00c45b) |
-| `status-warning` | `support-warning` (#d3540c) | `support-warning` (#f26414) |
+| `status-warning` | `support-warning` (#d3540c) | `support-warning` (#f36c20) |
 | `status-error` | `support-error` (#d60808) | `support-error` (#f30909) |
 | `status-info` | `support-info` (#1817e7) | `support-info` (#8c8bf3) |
 | `status-caution-major` | `support-caution-major` (#000b16) | `support-caution-major` (#a6aeb5) |
@@ -96,9 +96,9 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 
 | Token | Light | Dark |
 |---|---|---|
-| `skeleton-element` | `Navy/15` (#d9dcdf) | `Grey/80` (#333333) |
-| `skeleton-background` | `Navy/10` (#e6e8ea) | `Grey/85` (#262626) |
-| `skeleton-element-inverse` | `Grey/80` (#333333) | `Navy/15` (#d9dcdf) |
+| `skeleton-element` | `Navy/15` (#d9dcdf) | `Grey/70` (#3a3a3c) |
+| `skeleton-background` | `Navy/10` (#e6e8ea) | `Grey/80` (#2c2c2e) |
+| `skeleton-element-inverse` | `Grey/75` (#333335) | `Navy/15` (#d9dcdf) |
 
 ## Miscellaneous
 
@@ -107,7 +107,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `highlight` | `Indigo/10A` (#1817e71a) | `Indigo/25A` (#1817e740) |
 | `interactive` | `Indigo/75` (#5251ed) | `Indigo/50` (#8c8bf3) |
 | `overlay` | `Black/20A` (#00000033) | `Black/50A` (#00000080) |
-| `toggle-off` | `Grey/50` (#808080) | `Grey/50` (#808080) |
+| `toggle-off` | `Grey/50` (#7c7c80) | `Grey/50` (#7c7c80) |
 | `segmented-control-selected` | `White/100` (#ffffff) | `White/25A` (#ffffff40) |
 
 ## Notification
@@ -136,7 +136,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `link-primary-hover` | `Indigo/115` (#1414c4) | `Indigo/20` (#d1d1fa) |
 | `link-inverse` | `Indigo/50` (#8c8bf3) | `Indigo/100` (#1817e7) |
 | `link-secondary` | `Indigo/115` (#1414c4) | `Indigo/20` (#d1d1fa) |
-| `link-visited` | `Violet/100` (#6b46c3) | `Purple/75` (#bf74d2) |
+| `link-visited` | `Violet/100` (#6b46c3) | `Purple/70` (#c47ed5) |
 
 ## Button
 
@@ -160,13 +160,13 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `button-disabled` | `Navy/10A` (#01172b1a) | `White/10A` (#ffffff1a) |
 | `button-tertiary-inverse-hover` | `White/12A` (#ffffff1f) | `Navy/12A` (#01172b1f) |
 | `button-tertiary-inverse-active` | `White/15A` (#ffffff26) | `Navy/15A` (#01172b26) |
-| `button-inverse` | `Grey/0` (#ffffff) | `Grey/90` (#1a1a1a) |
-| `button-inverse-hover` | `Grey/10` (#e6e6e6) | `Grey/85` (#262626) |
-| `button-inverse-active` | `Grey/15` (#d9d9d9) | `Grey/80` (#333333) |
+| `button-inverse` | `Grey/0` (#ffffff) | `Grey/90` (#1c1c1e) |
+| `button-inverse-hover` | `Grey/10` (#e5e5ea) | `Grey/85` (#242426) |
+| `button-inverse-active` | `Grey/15` (#d9d9de) | `Grey/75` (#333335) |
 | `button-inverse-disabled` | `White/10A` (#ffffff1a) | `Navy/10A` (#01172b1a) |
-| `button-secondary-inverse` | `Grey/0` (#ffffff) | `Grey/80` (#333333) |
-| `button-secondary-inverse-hover` | `Grey/10` (#e6e6e6) | `Grey/75` (#404040) |
-| `button-secondary-inverse-active` | `Grey/15` (#d9d9d9) | `Grey/75` (#404040) |
+| `button-secondary-inverse` | `Grey/0` (#ffffff) | `Grey/75` (#333335) |
+| `button-secondary-inverse-hover` | `Grey/10` (#e5e5ea) | `Grey/70` (#3a3a3c) |
+| `button-secondary-inverse-active` | `Grey/15` (#d9d9de) | `Grey/70` (#3a3a3c) |
 
 ## Tag
 
@@ -175,7 +175,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `White/Primary/background` | `Navy/25` (#c0c5ca) | `Navy/25` (#c0c5ca) |
 | `White/Primary/background-hover` | `Navy/35` (#a6aeb5) | `Navy/35` (#a6aeb5) |
 | `White/Primary/background-disabled` | `Navy/5` (#f2f3f4) | `Light Grey/12A` (#a6bfcc1f) |
-| `White/Primary/border` | `Grey/100` (#000000) | `Grey/50` (#808080) |
+| `White/Primary/border` | `Grey/100` (#000000) | `Grey/50` (#7c7c80) |
 | `White/Primary/border-disabled` | `Tag/White/Primary/background-disabled` (#f2f3f4) | `Tag/White/Primary/background-disabled` (#a6bfcc1f) |
 | `White/Primary/color` | `Navy/100` (#01172b) | `Navy/100` (#01172b) |
 | `White/Primary/color-disabled` | `text-disabled` (#00000073) | `text-disabled` (#ffffff73) |
@@ -242,17 +242,17 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `Light Grey/Primary/border-disabled` | `Tag/Light Grey/Primary/background-disabled` (#fbfcfc) | `Tag/Light Grey/Primary/background-disabled` (#ffffff1f) |
 | `Light Grey/Primary/color` | `text-on-color` (#ffffff) | `text-on-color` (#ffffff) |
 | `Light Grey/Primary/color-disabled` | `text-disabled` (#00000073) | `text-disabled` (#ffffff73) |
-| `Light Grey/Secondary/background` | `Grey/5` (#f2f2f2) | `White/12A` (#ffffff1f) |
-| `Light Grey/Secondary/background-hover` | `Grey/10` (#e6e6e6) | `White/18A` (#ffffff2e) |
+| `Light Grey/Secondary/background` | `Grey/5` (#f2f2f7) | `White/12A` (#ffffff1f) |
+| `Light Grey/Secondary/background-hover` | `Grey/10` (#e5e5ea) | `White/18A` (#ffffff2e) |
 | `Light Grey/Secondary/background-disabled` | `Light Grey/5` (#fbfcfc) | `White/12A` (#ffffff1f) |
 | `Light Grey/Secondary/border` | `Tag/Light Grey/Secondary/color` (#436476) | `Tag/Light Grey/Secondary/color` (#bccfd9) |
 | `Light Grey/Secondary/border-disabled` | `Tag/Light Grey/Secondary/background-disabled` (#fbfcfc) | `Tag/Light Grey/Secondary/background-disabled` (#ffffff1f) |
 | `Light Grey/Secondary/color` | `Light Grey/150` (#436476) | `Light Grey/75` (#bccfd9) |
 | `Light Grey/Secondary/color-disabled` | `text-disabled` (#00000073) | `text-disabled` (#ffffff73) |
 | `Light Grey/Tertiary/background` | `White/0` (#ffffff00) | `White/0` (#ffffff00) |
-| `Light Grey/Tertiary/background-hover` | `Grey/10` (#e6e6e6) | `White/18A` (#ffffff2e) |
+| `Light Grey/Tertiary/background-hover` | `Grey/10` (#e5e5ea) | `White/18A` (#ffffff2e) |
 | `Light Grey/Tertiary/background-disabled` | `White/0` (#ffffff00) | `White/0` (#ffffff00) |
-| `Light Grey/Tertiary/border` | `Grey/15` (#d9d9d9) | `White/25A` (#ffffff40) |
+| `Light Grey/Tertiary/border` | `Grey/15` (#d9d9de) | `White/25A` (#ffffff40) |
 | `Light Grey/Tertiary/border-disabled` | `Light Grey/10` (#f6f9fa) | `White/18A` (#ffffff2e) |
 | `Light Grey/Tertiary/color` | `Light Grey/150` (#436476) | `Light Grey/75` (#bccfd9) |
 | `Light Grey/Tertiary/color-disabled` | `text-disabled` (#00000073) | `text-disabled` (#ffffff73) |
@@ -387,9 +387,9 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 
 | Token | Light | Dark |
 |---|---|---|
-| `layer-01` | `White/100` (#ffffff) | `Grey/90` (#1a1a1a) |
-| `layer-02` | `Navy/5` (#f2f3f4) | `Grey/85` (#262626) |
-| `layer-03` | `Navy/10` (#e6e8ea) | `Grey/75` (#404040) |
+| `layer-01` | `White/100` (#ffffff) | `Grey/90` (#1c1c1e) |
+| `layer-02` | `Navy/5` (#f2f3f4) | `Grey/80` (#2c2c2e) |
+| `layer-03` | `Navy/10` (#e6e8ea) | `Grey/70` (#3a3a3c) |
 | `layer-hover-01` | `Navy/5A` (#01172b0d) | `White/8A` (#ffffff14) |
 | `layer-hover-02` | `Navy/5A` (#01172b0d) | `White/8A` (#ffffff14) |
 | `layer-hover-03` | `Navy/5A` (#01172b0d) | `White/8A` (#ffffff14) |
@@ -410,11 +410,11 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | Token | Light | Dark |
 |---|---|---|
 | `background-primary` | `Grey/0` (#ffffff) | `Grey/100` (#000000) |
-| `background-secondary` | `Grey/5` (#f2f2f2) | `Grey/90` (#1a1a1a) |
-| `background-tertiary` | `Grey/0` (#ffffff) | `Grey/80` (#333333) |
+| `background-secondary` | `Grey/5` (#f2f2f7) | `Grey/90` (#1c1c1e) |
+| `background-tertiary` | `Grey/0` (#ffffff) | `Grey/80` (#2c2c2e) |
 | `background-inverse` | `Grey/100` (#000000) | `Grey/0` (#ffffff) |
 | `background-brand` | `Yellow/100` (#f2f93c) | `Yellow/100` (#f2f93c) |
-| `background-grouped` | `Grey/5` (#f2f2f2) | `Grey/100` (#000000) |
+| `background-grouped` | `Grey/5` (#f2f2f7) | `Grey/100` (#000000) |
 
 ## Accent
 
@@ -472,7 +472,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `Warning/Secondary/background` | `background-primary` (#ffffff) | `background-primary` (#000000) |
 | `Warning/Secondary/border` | `border-subtle` (#0000001f) | `border-subtle` (#ffffff2e) |
 | `Warning/Secondary/text` | `text-primary` (#000000d9) | `text-primary` (#ffffff) |
-| `Warning/Secondary/icon` | `support-warning` (#d3540c) | `support-warning` (#f26414) |
+| `Warning/Secondary/icon` | `support-warning` (#d3540c) | `support-warning` (#f36c20) |
 | `Error/Primary/background` | `notification-error-background` (#fff5f5) | `notification-error-background` (#f7323226) |
 | `Error/Primary/border` | `notification-error-background` (#fff5f5) | `Red/0A` (#f7323200) |
 | `Error/Primary/text` | `text-primary` (#000000d9) | `text-primary` (#ffffff) |
@@ -530,12 +530,12 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `Asset allocation/unit-trust` | `Yellow/130` (#cad206) | `Yellow/100` (#f2f93c) |
 | `Asset allocation/derivatives` | `Red/145` (#9d0606) | `Red/100` (#f73232) |
 | `Asset allocation/warrant` | `Purple/100` (#aa46c3) | `Purple/100` (#aa46c3) |
-| `Asset allocation/miscellaneous` | `Navy/50` (#808b95) | `Grey/40` (#999999) |
+| `Asset allocation/miscellaneous` | `Navy/50` (#808b95) | `Grey/40` (#99999e) |
 | `Multi-asset/equity` | `Purple/100` (#aa46c3) | `Purple/100` (#aa46c3) |
 | `Multi-asset/thai-equity` | `Indigo/100` (#1817e7) | `Indigo/75` (#5251ed) |
 | `Multi-asset/gold` | `Yellow/120` (#e7f007) | `Yellow/100` (#f2f93c) |
 | `Multi-asset/cash` | `Green/150` (#007435) | `Green/110` (#00d060) |
-| `Multi-asset/mutual-fund` | `Navy/100` (#01172b) | `Navy/65` (#5a6875) |
+| `Multi-asset/mutual-fund` | `Navy/100` (#01172b) | `Navy/60` (#677480) |
 | `Multi-asset/tax-saving` | `Blue/135` (#009eda) | `Blue/100` (#50cfff) |
 | `Multi-asset/esavings` | `Green/130` (#00a24b) | `Green/100` (#00e76b) |
 | `Multi-asset/cryptocurrency` | `Red/135` (#ba0707) | `Red/110` (#f61515) |
@@ -543,14 +543,14 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `Multi-asset/p2p-lending` | `Orange/100` (#f26414) | `Orange/100` (#f26414) |
 | `Mutual fund/equity` | `Purple/100` (#aa46c3) | `Purple/100` (#aa46c3) |
 | `Mutual fund/fixed-income` | `Green/130` (#00a24b) | `Green/100` (#00e76b) |
-| `Mutual fund/balanced` | `Navy/100` (#01172b) | `Navy/65` (#5a6875) |
+| `Mutual fund/balanced` | `Navy/100` (#01172b) | `Navy/60` (#677480) |
 | `Mutual fund/reits` | `Blue/135` (#009eda) | `Blue/100` (#50cfff) |
 | `Mutual fund/commodities` | `Yellow/120` (#e7f007) | `Yellow/100` (#f2f93c) |
 | `Tax saving/ssf` | `Blue/135` (#009eda) | `Blue/100` (#50cfff) |
 | `Tax saving/rmf` | `Purple/115` (#9337aa) | `Purple/100` (#aa46c3) |
 | `Tax saving/thaiesg` | `Green/130` (#00a24b) | `Green/100` (#00e76b) |
 | `Tax saving/thaiesgx` | `Green/135` (#009646) | `Green/110` (#00d060) |
-| `Tax saving/ltf` | `Navy/100` (#01172b) | `Navy/65` (#5a6875) |
+| `Tax saving/ltf` | `Navy/100` (#01172b) | `Navy/60` (#677480) |
 
 ## Risk
 
@@ -579,4 +579,4 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `Credit rating/credit-bbb-plus` | `Orange/65` (#f79a66) | `Orange/45` (#f9b995) |
 | `Credit rating/credit-bbb` | `Orange/100` (#f26414) | `Orange/75` (#f58b4f) |
 | `Credit rating/credit-bbb-minus` | `Orange/125` (#ba4a0a) | `Orange/105` (#ec5d0d) |
-| `Credit rating/credit-other` | `Navy/25` (#c0c5ca) | `Grey/50` (#808080) |
+| `Credit rating/credit-other` | `Navy/25` (#c0c5ca) | `Grey/50` (#7c7c80) |
