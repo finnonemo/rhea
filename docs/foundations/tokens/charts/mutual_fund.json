@@ -193,12 +193,12 @@
     },
     "balanced": {
       "01": {
-        "value": "{Navy.65}",
+        "value": "{Navy.60}",
         "type": "color",
         "prefix": "mutual_fund"
       },
       "02": {
-        "value": "{Navy.60}",
+        "value": "{Navy.50}",
         "type": "color",
         "prefix": "mutual_fund"
       },

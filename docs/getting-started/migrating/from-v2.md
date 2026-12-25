@@ -174,18 +174,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 454 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 457 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | VALUE CHANGED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|---|
-| Primitives | 315 | 0 | 183 | 0 | 0 | 12 | 120 |
+| Primitives | 319 | 0 | 184 | 0 | 0 | 12 | 123 |
 | Color | 186 | 10 | 57 | 43 | 0 | 30 | 46 |
 | Button, Tag, Banner and Notification | 296 | 3 | 185 | 15 | 0 | 31 | 62 |
 | Typography | 18 | 0 | 16 | 0 | 0 | 1 | 1 |
 | Spacing, Sizing and Radius | 34 | 0 | 14 | 0 | 0 | 7 | 13 |
 | Breakpoint and Layout | 137 | 0 | 3 | 1 | 4 | 2 | 127 |
 | Chart | 120 | 0 | 35 | 0 | 0 | 0 | 85 |
-| **All** | 1106 | 13 | 493 | 59 | 4 | 83 | 454 |
+| **All** | 1110 | 13 | 494 | 59 | 4 | 83 | 457 |
 
 ### Names in code
 
@@ -234,6 +234,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Grey/40` | `--grey-40` | – | **NEW** | `#99999e` |  |
 | `Grey/45` | `--grey-45` | – | **NEW** | `#8e8e93` |  |
 | `Grey/50` | `--grey-50` | – | **NEW** | `#7c7c80` |  |
+| `Grey/55` | `--grey-55` | – | **NEW** | `#636366` |  |
 | `Grey/60` | `--grey-60` | – | **NEW** | `#545456` |  |
 | `Grey/65` | `--grey-65` | – | **NEW** | `#48484a` |  |
 | `Grey/70` | `--grey-70` | – | **NEW** | `#3a3a3c` |  |
@@ -442,7 +443,6 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Orange/80` | `--orange-80` | – | **NEW** | `#f58343` |  |
 | `Orange/85` | `--orange-85` | `orange-opaque/85` | **UPDATED** | `#f47b37` |  |
 | `Orange/90` | `--orange-90` | – | **NEW** | `#f3742b` |  |
-| `Orange/95` | `--orange-95` | `orange-opaque/95` | **UPDATED** | `#f36c20` |  |
 | `Orange/100` | `--orange-100` | `orange-opaque/100`, `orange/100` | **MERGED** | `#f26414` |  |
 | `Orange/105` | `--orange-105` | `orange-opaque/105` | **UPDATED** | `#ec5d0d` | v2 was `#e65f13`. Its value changed too. |
 | `Orange/115` | `--orange-115` | `orange-opaque/115` | **UPDATED** | `#d3540c` | v2 was `#ce5511`. Its value changed too. |
@@ -455,13 +455,17 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Orange/15A` | `--orange-15a` | `orange/15` | **UPDATED** | `#f2641426` |  |
 | `Orange/12A` | `--orange-12a` | – | **NEW** | `#f264141f` |  |
 | `Orange/0A` | `--orange-0a` | – | **NEW** | `#f2641400` |  |
+| `Indigo/0` | `--indigo-0` | – | **NEW** | `#ffffff` |  |
+| `Indigo/3` | `--indigo-3` | `indigo-opaque/3` | **UPDATED** | `#f8f8fe` |  |
 | `Indigo/5` | `--indigo-5` | `indigo-opaque/5` | **UPDATED** | `#f3f3fe` |  |
 | `Indigo/10` | `--indigo-10` | `indigo-opaque/10` | **UPDATED** | `#e8e8fd` |  |
+| `Indigo/12` | `--indigo-12` | – | **NEW** | `#e3e3fc` |  |
 | `Indigo/15` | `--indigo-15` | `indigo-opaque/15` | **UPDATED** | `#dcdcfb` |  |
 | `Indigo/18` | `--indigo-18` | – | **NEW** | `#d5d5fb` |  |
 | `Indigo/20` | `--indigo-20` | – | **NEW** | `#d1d1fa` |  |
 | `Indigo/25` | `--indigo-25` | `indigo-opaque/25` | **UPDATED** | `#c5c5f9` |  |
 | `Indigo/30` | `--indigo-30` | – | **NEW** | `#bab9f8` |  |
+| `Indigo/35` | `--indigo-35` | `indigo-opaque/35` | **UPDATED** | `#aeaef7` |  |
 | `Indigo/40` | `--indigo-40` | – | **NEW** | `#a3a2f5` |  |
 | `Indigo/45` | `--indigo-45` | `indigo-opaque/45` | **UPDATED** | `#9797f4` |  |
 | `Indigo/50` | `--indigo-50` | `indigo-opaque/50` | **UPDATED** | `#8c8bf3` | v2 was `#8b8bf3`. Its value changed too. |
@@ -544,7 +548,7 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Icon/icon-on-color-disabled` | `--icon-on-color-disabled` | `icon/on-color-disabled` | **VALUE CHANGED** | `White/45A / White/45A` | `#ffffff73 / #ffffff73` | v2 was `#ffffff73 / #01172b73`. |
 | `Icon/icon-on-brand` | `--icon-on-brand` | – | **NEW** | `Black/85A / Black/85A` | `#000000d9 / #000000d9` |  |
 | `Icon/icon-positive` | `--icon-positive` | `icon/positive`, `icon/buy` | **MERGED** | `Green/135 / Green/115` | `#009646 / #00c45b` | v2 was `#007436 / #009646`. Its value changed too. |
-| `Icon/icon-warning` | `--icon-warning` | – | **NEW** | `Orange/115 / Orange/95` | `#d3540c / #f36c20` |  |
+| `Icon/icon-warning` | `--icon-warning` | – | **NEW** | `Orange/115 / Orange/90` | `#d3540c / #f3742b` |  |
 | `Icon/icon-negative` | `--icon-negative` | `icon/negative`, `icon/error`, `icon/sell` | **MERGED** | `Red/145 / Red/50` | `#9d0606 / #fb9999` | v2 was `#f73232 / #f73232`. Its value changed too. |
 | `Icon/icon-inverse` | `--icon-inverse` | `icon/inverse` | **VALUE CHANGED** | `White/100 / Black/85A` | `#ffffff / #000000d9` | v2 was `#ffffff / #01172b`. |
 | `Icon/icon-disabled` | `--icon-disabled` | `icon/disabled` | **VALUE CHANGED** | `Black/45A / White/45A` | `#00000073 / #ffffff73` | v2 was `#01172b73 / #ffffff73`. |
@@ -562,7 +566,7 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Border/border-inverse` | `--border-inverse` | `border/inverse` | **VALUE CHANGED** | `White/100 / Black/100` | `#ffffff / #000000` | v2 was `#ffffff / #01172b`. |
 | `Border/border-disabled` | `--border-disabled` | `border/disabled` | **NO CHANGE** | `Navy/45A / White/45A` | `#01172b73 / #ffffff73` |  |
 | `Support/support-success` | `--support-success` | `support/success` | **VALUE CHANGED** | `Green/135 / Green/115` | `#009646 / #00c45b` | v2 was `#00ad50 / #00ad50`. |
-| `Support/support-warning` | `--support-warning` | `support/warning` | **VALUE CHANGED** | `Orange/115 / Orange/95` | `#d3540c / #f36c20` | v2 was `#f26414 / #f26414`. |
+| `Support/support-warning` | `--support-warning` | `support/warning` | **VALUE CHANGED** | `Orange/115 / Orange/90` | `#d3540c / #f3742b` | v2 was `#f26414 / #f26414`. |
 | `Support/support-error` | `--support-error` | `support/error` | **VALUE CHANGED** | `Red/125 / Red/115` | `#d60808 / #f30909` | v2 was `#f73232 / #f73232`. |
 | `Support/support-info` | `--support-info` | `support/info` | **VALUE CHANGED** | `Indigo/100 / Indigo/50` | `#1817e7 / #8c8bf3` | v2 was `#01172b / #01172b`. |
 | `Support/support-caution-major` | `--support-caution-major` | `support/caution-major` | **VALUE CHANGED** | `Navy/150 / Navy/35` | `#000b16 / #a6aeb5` | v2 was `#01172b / #01172b`. |
@@ -573,7 +577,7 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Focus/focus-inverse` | `--focus-inverse` | `focus/inverse` | **VALUE CHANGED** | `White/100 / Black/100` | `#ffffff / #000000` | v2 was `#ffffff / #01172b`. |
 | `Status/status-primary` | `--status-primary` | – | **NEW** | `Green/125 / White/100` | `#00ad50 / #ffffff` | Status dots and badges. Each `status-*` aliases its `support-*` token. |
 | `Status/status-success` | `--status-success` | – | **NEW** | `support-success / support-success` | `#009646 / #00c45b` |  |
-| `Status/status-warning` | `--status-warning` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f36c20` |  |
+| `Status/status-warning` | `--status-warning` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f3742b` |  |
 | `Status/status-error` | `--status-error` | – | **NEW** | `support-error / support-error` | `#d60808 / #f30909` |  |
 | `Status/status-info` | `--status-info` | – | **NEW** | `support-info / support-info` | `#1817e7 / #8c8bf3` |  |
 | `Status/status-caution-major` | `--status-caution-major` | – | **NEW** | `support-caution-major / support-caution-major` | `#000b16 / #a6aeb5` |  |
@@ -985,7 +989,7 @@ v2 had no Banner tokens, and gave a tag's icon a colour of its own; in v3 the ic
 | `Banner/Warning/Secondary/background` | `--banner-warning-secondary-background` | – | **NEW** | `background-primary / background-primary` | `#ffffff / #000000` |  |
 | `Banner/Warning/Secondary/border` | `--banner-warning-secondary-border` | – | **NEW** | `border-subtle / border-subtle` | `#0000001f / #ffffff2e` |  |
 | `Banner/Warning/Secondary/text` | `--banner-warning-secondary-text` | – | **NEW** | `text-primary / text-primary` | `#000000d9 / #ffffff` |  |
-| `Banner/Warning/Secondary/icon` | `--banner-warning-secondary-icon` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f36c20` |  |
+| `Banner/Warning/Secondary/icon` | `--banner-warning-secondary-icon` | – | **NEW** | `support-warning / support-warning` | `#d3540c / #f3742b` |  |
 | `Banner/Error/Primary/background` | `--banner-error-primary-background` | – | **NEW** | `notification-error-background / notification-error-background` | `#fff5f5 / #f7323226` |  |
 | `Banner/Error/Primary/border` | `--banner-error-primary-border` | – | **NEW** | `notification-error-background / Red/0A` | `#fff5f5 / #f7323200` |  |
 | `Banner/Error/Primary/text` | `--banner-error-primary-text` | – | **NEW** | `text-primary / text-primary` | `#000000d9 / #ffffff` |  |
@@ -1282,7 +1286,7 @@ v2's side is (v2) Extensions / Charts, which had Light only. Its asset class, se
 | `Chart/chart-negative` | `--chart-negative` | `Performance/Negative/100` | **UPDATED** | `Red/125 / Red/115` | `#d60808 / #f30909` | v2 was `#f73232 (Light only)`. Its value changed too. |
 | `Chart/chart-negative-area` | `--chart-negative-area` | – | **NEW** | `Red/15A / Red/25A` | `#f7323226 / #f7323240` |  |
 | `Chart/chart-neutral` | `--chart-neutral` | `Performance/Neutral/100` | **UPDATED** | `Navy/55 / Grey/50` | `#737f8a / #7c7c80` | v2 was `#01172b (Light only)`. Its value changed too. |
-| `Chart/chart-not-classified` | `--chart-not-classified` | `Miscellaneous/not-classified` | **UPDATED** | `Navy/25 / Grey/70` | `#c0c5ca / #3a3a3c` | v2 was `#bfc5ca (Light only)`. Its value changed too. |
+| `Chart/chart-not-classified` | `--chart-not-classified` | `Miscellaneous/not-classified` | **UPDATED** | `Navy/25 / Grey/55` | `#c0c5ca / #636366` | v2 was `#bfc5ca (Light only)`. Its value changed too. |
 | `Chart/chart-other` | `--chart-other` | `Miscellaneous/miscellaneous` | **UPDATED** | `Navy/50 / Grey/40` | `#808b95 / #99999e` | v2 was `#d9dcdf (Light only)`. Its value changed too. |
 | `Chart/chart-positive` | `--chart-positive` | `Performance/Positive/100` | **UPDATED** | `Green/135 / Green/115` | `#009646 / #00c45b` | v2 was `#00e76b (Light only)`. Its value changed too. |
 | `Chart/chart-positive-area` | `--chart-positive-area` | – | **NEW** | `Green/15A / Green/25A` | `#00e76b26 / #00e76b40` |  |
@@ -1291,8 +1295,8 @@ v2's side is (v2) Extensions / Charts, which had Light only. Its asset class, se
 | `Chart/chart-tax-saving-ssf` | `--chart-tax-saving-ssf` | – | **NEW** | `Blue/135 / Blue/100` | `#009eda / #50cfff` |  |
 | `Chart/chart-tax-saving-thaiesg` | `--chart-tax-saving-thaiesg` | – | **NEW** | `Green/130 / Green/100` | `#00a24b / #00e76b` |  |
 | `Chart/chart-tax-saving-thaiesgx` | `--chart-tax-saving-thaiesgx` | – | **NEW** | `Green/155 / Green/130` | `#006830 / #00a24b` |  |
-| `Mutual fund/balanced/01` | `--mutual-fund-balanced-01` | – | **NEW** | `Navy/160 / Navy/65` | `#000911 / #5a6875` |  |
-| `Mutual fund/balanced/02` | `--mutual-fund-balanced-02` | – | **NEW** | `Navy/100 / Navy/60` | `#01172b / #677480` |  |
+| `Mutual fund/balanced/01` | `--mutual-fund-balanced-01` | – | **NEW** | `Navy/160 / Navy/60` | `#000911 / #677480` |  |
+| `Mutual fund/balanced/02` | `--mutual-fund-balanced-02` | – | **NEW** | `Navy/100 / Navy/50` | `#01172b / #808b95` |  |
 | `Mutual fund/balanced/03` | `--mutual-fund-balanced-03` | – | **NEW** | `Navy/90 / Navy/25` | `#1a2e40 / #c0c5ca` |  |
 | `Mutual fund/balanced/04` | `--mutual-fund-balanced-04` | – | **NEW** | `Navy/80 / Navy/15` | `#344555 / #d9dcdf` |  |
 | `Mutual fund/balanced/05` | `--mutual-fund-balanced-05` | – | **NEW** | `Navy/65 / Navy/8` | `#5a6875 / #ebecee` |  |
@@ -1316,11 +1320,11 @@ v2's side is (v2) Extensions / Charts, which had Light only. Its asset class, se
 | `Mutual fund/reits/03` | `--mutual-fund-reits-03` | – | **NEW** | `Blue/150 / Blue/130` | `#007aa8 / #00aaeb` |  |
 | `Mutual fund/reits/04` | `--mutual-fund-reits-04` | – | **NEW** | `Blue/140 / Blue/100` | `#0092c9 / #50cfff` |  |
 | `Mutual fund/reits/05` | `--mutual-fund-reits-05` | – | **NEW** | `Blue/135 / Blue/50` | `#009eda / #a8e7ff` |  |
-| `Dividend/payout/01` | `--dividend-payout-01` | – | **NEW** | `Indigo/25 / Indigo/10` | `#c5c5f9 / #e8e8fd` |  |
-| `Dividend/payout/02` | `--dividend-payout-02` | – | **NEW** | `Indigo/40 / Indigo/25` | `#a3a2f5 / #c5c5f9` |  |
-| `Dividend/payout/03` | `--dividend-payout-03` | – | **NEW** | `Indigo/60 / Indigo/40` | `#7474f1 / #a3a2f5` |  |
-| `Dividend/payout/04` | `--dividend-payout-04` | – | **NEW** | `Indigo/85 / Indigo/55` | `#3b3aeb / #807ff2` |  |
-| `Dividend/payout/05` | `--dividend-payout-05` | – | **NEW** | `Indigo/130 / Indigo/70` | `#1110a2 / #5d5dee` |  |
+| `Dividend/payout/01` | `--dividend-payout-01` | – | **NEW** | `Indigo/25 / Indigo/3` | `#c5c5f9 / #f8f8fe` |  |
+| `Dividend/payout/02` | `--dividend-payout-02` | – | **NEW** | `Indigo/40 / Indigo/18` | `#a3a2f5 / #d5d5fb` |  |
+| `Dividend/payout/03` | `--dividend-payout-03` | – | **NEW** | `Indigo/60 / Indigo/35` | `#7474f1 / #aeaef7` |  |
+| `Dividend/payout/04` | `--dividend-payout-04` | – | **NEW** | `Indigo/85 / Indigo/50` | `#3b3aeb / #8c8bf3` |  |
+| `Dividend/payout/05` | `--dividend-payout-05` | – | **NEW** | `Indigo/130 / Indigo/65` | `#1110a2 / #6968ef` |  |
 | `Dividend/payout/none` | `--dividend-payout-none` | – | **NEW** | `Navy/8 / Grey/75` | `#ebecee / #333335` |  |
 | `Categorical/1-color group/01` | `--categorical-1-color-group-01` | – | **NEW** | `Violet/105 / Indigo/130 / Teal/155 / Blue/135 / White/100` | `#643ebe / #1110a2 / #1d5a4b / #009eda / #ffffff` |  |
 | `Categorical/2-color group/01` | `--categorical-2-color-group-01` | – | **NEW** | `Violet/105 / Indigo/55 / Magenta/145 / Blue/135 / Teal/120` | `#643ebe / #807ff2 / #9d0651 / #009eda / #34a085` |  |
@@ -1602,10 +1606,12 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `icon/secondary` | `Icon/icon-secondary` |  |
 | `icon/sell` | `Icon/icon-negative` |  |
 | `icon/switch` | `Miscellaneous/interactive` |  |
+| `indigo-opaque/3` | `Indigo/3` |  |
 | `indigo-opaque/5` | `Indigo/5` |  |
 | `indigo-opaque/10` | `Indigo/10` |  |
 | `indigo-opaque/15` | `Indigo/15` |  |
 | `indigo-opaque/25` | `Indigo/25` |  |
+| `indigo-opaque/35` | `Indigo/35` |  |
 | `indigo-opaque/45` | `Indigo/45` |  |
 | `indigo-opaque/50` | `Indigo/50` |  |
 | `indigo-opaque/55` | `Indigo/55` |  |
@@ -1710,7 +1716,6 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `orange-opaque/65` | `Orange/65` |  |
 | `orange-opaque/75` | `Orange/75` |  |
 | `orange-opaque/85` | `Orange/85` |  |
-| `orange-opaque/95` | `Orange/95` |  |
 | `orange-opaque/100` | `Orange/100` |  |
 | `orange-opaque/105` | `Orange/105` |  |
 | `orange-opaque/115` | `Orange/115` |  |
@@ -2235,13 +2240,13 @@ v2 tokens no v3 token takes, and what to use instead.
 | `green/*` (11 tokens) | `Green/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `green-opaque/*` (9 tokens) | `Green/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `indigo/*` (11 tokens) | `Indigo/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `indigo-opaque/*` (13 tokens) | `Indigo/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `indigo-opaque/*` (11 tokens) | `Indigo/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `magenta/*` (13 tokens) | `Magenta/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `magenta-opaque/*` (22 tokens) | `Magenta/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `navy/*` (8 tokens) | `Navy/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `navy-opaque/*` (13 tokens) | `Navy/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `orange/*` (11 tokens) | `Orange/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `orange-opaque/*` (10 tokens) | `Orange/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `orange-opaque/*` (11 tokens) | `Orange/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `purple/*` (11 tokens) | `Purple/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `purple-opaque/*` (14 tokens) | `Purple/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `red/*` (11 tokens) | `Red/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |

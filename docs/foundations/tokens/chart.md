@@ -12,7 +12,7 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 | `chart-band-downside` | `Green/110` | `Green/145` | `Green/130` | `Green/145` |
 | `chart-band-normal` | `Green/60` | `Green/160` | `Green/145` | `Green/160` |
 | `chart-band-upside` | `Green/20` | `Green/175` | `Green/160` | `Green/175` |
-| `chart-empty` | `Navy/8` | `Grey/75` | `Grey/85` | `Grey/75` |
+| `chart-empty` | `Navy/8` | `Grey/75` | `Grey/60` | `Grey/75` |
 | `chart-gridline` | `Navy/12A` | `White/15A` | `White/15A` | `White/15A` |
 | `chart-gridline-subtle` | `Navy/5A` | `White/8A` | `White/8A` | `White/8A` |
 | `chart-line-01` | `Violet/105` | `Violet/65` | `Violet/50` | `Violet/65` |
@@ -29,7 +29,7 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 | `chart-negative` | `Red/125` | `Red/115` | `Red/70` | `Red/115` |
 | `chart-negative-area` | `Red/15A` | `Red/25A` | `Red/25A` | `Red/25A` |
 | `chart-neutral` | `Navy/55` | `Grey/50` | `Grey/40` | `Grey/50` |
-| `chart-not-classified` | `Navy/25` | `Grey/70` | `Grey/60` | `Grey/70` |
+| `chart-not-classified` | `Navy/25` | `Grey/55` | `Grey/50` | `Grey/55` |
 | `chart-other` | `Navy/50` | `Grey/40` | `Grey/40` | `Grey/40` |
 | `chart-positive` | `Green/135` | `Green/115` | `Green/115` | `Green/115` |
 | `chart-positive-area` | `Green/15A` | `Green/25A` | `Green/25A` | `Green/25A` |
@@ -43,8 +43,8 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 
 | Token | light | dark | ash | onyx |
 |---|---|---|---|---|
-| `balanced/01` | `Navy/160` | `Navy/65` | `Navy/50` | `Navy/60` |
-| `balanced/02` | `Navy/100` | `Navy/60` | `Navy/40` | `Navy/50` |
+| `balanced/01` | `Navy/160` | `Navy/60` | `Navy/50` | `Navy/60` |
+| `balanced/02` | `Navy/100` | `Navy/50` | `Navy/40` | `Navy/50` |
 | `balanced/03` | `Navy/90` | `Navy/25` | `Navy/25` | `Navy/25` |
 | `balanced/04` | `Navy/80` | `Navy/15` | `Navy/15` | `Navy/15` |
 | `balanced/05` | `Navy/65` | `Navy/8` | `Navy/8` | `Navy/8` |
@@ -73,12 +73,12 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 
 | Token | light | dark | ash | onyx |
 |---|---|---|---|---|
-| `payout/01` | `Indigo/25` | `Indigo/10` | `Indigo/5` | `Indigo/10` |
-| `payout/02` | `Indigo/40` | `Indigo/25` | `Indigo/18` | `Indigo/25` |
-| `payout/03` | `Indigo/60` | `Indigo/40` | `Indigo/30` | `Indigo/40` |
-| `payout/04` | `Indigo/85` | `Indigo/55` | `Indigo/45` | `Indigo/55` |
-| `payout/05` | `Indigo/130` | `Indigo/70` | `Indigo/60` | `Indigo/70` |
-| `payout/none` | `Navy/8` | `Grey/75` | `Grey/85` | `Grey/75` |
+| `payout/01` | `Indigo/25` | `Indigo/3` | `Indigo/0` | `Indigo/3` |
+| `payout/02` | `Indigo/40` | `Indigo/18` | `Indigo/12` | `Indigo/18` |
+| `payout/03` | `Indigo/60` | `Indigo/35` | `Indigo/25` | `Indigo/35` |
+| `payout/04` | `Indigo/85` | `Indigo/50` | `Indigo/40` | `Indigo/50` |
+| `payout/05` | `Indigo/130` | `Indigo/65` | `Indigo/55` | `Indigo/65` |
+| `payout/none` | `Navy/8` | `Grey/75` | `Grey/60` | `Grey/75` |
 
 ## Categorical
 

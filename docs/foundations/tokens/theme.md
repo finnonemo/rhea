@@ -32,7 +32,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `icon-on-color-disabled` | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) |
 | `icon-on-brand` | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) |
 | `icon-positive` | `Green/135` (#009646) | `Green/115` (#00c45b) | `Green/115` (#00c45b) | `Green/115` (#00c45b) |
-| `icon-warning` | `Orange/115` (#d3540c) | `Orange/85` (#f47b37) | `Orange/95` (#f36c20) | `Orange/95` (#f36c20) |
+| `icon-warning` | `Orange/115` (#d3540c) | `Orange/85` (#f47b37) | `Orange/90` (#f3742b) | `Orange/90` (#f3742b) |
 | `icon-negative` | `Red/145` (#9d0606) | `Red/40` (#fcadad) | `Red/50` (#fb9999) | `Red/50` (#fb9999) |
 | `icon-inverse` | `White/100` (#ffffff) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) |
 | `icon-disabled` | `Black/45A` (#00000073) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) |
@@ -65,7 +65,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | Token | Light | Ash | Onyx | Dark |
 |---|---|---|---|---|
 | `support-success` | `Green/135` (#009646) | `Green/115` (#00c45b) | `Green/115` (#00c45b) | `Green/115` (#00c45b) |
-| `support-warning` | `Orange/115` (#d3540c) | `Orange/85` (#f47b37) | `Orange/95` (#f36c20) | `Orange/95` (#f36c20) |
+| `support-warning` | `Orange/115` (#d3540c) | `Orange/85` (#f47b37) | `Orange/90` (#f3742b) | `Orange/90` (#f3742b) |
 | `support-error` | `Red/125` (#d60808) | `Red/75` (#f96565) | `Red/110` (#f61515) | `Red/115` (#f30909) |
 | `support-info` | `Indigo/100` (#1817e7) | `Indigo/30` (#bab9f8) | `Indigo/45` (#9797f4) | `Indigo/50` (#8c8bf3) |
 | `support-caution-major` | `Navy/150` (#000b16) | `Navy/35` (#a6aeb5) | `Navy/35` (#a6aeb5) | `Navy/35` (#a6aeb5) |
@@ -76,7 +76,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 
 | Token | Light | Ash | Onyx | Dark |
 |---|---|---|---|---|
-| `focus` | `Indigo/65` (#6968ef) | `Indigo/50` (#8c8bf3) | `Indigo/55` (#807ff2) | `Indigo/55` (#807ff2) |
+| `focus` | `Indigo/65` (#6968ef) | `Indigo/40` (#a3a2f5) | `Indigo/55` (#807ff2) | `Indigo/55` (#807ff2) |
 | `focus-inset` | `White/100` (#ffffff) | `Black/100` (#000000) | `Black/100` (#000000) | `Black/100` (#000000) |
 | `focus-inverse` | `White/100` (#ffffff) | `Black/100` (#000000) | `Black/100` (#000000) | `Black/100` (#000000) |
 
@@ -86,7 +86,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 |---|---|---|---|---|
 | `status-primary` | `Green/125` (#00ad50) | `White/100` (#ffffff) | `White/100` (#ffffff) | `White/100` (#ffffff) |
 | `status-success` | `support-success` (#009646) | `support-success` (#00c45b) | `support-success` (#00c45b) | `support-success` (#00c45b) |
-| `status-warning` | `support-warning` (#d3540c) | `support-warning` (#f47b37) | `support-warning` (#f36c20) | `support-warning` (#f36c20) |
+| `status-warning` | `support-warning` (#d3540c) | `support-warning` (#f47b37) | `support-warning` (#f3742b) | `support-warning` (#f3742b) |
 | `status-error` | `support-error` (#d60808) | `support-error` (#f96565) | `support-error` (#f61515) | `support-error` (#f30909) |
 | `status-info` | `support-info` (#1817e7) | `support-info` (#bab9f8) | `support-info` (#9797f4) | `support-info` (#8c8bf3) |
 | `status-caution-major` | `support-caution-major` (#000b16) | `support-caution-major` (#a6aeb5) | `support-caution-major` (#a6aeb5) | `support-caution-major` (#a6aeb5) |
@@ -472,7 +472,7 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `Warning/Secondary/background` | `background-primary` (#ffffff) | `background-primary` (#333335) | `background-primary` (#161618) | `background-primary` (#000000) |
 | `Warning/Secondary/border` | `border-subtle` (#0000001f) | `border-subtle` (#ffffff2e) | `border-subtle` (#ffffff2e) | `border-subtle` (#ffffff2e) |
 | `Warning/Secondary/text` | `text-primary` (#000000d9) | `text-primary` (#ffffff) | `text-primary` (#ffffff) | `text-primary` (#ffffff) |
-| `Warning/Secondary/icon` | `support-warning` (#d3540c) | `support-warning` (#f47b37) | `support-warning` (#f36c20) | `support-warning` (#f36c20) |
+| `Warning/Secondary/icon` | `support-warning` (#d3540c) | `support-warning` (#f47b37) | `support-warning` (#f3742b) | `support-warning` (#f3742b) |
 | `Error/Primary/background` | `notification-error-background` (#fff5f5) | `notification-error-background` (#f7323226) | `notification-error-background` (#f7323226) | `notification-error-background` (#f7323226) |
 | `Error/Primary/border` | `notification-error-background` (#fff5f5) | `Red/0A` (#f7323200) | `Red/0A` (#f7323200) | `Red/0A` (#f7323200) |
 | `Error/Primary/text` | `text-primary` (#000000d9) | `text-primary` (#ffffff) | `text-primary` (#ffffff) | `text-primary` (#ffffff) |

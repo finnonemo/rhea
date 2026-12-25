@@ -2873,7 +2873,7 @@
     },
     "Focus": {
       "focus": {
-        "value": "{Indigo.50}",
+        "value": "{Indigo.40}",
         "type": "color",
         "prefix": "color"
       },
@@ -5391,7 +5391,7 @@
         "prefix": "color"
       },
       "icon-warning": {
-        "value": "{Orange.95}",
+        "value": "{Orange.90}",
         "type": "color",
         "prefix": "color"
       },
@@ -5487,7 +5487,7 @@
         "prefix": "color"
       },
       "support-warning": {
-        "value": "{Orange.95}",
+        "value": "{Orange.90}",
         "type": "color",
         "prefix": "color"
       },
@@ -8037,7 +8037,7 @@
         "prefix": "color"
       },
       "icon-warning": {
-        "value": "{Orange.95}",
+        "value": "{Orange.90}",
         "type": "color",
         "prefix": "color"
       },
@@ -8133,7 +8133,7 @@
         "prefix": "color"
       },
       "support-warning": {
-        "value": "{Orange.95}",
+        "value": "{Orange.90}",
         "type": "color",
         "prefix": "color"
       },

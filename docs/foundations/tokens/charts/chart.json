@@ -198,7 +198,7 @@
       "prefix": "chart"
     },
     "chart-not-classified": {
-      "value": "{Grey.70}",
+      "value": "{Grey.55}",
       "type": "color",
       "prefix": "chart"
     },
@@ -350,12 +350,12 @@
       "prefix": "chart"
     },
     "chart-not-classified": {
-      "value": "{Grey.60}",
+      "value": "{Grey.50}",
       "type": "color",
       "prefix": "chart"
     },
     "chart-empty": {
-      "value": "{Grey.85}",
+      "value": "{Grey.60}",
       "type": "color",
       "prefix": "chart"
     },
@@ -502,7 +502,7 @@
       "prefix": "chart"
     },
     "chart-not-classified": {
-      "value": "{Grey.70}",
+      "value": "{Grey.55}",
       "type": "color",
       "prefix": "chart"
     },
