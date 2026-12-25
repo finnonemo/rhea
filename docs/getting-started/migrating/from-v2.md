@@ -2351,7 +2351,7 @@ Use the replacement its row names. When none fits your case, ask (below) before 
 
 ### Do we need dark mode?
 
-Every v3 Theme token, and the Chart and Mutual fund chart tokens, has a Dark value. A product that ships Light only can still adopt v3; Dark then works when you turn it on.
+No. A product that ships Light only can still adopt v3. Every Theme and Chart token also has a value for three dark themes, Ash, Onyx and Dark, so what is drawn with tokens follows the theme you turn on. Hard-coded colours, images, and colours sent by an API do not: check those screen by screen. Which theme to pick, and other dark theme questions, are in Theme colour concept.
 
 ### Where are the values?
 
