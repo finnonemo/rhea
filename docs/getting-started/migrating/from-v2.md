@@ -46,91 +46,91 @@ The tables below give the v3 component for each v2 component.
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Button, `Type=Text + Icon` | Button | `Style` splits into `Hierarchy` (Primary, Secondary, Tertiary) and `Type` (Default, Brand, Danger). Size `Default` is `Medium`, `Expressive` is `Medium (Expressive)`; the other heights keep their names. New: `State=Focus`, and an `iOS` axis for the glass look. |
-| Button, `Shape=Rect` | Button | New work takes the pill. `Rect button` stays only for v3 screens that already use it. |
-| Button, `Size=Text` | Link or Button | v3 has no 24 px button. Use Link if the tap goes somewhere, or Button `Size=XSmall` (28) if it does something: `Hierarchy=Secondary`, or Tertiary to cancel or skip. |
-| Button, `Type=Icon` | Icon button | Its own component. `Rect`, `Expressive` and `Text` are gone, and so is a Tertiary Danger; `XLarge` (64) is new. |
-| Links | Link | `Style=Secondary` is gone: use Highlight or Primary. The icon sits after the label, not before it. `Large` is new. |
-| Button Dock - iPhone (Compact), - XR, - iPad (Regular) | Button dock | Three components become one. `Layout` picks the arrangement: Stacked, Two, Three, One, or Split for iPad. The checkbox goes in the accessory. |
+| Button, `Type=Text + Icon` | [Button](../../components/button.md) | `Style` splits into `Hierarchy` (Primary, Secondary, Tertiary) and `Type` (Default, Brand, Danger). Size `Default` is `Medium`, `Expressive` is `Medium (Expressive)`; the other heights keep their names. New: `State=Focus`, and an `iOS` axis for the glass look. |
+| Button, `Shape=Rect` | [Button](../../components/button.md) | New work takes the pill. `Rect button` stays only for v3 screens that already use it. |
+| Button, `Size=Text` | [Link](../../components/link.md) or [Button](../../components/button.md) | v3 has no 24 px button. Use Link if the tap goes somewhere, or Button `Size=XSmall` (28) if it does something: `Hierarchy=Secondary`, or Tertiary to cancel or skip. |
+| Button, `Type=Icon` | [Icon button](../../components/icon-button.md) | Its own component. `Rect`, `Expressive` and `Text` are gone, and so is a Tertiary Danger; `XLarge` (64) is new. |
+| Links | [Link](../../components/link.md) | `Style=Secondary` is gone: use Highlight or Primary. The icon sits after the label, not before it. `Large` is new. |
+| Button Dock - iPhone (Compact), - XR, - iPad (Regular) | [Button dock](../../components/button-dock.md) | Three components become one. `Layout` picks the arrangement: Stacked, Two, Three, One, or Split for iPad. The checkbox goes in the accessory. |
 
 #### Fields and selection
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Text Field | Text field | The Description line is gone: use the helper text. New states include Success, Warning, Read-only, Loading and Skeleton. |
-| Number Field - Baht, - Unit, - Percent | Text field | Three components become Text field with `Unit` on; the unit is Baht, Units or Percent. |
-| Amount Field (v1), (v2), (v3), Text Field (v3) | Amount field | For the one large amount a screen is for; an amount in a form is a Text field with `Unit`. `Size` becomes `Text style` (Display 1, Large Title, Title 1). `Suggested` and the clear button are gone. Text Field (v3) is this field holding a word, such as "ทั้งหมด", in place of a number. |
-| Amount Suggestion Item | Button or Selection tag | Under an Amount field, small Secondary Buttons. Use Selection tags where the picked amount must show as selected. |
-| OTP Field, PIN Code (v2) | PIN code | One component: a cell shows a digit for an OTP and a dot for a PIN. `Length` is 6 or 4. One size (48) replaces three. |
-| Search Field | Search field | The Description line is gone. New: Loading, Skeleton and an `iOS` axis. |
-| Select | Select | The Description line is gone. The open list is not part of the component: place a Menu under the field. |
-| Date Picker | Date picker | The field and its calendar. `Type=Range` is new. For a typed date with no calendar, use Date field. |
-| Date Picker Calendar (web, iOS) | Date and time | One calendar for every platform: `Style` Inline or Compact, and `iOS` for the look. The separate month and year views are gone. |
-| Checkbox | Checkbox | One size replaces three. Read-only, Invalid and Warning are gone. `Type` (Full-bleed, Inset, Icon only) and `Alignment` are new. |
-| Radio | Radio | As Checkbox. `Selection=Checked` is now `Selected`. |
+| Text Field | [Text field](../../components/text-field.md) | The Description line is gone: use the helper text. New states include Success, Warning, Read-only, Loading and Skeleton. |
+| Number Field - Baht, - Unit, - Percent | [Text field](../../components/text-field.md) | Three components become Text field with `Unit` on; the unit is Baht, Units or Percent. |
+| Amount Field (v1), (v2), (v3), Text Field (v3) | [Amount field](../../components/amount-field.md) | For the one large amount a screen is for; an amount in a form is a Text field with `Unit`. `Size` becomes `Text style` (Display 1, Large Title, Title 1). `Suggested` and the clear button are gone. Text Field (v3) is this field holding a word, such as "ทั้งหมด", in place of a number. |
+| Amount Suggestion Item | [Button](../../components/button.md) or [Selection tag](../../components/selection-tag.md) | Under an Amount field, small Secondary Buttons. Use Selection tags where the picked amount must show as selected. |
+| OTP Field, PIN Code (v2) | [PIN code](../../components/pin-code.md) | One component: a cell shows a digit for an OTP and a dot for a PIN. `Length` is 6 or 4. One size (48) replaces three. |
+| Search Field | [Search field](../../components/search-field.md) | The Description line is gone. New: Loading, Skeleton and an `iOS` axis. |
+| Select | [Select](../../components/select.md) | The Description line is gone. The open list is not part of the component: place a Menu under the field. |
+| Date Picker | Date picker | The field and its calendar. `Type=Range` is new. For a typed date with no calendar, use [Date field](../../components/date-field.md). |
+| Date Picker Calendar (web, iOS) | [Date and time](../../components/date-and-time.md) | One calendar for every platform: `Style` Inline or Compact, and `iOS` for the look. The separate month and year views are gone. |
+| Checkbox | [Checkbox](../../components/checkbox.md) | One size replaces three. Read-only, Invalid and Warning are gone. `Type` (Full-bleed, Inset, Icon only) and `Alignment` are new. |
+| Radio | [Radio](../../components/radio.md) | As Checkbox. `Selection=Checked` is now `Selected`. |
 | Checkbox (Groupped), Radio (Groupped) | None | No group component: stack Checkboxes or Radios on the page. The horizontal group is gone. |
-| Toggle | Toggle | `Size=Small` and `Style=Color` are gone. `Style=Toggle only`, `State=Pressed` and an `iOS` axis are new. |
+| Toggle | [Toggle](../../components/toggle.md) | `Size=Small` and `Style=Color` are gone. `Style=Toggle only`, `State=Pressed` and an `iOS` axis are new. |
 
 #### Tags
 
 | v2 | v3 | What changes |
 |---|---|---|
 | Display Tag | Display tag | **Sizes are renamed, so `Large` in v2 is not `Large` in v3**: Extra Large → Large (40), Large → Medium (32), Medium → Small (24), Small → XSmall (20). `Style` is `Hierarchy`, `Gray` is `Light Grey`. `Hover` and `Clear` are gone: it can't be tapped. |
-| Selection Tag | Selection tag | The same renames as Display tag. `Selected` is a new axis. `Clear` is `Remove`. |
-| Display Icon Tag, Selection Icon Tag | Display tag or Selection tag | v3 tags always have a label: add one of one or two words after the icon. If it is an action, use an Icon button. |
-| Rich Text | Display tag | `Hierarchy=Tertiary`. If `Clear` is on, use a Selection tag with `Remove` on. |
+| Selection Tag | [Selection tag](../../components/selection-tag.md) | The same renames as Display tag. `Selected` is a new axis. `Clear` is `Remove`. |
+| Display Icon Tag, Selection Icon Tag | Display tag or [Selection tag](../../components/selection-tag.md) | v3 tags always have a label: add one of one or two words after the icon. If it is an action, use an [Icon button](../../components/icon-button.md). |
+| Rich Text | Display tag | `Hierarchy=Tertiary`. If `Clear` is on, use a [Selection tag](../../components/selection-tag.md) with `Remove` on. |
 | AI Label, AI Label - Inline | None | Nothing replaces it in v3. |
 
 #### Messages
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Banner | In-line banner or Contextual banner | Pick by where the action sits: beside the message (In-line) or on its own line under it (Contextual). `Hierachy` High and Low become `Hierarchy` Primary and Secondary. The six statuses stay. |
-| System Banner | None | v3 has no message for the whole app, and a banner isn't used for one. An account's status, such as an expired KYC, takes a Contextual banner. Maintenance that stops the app takes an Empty state over the whole page. Something the user must acknowledge first takes an Alert. A notice in advance or a lost connection has no v3 component: ask a designer. |
-| Snackbar | Snackbar | It sits at the top of the screen. `Style` splits into `Leading` (Icon, None, Loading) and `Status` (Info, Success, Warning, Error); Failure and Deleted are gone. |
-| Toast | Snackbar or In-line banner | One short message: Snackbar. A title with a paragraph: In-line banner, or Contextual banner when the action needs its own line. `Advise` is gone. |
-| Tooltip | Tooltip or Toggletip | Tooltip names an icon-only button or defines a term, on the web. `Type=Standard`, and any tip opened by a tap, is Toggletip. |
-| Empty State (v1), (v2) | Empty state | No HTTP code or type axis: set the artwork, title, description and button per case. Loading is a Skeleton, not an empty state. |
+| Banner | [In-line banner](../../components/banner.md) or [Contextual banner](../../components/contextual-banner.md) | Pick by where the action sits: beside the message (In-line) or on its own line under it (Contextual). `Hierachy` High and Low become `Hierarchy` Primary and Secondary. The six statuses stay. |
+| System Banner | None | v3 has no message for the whole app, and a banner isn't used for one. An account's status, such as an expired KYC, takes a [Contextual banner](../../components/contextual-banner.md). Maintenance that stops the app takes an [Empty state](../../components/empty-state.md) over the whole page. Something the user must acknowledge first takes an [Alert](../../components/alert.md). A notice in advance or a lost connection has no v3 component: ask a designer. |
+| Snackbar | [Snackbar](../../components/snackbar.md) | It sits at the top of the screen. `Style` splits into `Leading` (Icon, None, Loading) and `Status` (Info, Success, Warning, Error); Failure and Deleted are gone. |
+| Toast | [Snackbar](../../components/snackbar.md) or [In-line banner](../../components/banner.md) | One short message: Snackbar. A title with a paragraph: In-line banner, or Contextual banner when the action needs its own line. `Advise` is gone. |
+| Tooltip | [Tooltip](../../components/tooltip.md) or [Toggletip](../../components/toggletip.md) | Tooltip names an icon-only button or defines a term, on the web. `Type=Standard`, and any tip opened by a tap, is Toggletip. |
+| Empty State (v1), (v2) | [Empty state](../../components/empty-state.md) | No HTTP code or type axis: set the artwork, title, description and button per case. Loading is a Skeleton, not an empty state. |
 
 #### Cards and tiles
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Message Card | Message card | For a campaign, a feature or an offer. Default and Gray become `Style=White`, Yellow becomes Light and Navy becomes Dark. `Hierachy` is gone. |
-| Action Card with a status | Contextual banner | `Positive` is `Success` and `Negative` is `Error`; Warning, Info and the two Cautions keep their names. Use `Artwork=Icon`. |
-| Action Card, `Status` Default, Brand, Primary or Highlight | Tile | Not a v3 component: build it in the product from a Tile, with the icon, title, description and button. |
-| Investor Card | None | Not a v3 component: build it in the product. If the card is tapped, use an Action tile; if not, see Tile, `Type=Default`. |
-| Tile, `Type=Default` | None | Put content that isn't tapped on the page itself, with a Section heading and List items. If it has one button, use an Action tile with the Button in its Slot; the tile itself isn't tapped. |
-| Tile, `Type=Clickable` | Action tile | Tile is two components now; this one opens a place or starts an action. No Disabled state. |
-| Tile, `Type` Single-select, Multi-select or Toggle | Selection tile | The control is `Trailing content` Radio, Checkbox or Toggle, and `Selected` is an axis. No Disabled state. |
-| Payment Lists | List item control | Not a v3 component: rows with a Radio, and the bank mark as the leading artwork. |
-| Balance Link - Error | None | Show a Value at `State=Empty` (`-- ฿`) with a Button `Hierarchy=Secondary`, `Size=XSmall` that loads it again, and Skeleton while it loads. If the whole section failed, use an Empty state. |
-| Payment Tiles | List item control | Not a v3 component: v3 shows bank accounts and cards as rows, not tiles. |
+| Message Card | [Message card](../../components/message-card.md) | For a campaign, a feature or an offer. Default and Gray become `Style=White`, Yellow becomes Light and Navy becomes Dark. `Hierachy` is gone. |
+| Action Card with a status | [Contextual banner](../../components/contextual-banner.md) | `Positive` is `Success` and `Negative` is `Error`; Warning, Info and the two Cautions keep their names. Use `Artwork=Icon`. |
+| Action Card, `Status` Default, Brand, Primary or Highlight | [Tile](../../components/tile.md) | Not a v3 component: build it in the product from a Tile, with the icon, title, description and button. |
+| Investor Card | None | Not a v3 component: build it in the product. If the card is tapped, use an [Action tile](../../components/tile.md); if not, see Tile, `Type=Default`. |
+| Tile, `Type=Default` | None | Put content that isn't tapped on the page itself, with a [Section heading](../../components/section-heading.md) and [List items](../../components/list-item.md). If it has one button, use an [Action tile](../../components/tile.md) with the Button in its Slot; the tile itself isn't tapped. |
+| Tile, `Type=Clickable` | [Action tile](../../components/tile.md) | Tile is two components now; this one opens a place or starts an action. No Disabled state. |
+| Tile, `Type` Single-select, Multi-select or Toggle | [Selection tile](../../components/tile.md) | The control is `Trailing content` Radio, Checkbox or Toggle, and `Selected` is an axis. No Disabled state. |
+| Payment Lists | [List item control](../../components/list-item.md) | Not a v3 component: rows with a Radio, and the bank mark as the leading artwork. |
+| Balance Link - Error | None | Show a [Value](../../components/value.md) at `State=Empty` (`-- ฿`) with a [Button](../../components/button.md) `Hierarchy=Secondary`, `Size=XSmall` that loads it again, and Skeleton while it loads. If the whole section failed, use an [Empty state](../../components/empty-state.md). |
+| Payment Tiles | [List item control](../../components/list-item.md) | Not a v3 component: v3 shows bank accounts and cards as rows, not tiles. |
 
 #### Lists and tables
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Tables: Left / Title, Right / Label + Icon, Right / Detail, Right / Date and Time, Left / Date and Time, Right / Recurring Date, Right / Bank Account | List item or Table | v2 paired cells into a row by hand. In v3 the row is the component: a List item for one term and its detail, a Table for columns. |
-| Tables: Right / Value, Right / Value + Percent | Value | One component. `Class` becomes `Text style`: Label is Body and Footnote stays. Caption becomes Footnote, the smallest. `Change` is None, Positive, Negative or Zero, `Unit` is Baht, Units or Percent, and `--` is `State=Empty`. |
-| Tables: Left / Value | Value | `Text style=Large Title` for the screen's one total, Title 1 where room is tight, such as a sheet, and Body in a row. The label and description sit outside it. |
-| Header / Portfolio Value Item | None | Not a v3 component: build it in the product, a label with each Value. A gain or loss takes `Change`; an API error takes `State=Empty`. |
-| Menu, with its Menu List Item, Search Item and Header Item | Menu | The three sizes are gone, and Destructive is `Danger`. No results is an Empty state inside the menu. |
-| Header Item above a list | Section heading | `Size` Large, Medium and Small become `Hierarchy` Primary, Secondary and Tertiary. |
-| Separator | Divider | It fills its container; `Inset=Start` starts it 16 in. |
-| Dash-line | Divider | v3 has no dashed line. Where space already sets the groups apart, use no line. |
+| Tables: Left / Title, Right / Label + Icon, Right / Detail, Right / Date and Time, Left / Date and Time, Right / Recurring Date, Right / Bank Account | [List item](../../components/list-item.md) or [Table](../../components/table.md) | v2 paired cells into a row by hand. In v3 the row is the component: a List item for one term and its detail, a Table for columns. |
+| Tables: Right / Value, Right / Value + Percent | [Value](../../components/value.md) | One component. `Class` becomes `Text style`: Label is Body and Footnote stays. Caption becomes Footnote, the smallest. `Change` is None, Positive, Negative or Zero, `Unit` is Baht, Units or Percent, and `--` is `State=Empty`. |
+| Tables: Left / Value | [Value](../../components/value.md) | `Text style=Large Title` for the screen's one total, Title 1 where room is tight, such as a sheet, and Body in a row. The label and description sit outside it. |
+| Header / Portfolio Value Item | None | Not a v3 component: build it in the product, a label with each [Value](../../components/value.md). A gain or loss takes `Change`; an API error takes `State=Empty`. |
+| Menu, with its Menu List Item, Search Item and Header Item | [Menu](../../components/menu.md) | The three sizes are gone, and Destructive is `Danger`. No results is an Empty state inside the menu. |
+| Header Item above a list | [Section heading](../../components/section-heading.md) | `Size` Large, Medium and Small become `Hierarchy` Primary, Secondary and Tertiary. |
+| Separator | [Divider](../../components/divider.md) | It fills its container; `Inset=Start` starts it 16 in. |
+| Dash-line | [Divider](../../components/divider.md) | v3 has no dashed line. Where space already sets the groups apart, use no line. |
 
 #### Sheets and dialogs
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Dialog | Alert | For a short question with two or three answers. Artwork, a logo, a close button or longer content goes in a Sheet. |
-| Sheets - iPhone, Sheets (v2), Sheets - Web (v2) Compact | Sheet - iPhone | `iOS=False` is the Android and web look. Artwork goes in the content. |
-| Sheets - iPad, Sheets - Web (v2) Regular | Sheet - iPad | Centred over the dimming. Page Sheet and Form Sheet are one component. |
+| Dialog | [Alert](../../components/alert.md) | For a short question with two or three answers. Artwork, a logo, a close button or longer content goes in a Sheet. |
+| Sheets - iPhone, Sheets (v2), Sheets - Web (v2) Compact | [Sheet - iPhone](../../components/sheet.md) | `iOS=False` is the Android and web look. Artwork goes in the content. |
+| Sheets - iPad, Sheets - Web (v2) Regular | [Sheet - iPad](../../components/sheet.md) | Centred over the dimming. Page Sheet and Form Sheet are one component. |
 | Sheet Header Item | Toolbar - Top | Comes inside the Sheet, as its header. |
-| Sheet Action Item | Button dock | A sheet's footer. For a short list of choices, use an Action Sheet. |
-| Modal Action Item | Alert | An Alert has its own buttons. |
-| Dimming Overlay | Sheet | Sheet brings its own dimming. Elsewhere, use the `overlay` token. |
+| Sheet Action Item | [Button dock](../../components/button-dock.md) | A sheet's footer. For a short list of choices, use an [Action Sheet](../../components/action-sheet.md). |
+| Modal Action Item | [Alert](../../components/alert.md) | An Alert has its own buttons. |
+| Dimming Overlay | [Sheet](../../components/sheet.md) | Sheet brings its own dimming. Elsewhere, use the `overlay` token. |
 
 #### Navigation
 
@@ -139,25 +139,25 @@ The tables below give the v3 component for each v2 component.
 | Navigation Bar - iPhone, - iOS 26 | Toolbar - Top | `iOS=True`. |
 | App Bar - Android, - XR | Toolbar - Top | `iOS=False`, for Android and the web. |
 | Navigation Bar - iPad (Regular), (Compact) | Toolbar - Top - iPad | Both take the iPad toolbar. In a column under 600 wide, its Slots hold fewer buttons. |
-| Controls - Leading, Controls - Trailing | Icon button group | Placed inside a toolbar. |
-| Header, Sub-header (web) | None | v3 has no web site header: build it in the product. A web app uses Toolbar - Top `iOS=False` with a Sidebar. |
-| Tabs, Tabs - Intricsic Width, Tabs - XR | Tabs | One component: `Width` is Fixed or Intrinsic. The Warning and Danger tabs are gone: put the status in the content, or use a Badge. |
-| Breadcrumb | Breadcrumbs | `Compact` is gone. A path that doesn't fit collapses into the Overflow item (`⋯`), which opens a Menu with the hidden links. |
+| Controls - Leading, Controls - Trailing | [Icon button group](../../components/icon-button.md) | Placed inside a toolbar. |
+| Header, Sub-header (web) | None | v3 has no web site header: build it in the product. A web app uses Toolbar - Top `iOS=False` with a [Sidebar](../../components/sidebar.md). |
+| Tabs, Tabs - Intricsic Width, Tabs - XR | [Tabs](../../components/tabs.md) | One component: `Width` is Fixed or Intrinsic. The Warning and Danger tabs are gone: put the status in the content, or use a Badge. |
+| Breadcrumb | [Breadcrumbs](../../components/breadcrumbs.md) | `Compact` is gone. A path that doesn't fit collapses into the Overflow item (`⋯`), which opens a [Menu](../../components/menu.md) with the hidden links. |
 
 #### Progress and artwork
 
 | v2 | v3 | What changes |
 |---|---|---|
-| Progress Bar | Progress bar | The stepped bar is Progress steps, `Artwork=Bar`. Cancel and Refund are gone. |
-| Progress Circle | Progress circle | The sizes changed: v2 has 18, 24, 40 and 48; v3 has XSmall 15, Small 24, Medium 36, Large 48 and XLarge 64. `Mode=On Color` is gone. |
-| Progress Indicator (v1), (v2) | Progress steps | `Direction` is Vertical, Vertical reverse (v1's Z->A) or Horizontal. |
-| Avatar | Avatar | XSmall to XLarge keep their sizes (28 to 80). XXLarge (116) becomes 3XLarge (128), or 2XLarge (96) where room is tight. |
+| Progress Bar | [Progress bar](../../components/progress-bar.md) | The stepped bar is Progress steps, `Artwork=Bar`. Cancel and Refund are gone. |
+| Progress Circle | [Progress circle](../../components/progress-circle.md) | The sizes changed: v2 has 18, 24, 40 and 48; v3 has XSmall 15, Small 24, Medium 36, Large 48 and XLarge 64. `Mode=On Color` is gone. |
+| Progress Indicator (v1), (v2) | [Progress steps](../../components/progress-steps.md) | `Direction` is Vertical, Vertical reverse (v1's Z->A) or Horizontal. |
+| Avatar | [Avatar](../../components/avatar.md) | XSmall to XLarge keep their sizes (28 to 80). XXLarge (116) becomes 3XLarge (128), or 2XLarge (96) where room is tight. |
 | Logo / Finnomena | None | Not in the component library: the logos are in `(v3) Foundations / Icons`, on the page `Brand marks / Finnomena`. |
 | Skeleton / Artwork, / Label, / Caption | None | Use the component's own `State=Skeleton`. |
 
 #### New in v3
 
-These have no v2 component: Accordion, Badge, File upload, Narrow action tile, Pagination, Password field, Popover, Segmented control, Sidebar, Slider, Sliding button, Stepper, Tab Bar, Text area, and the charts.
+These have no v2 component: [Accordion](../../components/accordion.md), [Badge](../../components/badge.md), File upload, [Narrow action tile](../../components/narrow-action-tile.md), [Pagination](../../components/pagination.md), [Password field](../../components/password-field.md), [Popover](../../components/popover.md), [Segmented control](../../components/segmented-control.md), [Sidebar](../../components/sidebar.md), [Slider](../../components/slider.md), [Sliding button](../../components/sliding-button.md), [Stepper](../../components/stepper.md), [Tab Bar](../../components/tab-bar.md), [Text area](../../components/text-area.md), and the charts.
 
 #### Deprecated in v3
 

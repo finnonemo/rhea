@@ -1,0 +1,145 @@
+# Selection tag
+
+> For the web and Android look. "Base" is [Uber Base](https://base.uber.com), "Carbon" is [IBM's Carbon](https://carbondesignsystem.com) and "HIG" is [Apple's Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines): where a rule comes from.
+
+## Overview
+
+A Selection tag is a short word the user taps to choose: to filter content, to include or exclude a preference, or as a term entered into a search (Base, Usage: "Selection tags"; Carbon, Selectable and Dismissible tags). It hugs its label, sits with others in a group, and shows the ones chosen as `Selected`: a check before the Label and a 2 px ring in place of the 1 px rest ring (Ring). A tag that only labels something, which nobody taps, is a Display tag; our two sets are Base's two types.
+
+## When to use
+
+- **Filters over a list**, where the user turns several on and off and the list shows what matches: fund categories, risk levels, asset types (Base; Carbon, Selectable tag: "selections that filter data in the context of a page").
+- **Terms the user entered**, under the search field that added them, each one removable (Base, Search input with tags and Dismiss tags; Carbon, Dismissible tag).
+- **A short choice made only of tags**, where the whole group is tags, chosen one or several at a time (Carbon: "multi-selection or single-selection").
+
+- **Do**: Filters the user turns on and off: Selection tags, the chosen ones selected.
+- **Don't**: Filters drawn as Display tags: nothing shows they can be tapped, or which are on.
+
+## When not to use
+
+- **A status, a category or a property nobody taps**: a Display tag (Base, Display tags; Carbon, Read-only tag). A Selection tag isn't a Display tag that can be tapped, and the two never stand in for each other.
+
+- **Do**: A fund's status, which nobody taps: a Display tag.
+- **Don't**: A status as a Selection tag: it looks like something to tap.
+
+- **A choice in a form that is sent with it**, an agreement, or an option whose words run past two: a [Checkbox](checkbox.md), one per row with its whole label. A tag holds a word or two and never wraps (Base, Wrapping).
+
+- **Do**: An agreement in a form: a Checkbox with its whole sentence.
+- **Don't**: An agreement as a tag: the terms don't fit, and it reads as a filter.
+
+- **Two to five views of one thing, one always on** (บาท or หน่วย, a chart's period): a [Segmented control](segmented-control.md). Selection tags can all be off, so nothing would show (Segmented control: "a choice that can be several at once" is Selection tags).
+
+- **Do**: Two views of one figure, one always on: a Segmented control.
+- **Don't**: Selection tags for the unit: both can be turned off, and nothing shows.
+
+- **A page's sections**: [Tabs](tabs.md), Underline. **One category of a list at a time, in a scrolling row** (ทั้งหมด · ตราสารหนี้ · ผสม · หุ้น): a Tabs Pill row ([Tabs](tabs.md)). Never a tag that moves to another page (Carbon, When not to use).
+
+- **Do**: A page's sections: Tabs, under the top bar.
+- **Don't**: Selection tags to move between sections of a page.
+
+- **A count or a dot** on an icon or a row: a [Badge](badge.md) (Base, Tag versus badge).
+- **An action** (ซื้อ, ขาย, ดูทั้งหมด): a [Button](button.md). A tag holds no verb (Base, Content).
+
+## Kinds
+
+Carbon's four tag variants map to our two sets and three Selection tag kinds; each is a Selection tag with one property on. **One job per tag**: a tag selects, opens a menu or removes, never two of these (Carbon, When not to use: "avoid using tags with multiple functions").
+
+- **Filter** (Carbon's selectable tag): the whole tag toggles `Selected`. `Leading Icon` and `Trailing Icon` off, unless an icon helps tell the filters apart. Selected, the check takes the Leading Icon's place, and the icon comes back when the tag is unselected.
+- **Select chip** (CDS SelectChip; Carbon's operational tag discloses a list the same way): `Trailing Icon` on (`angle-down`), `Leading Icon` off. The whole chip opens a Menu `iOS=False` 4 below it, the chosen item checked, and the label shows the chosen value; the chip is `Selected=True` while the Menu holds a value other than the default ("ทั้งหมด"), with the check before the value and the chevron as it was. The chevron is not a button of its own. Roles: a button that opens a menu (`aria-haspopup="menu"`, `aria-expanded`).
+
+- **Do**: A chevron: the tag opens a menu, and shows what was picked.
+- **Don't**: A chevron and a remove on one tag: two jobs, and the wrong one gets tapped.
+
+- **Removable** (Carbon's dismissible tag; CDS InputChip): `Remove` on, `Trailing Icon` off, one or the other and never both. Only the remove acts: the tag's body doesn't toggle `Selected` (Carbon, Accessibility: focus and the action are on the close icon), so it stays `Selected=False` and shows no check: being there says it is on. Never set `Remove` and `Selected=True` together. The remove is a button of its own, named "ลบ <label>" ("Remove <label>"), focused after its tag; code gives it a 44 × 44 pt (iOS) or 48 × 48 dp (Android) tap area centred on the glyph. Keep 8 or more between removable tags at Medium and above, 12 at Small and XSmall, or stand one alone. Give people an easy way to add a removed tag back (Base, Dismiss tags), and don't make a tag removable when it must stay (Carbon, Dismissible tag).
+
+- **Do**: Removable tags keep 8 apart, and a tag adds one back.
+- **Don't**: Removable tags packed tight: the wrong one gets removed.
+
+- **With an image** (CDS MediaChip): a photo or a logo before the Label, such as a person or a fund. Turn `Leading Image` on and `Leading Icon` off, then set the photo on the nested `Leading Image` Avatar. Large, Medium and Small only; XSmall has no image. Selected, the photo stays and the check goes between it and the Label. The tag keeps its height and padding and grows 4–9 wider.
+
+- **Do**: A person: the photo first, no icon; the check shows the chosen one.
+- **Don't**: A photo and an icon on one tag.
+
+## Anatomy
+
+A Selection tag is a Container with a ring, a Label, a check when selected and up to three optional parts (Carbon, Anatomy: decorative icon, title, container, close icon, border; Base, Anatomy).
+
+1. **Container**: the fill and the ring, 1 px at rest and 2 px when selected (Ring). The ring is what shows a tag can be tapped (Carbon: "a container border to indicate … increased interactivity").
+2. **Leading Image** or **Leading Icon**: optional, one or the other.
+3. **Check** (`check`): on every selected tag and only there, in the Leading Icon's place, after a Leading Image. It has no property: it follows `Selected`.
+4. **Label**: one or two words, one line (Content).
+5. **Trailing Icon** (`angle-down`) or **Remove** (`xmark`): optional, one or the other (Kinds).
+
+## Sizes
+
+Four Sizes, by the Container's height. The tags in one group take one Size.
+
+| `Size` | Height | Use for |
+| --- | --- | --- |
+| Large | 40 | a filter row that is the screen's main task, or tags beside 40-tall controls (Carbon's large) |
+| Medium | 32 | the default: filter rows and search terms (Base's Medium; Carbon's medium) |
+| Small | 24 | a dense row, inside a card or a sheet (Carbon's small); no Leading Icon (Carbon, Decorative icons), but the check shows when selected |
+| XSmall | 20 | inline with text, never a filter row; no image; the check shows when selected |
+
+A selected tag with no icon is wider by the check and its gap: 29 at Large, 23 at Medium, 17 at Small, 16 at XSmall. With an icon it keeps its width to a pixel or three. So leave a wrapping group room for one more row, and never fix a tag's width.
+
+## Placement
+
+- **Close to the input that adds and removes them**, or inside it: terms right under the search field, filters right above the list they filter (Base, Tags outside of an input field).
+
+- **Do**: Search terms sit right under the field that adds them.
+- **Don't**: Terms at the bottom, far from the field: people don't see what is filtered.
+
+- **Hug the label, never stretch**: a tag is as wide as its words, never Fill (Base, Width). A long label truncates at the layout's edge (Base, Wrapping and truncation).
+- **A group wraps**: 8 between tags across and down, dropping to the next row on a narrow screen (Base, Breakpoints; Carbon, Placement: 8 px). Keep a group to a few rows; past five, use a Select chip or a sheet of filters (Carbon, Selectable tag). In a single row that scrolls sideways, inset 16 from the screen's edges, as a Tabs Pill row.
+
+- **Do**: Tags hug their words, and the group wraps to the next row.
+- **Don't**: A tag stretched across the screen.
+
+- **Line up with what is near it**: the Container, not the Label, aligns with the content's edge (Carbon, Placement).
+
+## Hierarchy
+
+How loud a tag is, not how important an action is.
+
+### Combinations
+
+- One `Hierarchy`, one `Color` and one `Size` across a group of selection tags. The chosen ones differ only by `Selected`, so the group reads as one control ([rule 2](../hierarchy.md) keeps one Size for buttons side by side).
+- Display tags and selection tags may sit on the same screen; a selection tag isn't a Display tag that can be tapped.
+
+- **Do**: One colour, emphasis and size across the group: only the chosen ones change.
+- **Don't**: The chosen tag in another colour and size: it reads as a different control.
+
+### States that carry meaning
+
+- **Selected**: a check before the Label and a 2 px ring in place of the 1 px rest ring, the fill unchanged (Ring). Base 2.0 asks for an icon change besides fill or border, and Apple that each state of a toggle look obviously different, not by colour alone.
+- **Disabled**: Primary and Secondary take the same pale fill with no ring, as Uber Spec says ("the state has the same appearance for both hierarchies"). It's a control, so [rule 6](../hierarchy.md) applies: say why next to it, such as a filter with no results (States).
+- **Hover**: feedback only, never a Hierarchy change.
+
+## States
+
+Three `State`s and `Selected`. Which to use when:
+
+- **Selected** marks the chosen tags: the check and the 2 px ring, the fill unchanged (Hierarchy above). In a scope row, one is always selected; in a filter group, none selected means no filter.
+- **Disabled** for a filter that can't be used now, such as a category with no funds in this portfolio, with the reason next to it, never as the only cue ([rule 6](../hierarchy.md)). A Disabled tag leaves the focus order (Carbon, States: "completely removes the interactive function"). Primary and Secondary look the same when Disabled (Base, Spec). A Disabled tag that is selected keeps the check, in the Disabled colour; its ring barely shows.
+
+- **Do**: A filter that can't be used says why, next to it.
+- **Don't**: A filter turned off with no reason given.
+
+- **Hover** is a pointer's feedback only, never a Hierarchy change.
+- **Focus**: keyboard focus is on each tag, Tab between the tags of a group, Enter or Space to select; on a removable tag, on its remove (Carbon).
+
+## Content
+
+What a Selection tag's Label says.
+
+| Part | Rule | Do | Don't | Why |
+| --- | --- | --- | --- | --- |
+| Label | One or two words: a noun or an adjective, no verb | หุ้นไทย | เลือกหุ้นไทย | The tag names what it filters; the tap is the action (Base, Content: avoid verbs) |
+| Label | One short line: the category, not a sentence | ความเสี่ยงต่ำ | กองทุนความเสี่ยงต่ำถึงปานกลาง | A tag never wraps, and a long label is cut at the layout's edge (Base, Wrapping; Carbon: under 20 characters) |
+| Label | With the chevron, the value chosen | ผลตอบแทน 1 ปี | ตัวเลือก | The tag shows what the menu holds without opening it (CDS SelectChip: the label becomes the choice) |
+| Label | A distance or a time, short, with its figure | 3 ปีขึ้นไป | มากกว่าสามปีขึ้นไป | Figures read faster than words in a scan (Base, Content: "7 min walk") |
+
+- **Screen readers**: a Selection tag is a button, read with its label and whether it is selected (the check is decorative there, never read as a name of its own); a removable tag's remove is a second button, "ลบ <label>"; give a label for every action a tag offers (Base, Content and Spec; CDS InputChip: "Remove <label>").
+- **Governance**: too many tags on one screen raise the load; keep filter groups short and agree new filters before they reach a prominent screen (Base, Content).
+- Carbon's sentence case rules are English only: Thai has no case.
