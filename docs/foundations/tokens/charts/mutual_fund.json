@@ -272,5 +272,279 @@
         "prefix": "mutual_fund"
       }
     }
+  },
+  "ash": {
+    "equity": {
+      "01": {
+        "value": "{Purple.85}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Purple.75}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Purple.65}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Purple.55}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Purple.45}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "fixed-income": {
+      "01": {
+        "value": "{Green.130}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Green.115}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Green.100}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Green.65}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Green.40}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "balanced": {
+      "01": {
+        "value": "{Navy.50}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Navy.40}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Navy.25}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Navy.15}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Navy.8}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "reits": {
+      "01": {
+        "value": "{Blue.140}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Blue.130}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Blue.115}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Blue.100}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Blue.50}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "commodities": {
+      "01": {
+        "value": "{Yellow.150}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Yellow.140}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Yellow.130}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Yellow.100}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Yellow.25}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    }
+  },
+  "onyx": {
+    "equity": {
+      "01": {
+        "value": "{Purple.100}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Purple.90}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Purple.75}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Purple.60}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Purple.50}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "fixed-income": {
+      "01": {
+        "value": "{Green.140}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Green.130}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Green.115}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Green.100}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Green.50}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "balanced": {
+      "01": {
+        "value": "{Navy.60}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Navy.50}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Navy.25}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Navy.15}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Navy.8}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "reits": {
+      "01": {
+        "value": "{Blue.150}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Blue.140}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Blue.130}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Blue.100}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Blue.50}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    },
+    "commodities": {
+      "01": {
+        "value": "{Yellow.160}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "02": {
+        "value": "{Yellow.145}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "03": {
+        "value": "{Yellow.130}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "04": {
+        "value": "{Yellow.100}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      },
+      "05": {
+        "value": "{Yellow.25}",
+        "type": "color",
+        "prefix": "mutual_fund"
+      }
+    }
   }
 }

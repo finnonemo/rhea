@@ -47,18 +47,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 943 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 982 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|
-| Primitives | 276 | 0 | 0 | 0 | 0 | 276 |
+| Primitives | 315 | 0 | 0 | 0 | 0 | 315 |
 | Color | 186 | 16 | 40 | 27 | 7 | 96 |
 | Button, Tag, Banner and Notification | 296 | 14 | 4 | 0 | 0 | 278 |
 | Typography | 18 | 0 | 8 | 0 | 1 | 9 |
 | Spacing, Sizing and Radius | 34 | 0 | 0 | 0 | 0 | 34 |
 | Breakpoint and Layout | 137 | 0 | 0 | 0 | 0 | 137 |
 | Chart | 120 | 4 | 3 | 0 | 0 | 113 |
-| **All** | 1067 | 34 | 55 | 27 | 8 | 943 |
+| **All** | 1106 | 34 | 55 | 27 | 8 | 982 |
 
 ### Names in code
 
@@ -88,11 +88,17 @@ v1 has no palette on record, so every step is NEW.
 | `Black/65A` | `--black-65a` | – | **NEW** | `#000000a6` |  |
 | `Black/50A` | `--black-50a` | – | **NEW** | `#00000080` |  |
 | `Black/45A` | `--black-45a` | – | **NEW** | `#00000073` |  |
+| `Black/30A` | `--black-30a` | – | **NEW** | `#0000004d` |  |
+| `Black/25A` | `--black-25a` | – | **NEW** | `#00000040` |  |
 | `Black/20A` | `--black-20a` | – | **NEW** | `#00000033` |  |
+| `Black/18A` | `--black-18a` | – | **NEW** | `#0000002e` |  |
+| `Black/15A` | `--black-15a` | – | **NEW** | `#00000026` |  |
 | `Black/12A` | `--black-12a` | – | **NEW** | `#0000001f` |  |
+| `Black/8A` | `--black-8a` | – | **NEW** | `#00000014` |  |
 | `Black/5A` | `--black-5a` | – | **NEW** | `#0000000d` |  |
 | `White/0` | `--white-0` | – | **NEW** | `#ffffff00` |  |
 | `White/100` | `--white-100` | – | **NEW** | `#ffffff` |  |
+| `White/70A` | `--white-70a` | – | **NEW** | `#ffffffb2` |  |
 | `White/65A` | `--white-65a` | – | **NEW** | `#ffffffa6` |  |
 | `White/45A` | `--white-45a` | – | **NEW** | `#ffffff73` |  |
 | `White/25A` | `--white-25a` | – | **NEW** | `#ffffff40` |  |
@@ -108,12 +114,16 @@ v1 has no palette on record, so every step is NEW.
 | `Grey/10` | `--grey-10` | – | **NEW** | `#e5e5ea` |  |
 | `Grey/15` | `--grey-15` | – | **NEW** | `#d9d9de` |  |
 | `Grey/40` | `--grey-40` | – | **NEW** | `#99999e` |  |
+| `Grey/45` | `--grey-45` | – | **NEW** | `#8e8e93` |  |
 | `Grey/50` | `--grey-50` | – | **NEW** | `#7c7c80` |  |
+| `Grey/60` | `--grey-60` | – | **NEW** | `#545456` |  |
+| `Grey/65` | `--grey-65` | – | **NEW** | `#48484a` |  |
 | `Grey/70` | `--grey-70` | – | **NEW** | `#3a3a3c` |  |
 | `Grey/75` | `--grey-75` | – | **NEW** | `#333335` |  |
 | `Grey/80` | `--grey-80` | – | **NEW** | `#2c2c2e` |  |
 | `Grey/85` | `--grey-85` | – | **NEW** | `#242426` |  |
 | `Grey/90` | `--grey-90` | – | **NEW** | `#1c1c1e` |  |
+| `Grey/95` | `--grey-95` | – | **NEW** | `#161618` |  |
 | `Grey/100` | `--grey-100` | – | **NEW** | `#000000` |  |
 | `Yellow/5` | `--yellow-5` | – | **NEW** | `#fefff5` |  |
 | `Yellow/10` | `--yellow-10` | – | **NEW** | `#fefeec` |  |
@@ -128,6 +138,7 @@ v1 has no palette on record, so every step is NEW.
 | `Yellow/125` | `--yellow-125` | – | **NEW** | `#d9e107` |  |
 | `Yellow/130` | `--yellow-130` | – | **NEW** | `#cad206` |  |
 | `Yellow/135` | `--yellow-135` | – | **NEW** | `#bcc306` |  |
+| `Yellow/140` | `--yellow-140` | – | **NEW** | `#adb406` |  |
 | `Yellow/145` | `--yellow-145` | – | **NEW** | `#9fa505` |  |
 | `Yellow/150` | `--yellow-150` | – | **NEW** | `#919605` |  |
 | `Yellow/155` | `--yellow-155` | – | **NEW** | `#828704` |  |
@@ -146,10 +157,12 @@ v1 has no palette on record, so every step is NEW.
 | `Navy/15` | `--navy-15` | – | **NEW** | `#d9dcdf` |  |
 | `Navy/25` | `--navy-25` | – | **NEW** | `#c0c5ca` |  |
 | `Navy/35` | `--navy-35` | – | **NEW** | `#a6aeb5` |  |
+| `Navy/40` | `--navy-40` | – | **NEW** | `#99a2aa` |  |
 | `Navy/50` | `--navy-50` | – | **NEW** | `#808b95` |  |
 | `Navy/55` | `--navy-55` | – | **NEW** | `#737f8a` |  |
 | `Navy/60` | `--navy-60` | – | **NEW** | `#677480` |  |
 | `Navy/65` | `--navy-65` | – | **NEW** | `#5a6875` |  |
+| `Navy/70` | `--navy-70` | – | **NEW** | `#4d5d6b` |  |
 | `Navy/75` | `--navy-75` | – | **NEW** | `#415160` |  |
 | `Navy/80` | `--navy-80` | – | **NEW** | `#344555` |  |
 | `Navy/90` | `--navy-90` | – | **NEW** | `#1a2e40` |  |
@@ -169,6 +182,7 @@ v1 has no palette on record, so every step is NEW.
 | `Light Grey/5` | `--light-grey-5` | – | **NEW** | `#fbfcfc` |  |
 | `Light Grey/10` | `--light-grey-10` | – | **NEW** | `#f6f9fa` |  |
 | `Light Grey/25` | `--light-grey-25` | – | **NEW** | `#e9eff2` |  |
+| `Light Grey/30` | `--light-grey-30` | – | **NEW** | `#e4ecf0` |  |
 | `Light Grey/50` | `--light-grey-50` | – | **NEW** | `#d3dfe6` |  |
 | `Light Grey/75` | `--light-grey-75` | – | **NEW** | `#bccfd9` |  |
 | `Light Grey/100` | `--light-grey-100` | – | **NEW** | `#a6bfcc` |  |
@@ -184,9 +198,12 @@ v1 has no palette on record, so every step is NEW.
 | `Green/15` | `--green-15` | – | **NEW** | `#d9fbe9` |  |
 | `Green/20` | `--green-20` | – | **NEW** | `#ccfae1` |  |
 | `Green/25` | `--green-25` | – | **NEW** | `#bff9da` |  |
+| `Green/30` | `--green-30` | – | **NEW** | `#b3f8d3` |  |
 | `Green/40` | `--green-40` | – | **NEW** | `#99f5c4` |  |
 | `Green/50` | `--green-50` | – | **NEW** | `#80f3b5` |  |
 | `Green/60` | `--green-60` | – | **NEW** | `#66f1a6` |  |
+| `Green/65` | `--green-65` | – | **NEW** | `#59ef9f` |  |
+| `Green/70` | `--green-70` | – | **NEW** | `#4dee97` |  |
 | `Green/75` | `--green-75` | – | **NEW** | `#40ed90` |  |
 | `Green/90` | `--green-90` | – | **NEW** | `#19e97a` |  |
 | `Green/100` | `--green-100` | – | **NEW** | `#00e76b` |  |
@@ -215,10 +232,13 @@ v1 has no palette on record, so every step is NEW.
 | `Blue/25` | `--blue-25` | – | **NEW** | `#d3f3ff` |  |
 | `Blue/45` | `--blue-45` | – | **NEW** | `#b0e9ff` |  |
 | `Blue/50` | `--blue-50` | – | **NEW** | `#a8e7ff` |  |
+| `Blue/60` | `--blue-60` | – | **NEW** | `#96e2ff` |  |
+| `Blue/65` | `--blue-65` | – | **NEW** | `#8de0ff` |  |
 | `Blue/75` | `--blue-75` | – | **NEW** | `#7cdbff` |  |
 | `Blue/85` | `--blue-85` | – | **NEW** | `#6ad6ff` |  |
 | `Blue/95` | `--blue-95` | – | **NEW** | `#59d1ff` |  |
 | `Blue/100` | `--blue-100` | – | **NEW** | `#50cfff` |  |
+| `Blue/115` | `--blue-115` | – | **NEW** | `#1ec1ff` |  |
 | `Blue/120` | `--blue-120` | – | **NEW** | `#0dbdff` |  |
 | `Blue/125` | `--blue-125` | – | **NEW** | `#00b6fb` |  |
 | `Blue/130` | `--blue-130` | – | **NEW** | `#00aaeb` |  |
@@ -238,12 +258,16 @@ v1 has no palette on record, so every step is NEW.
 | `Purple/10` | `--purple-10` | – | **NEW** | `#f7edf9` |  |
 | `Purple/15` | `--purple-15` | – | **NEW** | `#f2e3f6` |  |
 | `Purple/25` | `--purple-25` | – | **NEW** | `#ead1f0` |  |
+| `Purple/40` | `--purple-40` | – | **NEW** | `#ddb5e7` |  |
+| `Purple/45` | `--purple-45` | – | **NEW** | `#d9ace4` |  |
 | `Purple/50` | `--purple-50` | – | **NEW** | `#d5a3e1` |  |
 | `Purple/55` | `--purple-55` | – | **NEW** | `#d099de` |  |
 | `Purple/60` | `--purple-60` | – | **NEW** | `#cc90db` |  |
+| `Purple/65` | `--purple-65` | – | **NEW** | `#c887d8` |  |
 | `Purple/70` | `--purple-70` | – | **NEW** | `#c47ed5` |  |
 | `Purple/75` | `--purple-75` | – | **NEW** | `#bf74d2` |  |
 | `Purple/80` | `--purple-80` | – | **NEW** | `#bb6bcf` |  |
+| `Purple/85` | `--purple-85` | – | **NEW** | `#b762cc` |  |
 | `Purple/90` | `--purple-90` | – | **NEW** | `#b359c9` |  |
 | `Purple/100` | `--purple-100` | – | **NEW** | `#aa46c3` |  |
 | `Purple/115` | `--purple-115` | – | **NEW** | `#9337aa` |  |
@@ -261,15 +285,20 @@ v1 has no palette on record, so every step is NEW.
 | `Red/20` | `--red-20` | – | **NEW** | `#fdd6d6` |  |
 | `Red/25` | `--red-25` | – | **NEW** | `#fdcccc` |  |
 | `Red/35` | `--red-35` | – | **NEW** | `#fcb7b7` |  |
+| `Red/40` | `--red-40` | – | **NEW** | `#fcadad` |  |
 | `Red/45` | `--red-45` | – | **NEW** | `#fba3a3` |  |
 | `Red/50` | `--red-50` | – | **NEW** | `#fb9999` |  |
+| `Red/55` | `--red-55` | – | **NEW** | `#fb8e8e` |  |
 | `Red/60` | `--red-60` | – | **NEW** | `#fa8484` |  |
 | `Red/70` | `--red-70` | – | **NEW** | `#f97070` |  |
 | `Red/75` | `--red-75` | – | **NEW** | `#f96565` |  |
 | `Red/85` | `--red-85` | – | **NEW** | `#f85151` |  |
+| `Red/90` | `--red-90` | – | **NEW** | `#f84747` |  |
+| `Red/95` | `--red-95` | – | **NEW** | `#f73c3c` |  |
 | `Red/100` | `--red-100` | – | **NEW** | `#f73232` |  |
 | `Red/110` | `--red-110` | – | **NEW** | `#f61515` |  |
 | `Red/115` | `--red-115` | – | **NEW** | `#f30909` |  |
+| `Red/120` | `--red-120` | – | **NEW** | `#e50909` |  |
 | `Red/125` | `--red-125` | – | **NEW** | `#d60808` |  |
 | `Red/130` | `--red-130` | – | **NEW** | `#c80808` |  |
 | `Red/135` | `--red-135` | – | **NEW** | `#ba0707` |  |
@@ -288,10 +317,12 @@ v1 has no palette on record, so every step is NEW.
 | `Orange/25` | `--orange-25` | – | **NEW** | `#fcd8c4` |  |
 | `Orange/45` | `--orange-45` | – | **NEW** | `#f9b995` |  |
 | `Orange/50` | `--orange-50` | – | **NEW** | `#f9b28a` |  |
+| `Orange/55` | `--orange-55` | – | **NEW** | `#f8aa7e` |  |
 | `Orange/60` | `--orange-60` | – | **NEW** | `#f7a272` |  |
 | `Orange/65` | `--orange-65` | – | **NEW** | `#f79a66` |  |
 | `Orange/75` | `--orange-75` | – | **NEW** | `#f58b4f` |  |
 | `Orange/80` | `--orange-80` | – | **NEW** | `#f58343` |  |
+| `Orange/85` | `--orange-85` | – | **NEW** | `#f47b37` |  |
 | `Orange/90` | `--orange-90` | – | **NEW** | `#f3742b` |  |
 | `Orange/95` | `--orange-95` | – | **NEW** | `#f36c20` |  |
 | `Orange/100` | `--orange-100` | – | **NEW** | `#f26414` |  |
@@ -309,8 +340,10 @@ v1 has no palette on record, so every step is NEW.
 | `Indigo/5` | `--indigo-5` | – | **NEW** | `#f3f3fe` |  |
 | `Indigo/10` | `--indigo-10` | – | **NEW** | `#e8e8fd` |  |
 | `Indigo/15` | `--indigo-15` | – | **NEW** | `#dcdcfb` |  |
+| `Indigo/18` | `--indigo-18` | – | **NEW** | `#d5d5fb` |  |
 | `Indigo/20` | `--indigo-20` | – | **NEW** | `#d1d1fa` |  |
 | `Indigo/25` | `--indigo-25` | – | **NEW** | `#c5c5f9` |  |
+| `Indigo/30` | `--indigo-30` | – | **NEW** | `#bab9f8` |  |
 | `Indigo/40` | `--indigo-40` | – | **NEW** | `#a3a2f5` |  |
 | `Indigo/45` | `--indigo-45` | – | **NEW** | `#9797f4` |  |
 | `Indigo/50` | `--indigo-50` | – | **NEW** | `#8c8bf3` |  |
@@ -336,6 +369,7 @@ v1 has no palette on record, so every step is NEW.
 | `Violet/8` | `--violet-8` | – | **NEW** | `#f3f0fa` |  |
 | `Violet/20` | `--violet-20` | – | **NEW** | `#e1daf3` |  |
 | `Violet/35` | `--violet-35` | – | **NEW** | `#cbbeea` |  |
+| `Violet/50` | `--violet-50` | – | **NEW** | `#b5a3e1` |  |
 | `Violet/55` | `--violet-55` | – | **NEW** | `#ae99de` |  |
 | `Violet/65` | `--violet-65` | – | **NEW** | `#9f87d8` |  |
 | `Violet/75` | `--violet-75` | – | **NEW** | `#9074d2` |  |
@@ -348,15 +382,20 @@ v1 has no palette on record, so every step is NEW.
 | `Teal/15` | `--teal-15` | – | **NEW** | `#e3f6f1` |  |
 | `Teal/40` | `--teal-40` | – | **NEW** | `#b5e7db` |  |
 | `Teal/75` | `--teal-75` | – | **NEW** | `#74d2bb` |  |
+| `Teal/100` | `--teal-100` | – | **NEW** | `#46c3a4` |  |
 | `Teal/105` | `--teal-105` | – | **NEW** | `#3ebe9e` |  |
 | `Teal/120` | `--teal-120` | – | **NEW** | `#34a085` |  |
+| `Teal/130` | `--teal-130` | – | **NEW** | `#2d8c75` |  |
 | `Teal/140` | `--teal-140` | – | **NEW** | `#277864` |  |
 | `Teal/155` | `--teal-155` | – | **NEW** | `#1d5a4b` |  |
 | `Teal/170` | `--teal-170` | – | **NEW** | `#133c32` |  |
 | `Teal/180` | `--teal-180` | – | **NEW** | `#0d2821` |  |
 | `Teal/185` | `--teal-185` | – | **NEW** | `#0a1e19` |  |
+| `Magenta/30` | `--magenta-30` | – | **NEW** | `#fdc2df` |  |
 | `Magenta/55` | `--magenta-55` | – | **NEW** | `#fb8ec4` |  |
 | `Magenta/90` | `--magenta-90` | – | **NEW** | `#f8479f` |  |
+| `Magenta/100` | `--magenta-100` | – | **NEW** | `#f73294` |  |
+| `Magenta/105` | `--magenta-105` | – | **NEW** | `#f6248d` |  |
 | `Magenta/130` | `--magenta-130` | – | **NEW** | `#c80867` |  |
 | `Magenta/145` | `--magenta-145` | – | **NEW** | `#9d0651` |  |
 
@@ -364,7 +403,7 @@ v1 has no palette on record, so every step is NEW.
 
 All values: [Theme tokens](../../foundations/tokens/theme.md).
 
-**Aliases** is what the token points to in Light / Dark, and the next column the colour that gives. Set the alias in code, not the colour.
+**Aliases** is what the token points to in Light / Dark, and the next column the colour that gives. Set the alias in code, not the colour. Ash and Onyx are on the Theme tokens page.
 
 | v3 token | CSS variable | v1 token | Status | Aliases | Light / Dark | Note |
 |---|---|---|---|---|---|---|
@@ -1089,7 +1128,7 @@ v1 has no breakpoints on record.
 
 All values: [Chart tokens](../../foundations/tokens/chart.md).
 
-`Chart/*`, `Mutual fund/*` and `Dividend/*` read Light / Dark. `Categorical/*`, `Diverging/*` and `Monochromatic/*` read Option 1 / Option 2 and so on, in Light; where one takes a `chart-line-*` colour, its Dark is that token's Dark.
+`Chart/*`, `Mutual fund/*` and `Dividend/*` read Light / Dark; their Ash and Onyx are on the Chart tokens page. `Categorical/*`, `Diverging/*` and `Monochromatic/*` read Option 1 / Option 2 and so on, in Light; where one takes a `chart-line-*` colour, its Dark is that token's Dark.
 
 | v3 token | CSS variable | v1 token | Status | Aliases | Value per mode | Note |
 |---|---|---|---|---|---|---|

@@ -66,5 +66,73 @@
         "prefix": "dividend"
       }
     }
+  },
+  "ash": {
+    "payout": {
+      "01": {
+        "value": "{Indigo.5}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "02": {
+        "value": "{Indigo.18}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "03": {
+        "value": "{Indigo.30}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "04": {
+        "value": "{Indigo.45}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "05": {
+        "value": "{Indigo.60}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "none": {
+        "value": "{Grey.85}",
+        "type": "color",
+        "prefix": "dividend"
+      }
+    }
+  },
+  "onyx": {
+    "payout": {
+      "01": {
+        "value": "{Indigo.10}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "02": {
+        "value": "{Indigo.25}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "03": {
+        "value": "{Indigo.40}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "04": {
+        "value": "{Indigo.55}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "05": {
+        "value": "{Indigo.70}",
+        "type": "color",
+        "prefix": "dividend"
+      },
+      "none": {
+        "value": "{Grey.75}",
+        "type": "color",
+        "prefix": "dividend"
+      }
+    }
   }
 }

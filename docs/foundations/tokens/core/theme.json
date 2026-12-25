@@ -2777,17 +2777,17 @@
     },
     "Field": {
       "field": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "field-hover": {
-        "value": "{White.15A}",
+        "value": "{Black.30A}",
         "type": "color",
         "prefix": "color"
       },
       "field-disabled": {
-        "value": "{White.3A}",
+        "value": "{Black.8A}",
         "type": "color",
         "prefix": "color"
       }
@@ -2846,7 +2846,7 @@
         "prefix": "color"
       },
       "support-error": {
-        "value": "{Red.70}",
+        "value": "{Red.75}",
         "type": "color",
         "prefix": "color"
       },
@@ -2873,7 +2873,7 @@
     },
     "Focus": {
       "focus": {
-        "value": "{Indigo.45}",
+        "value": "{Indigo.50}",
         "type": "color",
         "prefix": "color"
       },
@@ -3080,17 +3080,17 @@
         "prefix": "color"
       },
       "button-secondary": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "button-secondary-hover": {
-        "value": "{White.15A}",
+        "value": "{Black.30A}",
         "type": "color",
         "prefix": "color"
       },
       "button-secondary-active": {
-        "value": "{White.15A}",
+        "value": "{Black.30A}",
         "type": "color",
         "prefix": "color"
       },
@@ -3100,12 +3100,12 @@
         "prefix": "color"
       },
       "button-tertiary-hover": {
-        "value": "{White.8A}",
+        "value": "{Black.15A}",
         "type": "color",
         "prefix": "color"
       },
       "button-tertiary-active": {
-        "value": "{White.10A}",
+        "value": "{Black.18A}",
         "type": "color",
         "prefix": "color"
       },
@@ -3140,7 +3140,7 @@
         "prefix": "color"
       },
       "button-disabled": {
-        "value": "{White.10A}",
+        "value": "{Black.18A}",
         "type": "color",
         "prefix": "color"
       },
@@ -3482,7 +3482,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Navy.20}",
+            "value": "{Navy.15}",
             "type": "color",
             "prefix": "color"
           },
@@ -3519,7 +3519,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Navy.20}",
+            "value": "{Navy.15}",
             "type": "color",
             "prefix": "color"
           },
@@ -3595,7 +3595,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Light Grey.45}",
+            "value": "{Light Grey.30}",
             "type": "color",
             "prefix": "color"
           },
@@ -3632,7 +3632,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Light Grey.45}",
+            "value": "{Light Grey.30}",
             "type": "color",
             "prefix": "color"
           },
@@ -3708,7 +3708,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Green.95}",
+            "value": "{Green.65}",
             "type": "color",
             "prefix": "color"
           },
@@ -3745,7 +3745,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Green.95}",
+            "value": "{Green.65}",
             "type": "color",
             "prefix": "color"
           },
@@ -3821,7 +3821,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Blue.80}",
+            "value": "{Blue.60}",
             "type": "color",
             "prefix": "color"
           },
@@ -3858,7 +3858,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Blue.80}",
+            "value": "{Blue.60}",
             "type": "color",
             "prefix": "color"
           },
@@ -3934,7 +3934,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Purple.45}",
+            "value": "{Purple.40}",
             "type": "color",
             "prefix": "color"
           },
@@ -3971,7 +3971,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Purple.45}",
+            "value": "{Purple.40}",
             "type": "color",
             "prefix": "color"
           },
@@ -4047,7 +4047,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Red.45}",
+            "value": "{Red.40}",
             "type": "color",
             "prefix": "color"
           },
@@ -4084,7 +4084,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Red.45}",
+            "value": "{Red.40}",
             "type": "color",
             "prefix": "color"
           },
@@ -4160,7 +4160,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Orange.55}",
+            "value": "{Orange.45}",
             "type": "color",
             "prefix": "color"
           },
@@ -4197,7 +4197,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Orange.55}",
+            "value": "{Orange.45}",
             "type": "color",
             "prefix": "color"
           },
@@ -4273,7 +4273,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Indigo.35}",
+            "value": "{Indigo.30}",
             "type": "color",
             "prefix": "color"
           },
@@ -4310,7 +4310,7 @@
             "prefix": "color"
           },
           "color": {
-            "value": "{Indigo.35}",
+            "value": "{Indigo.30}",
             "type": "color",
             "prefix": "color"
           },
@@ -4339,62 +4339,62 @@
         "prefix": "color"
       },
       "layer-hover-01": {
-        "value": "{White.8A}",
+        "value": "{Black.15A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-hover-02": {
-        "value": "{White.8A}",
+        "value": "{Black.15A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-hover-03": {
-        "value": "{White.8A}",
+        "value": "{Black.15A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-active-01": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-active-02": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-active-03": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-selected-01": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-selected-02": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-selected-03": {
-        "value": "{White.12A}",
+        "value": "{Black.25A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-selected-hover-01": {
-        "value": "{White.8A}",
+        "value": "{Black.15A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-selected-hover-02": {
-        "value": "{White.15A}",
+        "value": "{Black.30A}",
         "type": "color",
         "prefix": "color"
       },
       "layer-selected-hover-03": {
-        "value": "{White.15A}",
+        "value": "{Black.30A}",
         "type": "color",
         "prefix": "color"
       },
@@ -4404,7 +4404,7 @@
         "prefix": "color"
       },
       "layer-selected-disabled": {
-        "value": "{White.15A}",
+        "value": "{Black.30A}",
         "type": "color",
         "prefix": "color"
       }
@@ -4943,22 +4943,22 @@
       "Super sector": {
         "Cyclical": {
           "basic-materials": {
-            "value": "{Purple.60}",
+            "value": "{Purple.50}",
             "type": "color",
             "prefix": "color"
           },
           "consumer-cyclical": {
-            "value": "{Purple.100}",
+            "value": "{Purple.85}",
             "type": "color",
             "prefix": "color"
           },
           "financial-services": {
-            "value": "{Purple.55}",
+            "value": "{Purple.45}",
             "type": "color",
             "prefix": "color"
           },
           "real-estate": {
-            "value": "{Purple.90}",
+            "value": "{Purple.80}",
             "type": "color",
             "prefix": "color"
           }
@@ -5040,12 +5040,12 @@
           "prefix": "color"
         },
         "derivatives": {
-          "value": "{Red.100}",
+          "value": "{Red.95}",
           "type": "color",
           "prefix": "color"
         },
         "warrant": {
-          "value": "{Purple.100}",
+          "value": "{Purple.85}",
           "type": "color",
           "prefix": "color"
         },
@@ -5057,12 +5057,12 @@
       },
       "Multi-asset": {
         "equity": {
-          "value": "{Purple.100}",
+          "value": "{Purple.85}",
           "type": "color",
           "prefix": "color"
         },
         "thai-equity": {
-          "value": "{Indigo.75}",
+          "value": "{Indigo.55}",
           "type": "color",
           "prefix": "color"
         },
@@ -5077,7 +5077,7 @@
           "prefix": "color"
         },
         "mutual-fund": {
-          "value": "{Navy.65}",
+          "value": "{Navy.15}",
           "type": "color",
           "prefix": "color"
         },
@@ -5092,12 +5092,12 @@
           "prefix": "color"
         },
         "cryptocurrency": {
-          "value": "{Red.110}",
+          "value": "{Red.90}",
           "type": "color",
           "prefix": "color"
         },
         "crowdfunding": {
-          "value": "{Red.100}",
+          "value": "{Red.95}",
           "type": "color",
           "prefix": "color"
         },
@@ -5109,7 +5109,7 @@
       },
       "Mutual fund": {
         "equity": {
-          "value": "{Purple.100}",
+          "value": "{Purple.85}",
           "type": "color",
           "prefix": "color"
         },
@@ -5119,7 +5119,7 @@
           "prefix": "color"
         },
         "balanced": {
-          "value": "{Navy.65}",
+          "value": "{Navy.25}",
           "type": "color",
           "prefix": "color"
         },
@@ -5141,7 +5141,7 @@
           "prefix": "color"
         },
         "rmf": {
-          "value": "{Purple.100}",
+          "value": "{Purple.85}",
           "type": "color",
           "prefix": "color"
         },
@@ -5156,7 +5156,7 @@
           "prefix": "color"
         },
         "ltf": {
-          "value": "{Navy.65}",
+          "value": "{Navy.25}",
           "type": "color",
           "prefix": "color"
         }
@@ -5185,29 +5185,29 @@
           "prefix": "color"
         },
         "suitability-05": {
-          "value": "{Red.100}",
+          "value": "{Red.95}",
           "type": "color",
           "prefix": "color"
         }
       },
       "Fund": {
         "fund-risk-01": {
-          "value": "{Green.145}",
+          "value": "{Green.130}",
           "type": "color",
           "prefix": "color"
         },
         "fund-risk-02": {
-          "value": "{Green.125}",
+          "value": "{Green.110}",
           "type": "color",
           "prefix": "color"
         },
         "fund-risk-03": {
-          "value": "{Green.105}",
+          "value": "{Green.65}",
           "type": "color",
           "prefix": "color"
         },
         "fund-risk-04": {
-          "value": "{Green.50}",
+          "value": "{Green.30}",
           "type": "color",
           "prefix": "color"
         },
@@ -5217,49 +5217,49 @@
           "prefix": "color"
         },
         "fund-risk-06": {
-          "value": "{Orange.60}",
+          "value": "{Orange.55}",
           "type": "color",
           "prefix": "color"
         },
         "fund-risk-07": {
-          "value": "{Orange.100}",
+          "value": "{Orange.85}",
           "type": "color",
           "prefix": "color"
         },
         "fund-risk-08": {
-          "value": "{Red.125}",
+          "value": "{Red.95}",
           "type": "color",
           "prefix": "color"
         }
       },
       "Credit rating": {
         "credit-aaa": {
-          "value": "{Green.145}",
+          "value": "{Green.130}",
           "type": "color",
           "prefix": "color"
         },
         "credit-aa-plus": {
-          "value": "{Green.135}",
+          "value": "{Green.115}",
           "type": "color",
           "prefix": "color"
         },
         "credit-aa": {
-          "value": "{Green.125}",
+          "value": "{Green.100}",
           "type": "color",
           "prefix": "color"
         },
         "credit-aa-minus": {
-          "value": "{Green.110}",
+          "value": "{Green.65}",
           "type": "color",
           "prefix": "color"
         },
         "credit-a-plus": {
-          "value": "{Green.90}",
+          "value": "{Green.40}",
           "type": "color",
           "prefix": "color"
         },
         "credit-a": {
-          "value": "{Green.50}",
+          "value": "{Green.20}",
           "type": "color",
           "prefix": "color"
         },
@@ -5284,7 +5284,7 @@
           "prefix": "color"
         },
         "credit-other": {
-          "value": "{Grey.50}",
+          "value": "{Grey.45}",
           "type": "color",
           "prefix": "color"
         }
@@ -7708,7 +7708,7 @@
           "prefix": "color"
         },
         "thai-equity": {
-          "value": "{Indigo.75}",
+          "value": "{Indigo.70}",
           "type": "color",
           "prefix": "color"
         },
@@ -7873,7 +7873,7 @@
           "prefix": "color"
         },
         "fund-risk-08": {
-          "value": "{Red.125}",
+          "value": "{Red.120}",
           "type": "color",
           "prefix": "color"
         }

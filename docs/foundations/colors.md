@@ -4,7 +4,7 @@ How to use v3's colour tokens in a product. Values: [Theme tokens](tokens/theme.
 
 ## Which token
 
-A colour goes through two tiers: a **Primitive** (`Navy/100`) holds the hex, and a **Theme token** (`text-primary`, `layer-01`) aliases a Primitive in Light and in Dark. Use the Theme token. A Primitive doesn't change with the mode. In code too, a Theme variable points to a Primitive variable and never holds a hex.
+A colour goes through two tiers: a **Primitive** (`Navy/100`) holds the hex, and a **Theme token** (`text-primary`, `layer-01`) aliases a Primitive in each theme: Light, Ash, Onyx and Dark (Theme colour concept). Use the Theme token. A Primitive doesn't change with the mode. In code too, a Theme variable points to a Primitive variable and never holds a hex.
 
 | You are colouring | Use |
 |---|---|
@@ -23,7 +23,7 @@ A colour goes through two tiers: a **Primitive** (`Navy/100`) holds the hex, and
 - `*-on-color` goes on a colour fill, `*-on-brand` on the brand yellow, and `*-inverse` on a fill that inverts with the mode (`background-inverse`).
 - A gain is not a status: don't use `Support/*` for it.
 - `Risk/*` is a fill, never text, and is always shown with the level's number or name.
-- `Accent/*` is not a chart palette, and has the same value in Light and Dark.
+- `Accent/*` is not a chart palette, and has the same value in every theme.
 - Tag, Banner, Button and Notification have tokens of their own, which the component carries. Don't use them elsewhere, with one exception, below.
 
 ## Coloured text with no meaning of its own

@@ -302,5 +302,309 @@
       "type": "color",
       "prefix": "chart"
     }
+  },
+  "ash": {
+    "chart-positive": {
+      "value": "{Green.115}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-negative": {
+      "value": "{Red.70}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-neutral": {
+      "value": "{Grey.40}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-positive-area": {
+      "value": "{Green.25A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-negative-area": {
+      "value": "{Red.25A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-gridline": {
+      "value": "{White.15A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-gridline-subtle": {
+      "value": "{White.8A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-axis": {
+      "value": "{White.25A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-other": {
+      "value": "{Grey.40}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-not-classified": {
+      "value": "{Grey.60}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-empty": {
+      "value": "{Grey.85}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-01": {
+      "value": "{Violet.50}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-02": {
+      "value": "{Blue.65}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-03": {
+      "value": "{Teal.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-04": {
+      "value": "{Magenta.105}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-05": {
+      "value": "{Red.55}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-06": {
+      "value": "{Red.95}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-07": {
+      "value": "{Green.70}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-08": {
+      "value": "{Indigo.55}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-09": {
+      "value": "{Magenta.30}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-10": {
+      "value": "{Yellow.120}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-band-upside": {
+      "value": "{Green.160}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-band-normal": {
+      "value": "{Green.145}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-band-downside": {
+      "value": "{Green.130}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-median": {
+      "value": "{White.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-ssf": {
+      "value": "{Blue.115}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-rmf": {
+      "value": "{Purple.85}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesg": {
+      "value": "{Green.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesgx": {
+      "value": "{Green.130}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-ltf": {
+      "value": "{Navy.25}",
+      "type": "color",
+      "prefix": "chart"
+    }
+  },
+  "onyx": {
+    "chart-positive": {
+      "value": "{Green.115}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-negative": {
+      "value": "{Red.115}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-neutral": {
+      "value": "{Grey.50}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-positive-area": {
+      "value": "{Green.25A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-negative-area": {
+      "value": "{Red.25A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-gridline": {
+      "value": "{White.15A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-gridline-subtle": {
+      "value": "{White.8A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-axis": {
+      "value": "{White.25A}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-other": {
+      "value": "{Grey.40}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-not-classified": {
+      "value": "{Grey.70}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-empty": {
+      "value": "{Grey.75}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-01": {
+      "value": "{Violet.65}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-02": {
+      "value": "{Blue.95}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-03": {
+      "value": "{Teal.130}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-04": {
+      "value": "{Magenta.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-05": {
+      "value": "{Red.45}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-06": {
+      "value": "{Red.120}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-07": {
+      "value": "{Green.40}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-08": {
+      "value": "{Indigo.70}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-09": {
+      "value": "{Magenta.55}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-line-10": {
+      "value": "{Yellow.135}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-band-upside": {
+      "value": "{Green.175}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-band-normal": {
+      "value": "{Green.160}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-band-downside": {
+      "value": "{Green.145}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-median": {
+      "value": "{White.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-ssf": {
+      "value": "{Blue.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-rmf": {
+      "value": "{Purple.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesg": {
+      "value": "{Green.100}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-thaiesgx": {
+      "value": "{Green.130}",
+      "type": "color",
+      "prefix": "chart"
+    },
+    "chart-tax-saving-ltf": {
+      "value": "{Navy.60}",
+      "type": "color",
+      "prefix": "chart"
+    }
   }
 }

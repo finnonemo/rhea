@@ -174,18 +174,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 433 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 454 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | VALUE CHANGED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|---|
-| Primitives | 276 | 0 | 167 | 0 | 0 | 10 | 99 |
+| Primitives | 315 | 0 | 183 | 0 | 0 | 12 | 120 |
 | Color | 186 | 10 | 57 | 43 | 0 | 30 | 46 |
 | Button, Tag, Banner and Notification | 296 | 3 | 185 | 15 | 0 | 31 | 62 |
 | Typography | 18 | 0 | 16 | 0 | 0 | 1 | 1 |
 | Spacing, Sizing and Radius | 34 | 0 | 14 | 0 | 0 | 7 | 13 |
 | Breakpoint and Layout | 137 | 0 | 3 | 1 | 4 | 2 | 127 |
 | Chart | 120 | 0 | 35 | 0 | 0 | 0 | 85 |
-| **All** | 1067 | 13 | 477 | 59 | 4 | 81 | 433 |
+| **All** | 1106 | 13 | 493 | 59 | 4 | 83 | 454 |
 
 ### Names in code
 
@@ -206,11 +206,17 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Black/65A` | `--black-65a` | `black/65` | **UPDATED** | `#000000a6` |  |
 | `Black/50A` | `--black-50a` | `black/50` | **UPDATED** | `#00000080` |  |
 | `Black/45A` | `--black-45a` | `black/45` | **UPDATED** | `#00000073` |  |
+| `Black/30A` | `--black-30a` | `black/30` | **UPDATED** | `#0000004d` |  |
+| `Black/25A` | `--black-25a` | `black/25` | **UPDATED** | `#00000040` |  |
 | `Black/20A` | `--black-20a` | `black/20` | **UPDATED** | `#00000033` |  |
+| `Black/18A` | `--black-18a` | – | **NEW** | `#0000002e` |  |
+| `Black/15A` | `--black-15a` | `black/15` | **UPDATED** | `#00000026` |  |
 | `Black/12A` | `--black-12a` | `black/12` | **UPDATED** | `#0000001f` |  |
+| `Black/8A` | `--black-8a` | `black/8` | **UPDATED** | `#00000014` |  |
 | `Black/5A` | `--black-5a` | `black/5` | **UPDATED** | `#0000000d` |  |
 | `White/0` | `--white-0` | `white/0` | **UPDATED** | `#ffffff00` |  |
 | `White/100` | `--white-100` | `white/100` | **UPDATED** | `#ffffff` |  |
+| `White/70A` | `--white-70a` | – | **NEW** | `#ffffffb2` |  |
 | `White/65A` | `--white-65a` | `white/65` | **UPDATED** | `#ffffffa6` |  |
 | `White/45A` | `--white-45a` | `white/45` | **UPDATED** | `#ffffff73` |  |
 | `White/25A` | `--white-25a` | `white/25` | **UPDATED** | `#ffffff40` |  |
@@ -226,12 +232,16 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Grey/10` | `--grey-10` | – | **NEW** | `#e5e5ea` |  |
 | `Grey/15` | `--grey-15` | – | **NEW** | `#d9d9de` |  |
 | `Grey/40` | `--grey-40` | – | **NEW** | `#99999e` |  |
+| `Grey/45` | `--grey-45` | – | **NEW** | `#8e8e93` |  |
 | `Grey/50` | `--grey-50` | – | **NEW** | `#7c7c80` |  |
+| `Grey/60` | `--grey-60` | – | **NEW** | `#545456` |  |
+| `Grey/65` | `--grey-65` | – | **NEW** | `#48484a` |  |
 | `Grey/70` | `--grey-70` | – | **NEW** | `#3a3a3c` |  |
 | `Grey/75` | `--grey-75` | – | **NEW** | `#333335` |  |
 | `Grey/80` | `--grey-80` | – | **NEW** | `#2c2c2e` |  |
 | `Grey/85` | `--grey-85` | – | **NEW** | `#242426` |  |
 | `Grey/90` | `--grey-90` | – | **NEW** | `#1c1c1e` |  |
+| `Grey/95` | `--grey-95` | – | **NEW** | `#161618` |  |
 | `Grey/100` | `--grey-100` | – | **NEW** | `#000000` |  |
 | `Yellow/5` | `--yellow-5` | `yellow-opaque/5` | **UPDATED** | `#fefff5` |  |
 | `Yellow/10` | `--yellow-10` | `yellow-opaque/10` | **UPDATED** | `#fefeec` | v2 was `#fdfee8`. Its value changed too. |
@@ -246,6 +256,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Yellow/125` | `--yellow-125` | `yellow-opaque/125` | **UPDATED** | `#d9e107` | v2 was `#b5bb2d`. Its value changed too. |
 | `Yellow/130` | `--yellow-130` | – | **NEW** | `#cad206` |  |
 | `Yellow/135` | `--yellow-135` | `yellow-opaque/135` | **UPDATED** | `#bcc306` | v2 was `#9da227`. Its value changed too. |
+| `Yellow/140` | `--yellow-140` | – | **NEW** | `#adb406` |  |
 | `Yellow/145` | `--yellow-145` | `yellow-opaque/145` | **UPDATED** | `#9fa505` | v2 was `#858921`. Its value changed too. |
 | `Yellow/150` | `--yellow-150` | `yellow-opaque/150` | **UPDATED** | `#919605` | v2 was `#797d1e`. Its value changed too. |
 | `Yellow/155` | `--yellow-155` | `yellow-opaque/155` | **UPDATED** | `#828704` | v2 was `#6d701b`. Its value changed too. |
@@ -264,10 +275,12 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Navy/15` | `--navy-15` | `navy-opaque/15` | **UPDATED** | `#d9dcdf` |  |
 | `Navy/25` | `--navy-25` | `navy-opaque/25` | **UPDATED** | `#c0c5ca` | v2 was `#bfc5ca`. Its value changed too. |
 | `Navy/35` | `--navy-35` | `navy-opaque/35` | **UPDATED** | `#a6aeb5` |  |
+| `Navy/40` | `--navy-40` | – | **NEW** | `#99a2aa` |  |
 | `Navy/50` | `--navy-50` | `navy-opaque/50` | **UPDATED** | `#808b95` |  |
 | `Navy/55` | `--navy-55` | `navy-opaque/55` | **UPDATED** | `#737f8a` |  |
 | `Navy/60` | `--navy-60` | – | **NEW** | `#677480` |  |
 | `Navy/65` | `--navy-65` | `navy-opaque/65` | **UPDATED** | `#5a6875` |  |
+| `Navy/70` | `--navy-70` | – | **NEW** | `#4d5d6b` |  |
 | `Navy/75` | `--navy-75` | `navy-opaque/75` | **UPDATED** | `#415160` |  |
 | `Navy/80` | `--navy-80` | – | **NEW** | `#344555` |  |
 | `Navy/90` | `--navy-90` | – | **NEW** | `#1a2e40` |  |
@@ -287,6 +300,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Light Grey/5` | `--light-grey-5` | `gray-opaque/5` | **UPDATED** | `#fbfcfc` |  |
 | `Light Grey/10` | `--light-grey-10` | `gray-opaque/10` | **UPDATED** | `#f6f9fa` |  |
 | `Light Grey/25` | `--light-grey-25` | `gray-opaque/25` | **UPDATED** | `#e9eff2` |  |
+| `Light Grey/30` | `--light-grey-30` | – | **NEW** | `#e4ecf0` |  |
 | `Light Grey/50` | `--light-grey-50` | `gray-opaque/50` | **UPDATED** | `#d3dfe6` | v2 was `#d3dfe5`. Its value changed too. |
 | `Light Grey/75` | `--light-grey-75` | `gray-opaque/75` | **UPDATED** | `#bccfd9` |  |
 | `Light Grey/100` | `--light-grey-100` | `gray-opaque/100`, `gray/100` | **MERGED** | `#a6bfcc` |  |
@@ -302,9 +316,12 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Green/15` | `--green-15` | `green-opaque/15` | **UPDATED** | `#d9fbe9` |  |
 | `Green/20` | `--green-20` | – | **NEW** | `#ccfae1` |  |
 | `Green/25` | `--green-25` | `green-opaque/25` | **UPDATED** | `#bff9da` |  |
+| `Green/30` | `--green-30` | – | **NEW** | `#b3f8d3` |  |
 | `Green/40` | `--green-40` | – | **NEW** | `#99f5c4` |  |
 | `Green/50` | `--green-50` | `green-opaque/50` | **UPDATED** | `#80f3b5` |  |
 | `Green/60` | `--green-60` | – | **NEW** | `#66f1a6` |  |
+| `Green/65` | `--green-65` | `green-opaque/65` | **UPDATED** | `#59ef9f` |  |
+| `Green/70` | `--green-70` | – | **NEW** | `#4dee97` |  |
 | `Green/75` | `--green-75` | `green-opaque/75` | **UPDATED** | `#40ed90` |  |
 | `Green/90` | `--green-90` | – | **NEW** | `#19e97a` |  |
 | `Green/100` | `--green-100` | `green-opaque/100`, `green/100` | **MERGED** | `#00e76b` |  |
@@ -333,10 +350,13 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Blue/25` | `--blue-25` | `blue-opaque/25` | **UPDATED** | `#d3f3ff` |  |
 | `Blue/45` | `--blue-45` | `blue-opaque/45` | **UPDATED** | `#b0e9ff` |  |
 | `Blue/50` | `--blue-50` | `blue-opaque/50` | **UPDATED** | `#a8e7ff` | v2 was `#a7e7ff`. Its value changed too. |
+| `Blue/60` | `--blue-60` | – | **NEW** | `#96e2ff` |  |
+| `Blue/65` | `--blue-65` | `blue-opaque/65` | **UPDATED** | `#8de0ff` |  |
 | `Blue/75` | `--blue-75` | `blue-opaque/75` | **UPDATED** | `#7cdbff` |  |
 | `Blue/85` | `--blue-85` | `blue-opaque/85` | **UPDATED** | `#6ad6ff` |  |
 | `Blue/95` | `--blue-95` | `blue-opaque/95` | **UPDATED** | `#59d1ff` |  |
 | `Blue/100` | `--blue-100` | `blue-opaque/100`, `blue/100` | **MERGED** | `#50cfff` |  |
+| `Blue/115` | `--blue-115` | `blue-opaque/115` | **UPDATED** | `#1ec1ff` | v2 was `#44b0d9`. Its value changed too. |
 | `Blue/120` | `--blue-120` | – | **NEW** | `#0dbdff` |  |
 | `Blue/125` | `--blue-125` | `blue-opaque/125` | **UPDATED** | `#00b6fb` | v2 was `#3c9bbf`. Its value changed too. |
 | `Blue/130` | `--blue-130` | – | **NEW** | `#00aaeb` |  |
@@ -356,12 +376,16 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Purple/10` | `--purple-10` | `purple-opaque/10` | **UPDATED** | `#f7edf9` | v2 was `#f6ecf9`. Its value changed too. |
 | `Purple/15` | `--purple-15` | `purple-opaque/15` | **UPDATED** | `#f2e3f6` |  |
 | `Purple/25` | `--purple-25` | `purple-opaque/25` | **UPDATED** | `#ead1f0` |  |
+| `Purple/40` | `--purple-40` | – | **NEW** | `#ddb5e7` |  |
+| `Purple/45` | `--purple-45` | `purple-opaque/45` | **UPDATED** | `#d9ace4` |  |
 | `Purple/50` | `--purple-50` | `purple-opaque/50` | **UPDATED** | `#d5a3e1` | v2 was `#d5a2e1`. Its value changed too. |
 | `Purple/55` | `--purple-55` | `purple-opaque/55` | **UPDATED** | `#d099de` |  |
 | `Purple/60` | `--purple-60` | – | **NEW** | `#cc90db` |  |
+| `Purple/65` | `--purple-65` | `purple-opaque/65` | **UPDATED** | `#c887d8` |  |
 | `Purple/70` | `--purple-70` | – | **NEW** | `#c47ed5` |  |
 | `Purple/75` | `--purple-75` | `purple-opaque/75` | **UPDATED** | `#bf74d2` |  |
 | `Purple/80` | `--purple-80` | – | **NEW** | `#bb6bcf` |  |
+| `Purple/85` | `--purple-85` | `purple-opaque/85` | **UPDATED** | `#b762cc` |  |
 | `Purple/90` | `--purple-90` | – | **NEW** | `#b359c9` |  |
 | `Purple/100` | `--purple-100` | `purple-opaque/100`, `purple/100` | **MERGED** | `#aa46c3` |  |
 | `Purple/115` | `--purple-115` | `purple-opaque/115` | **UPDATED** | `#9337aa` | v2 was `#913ca6`. Its value changed too. |
@@ -379,15 +403,20 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Red/20` | `--red-20` | – | **NEW** | `#fdd6d6` |  |
 | `Red/25` | `--red-25` | `red-opaque/25` | **UPDATED** | `#fdcccc` |  |
 | `Red/35` | `--red-35` | `red-opaque/35` | **UPDATED** | `#fcb7b7` |  |
+| `Red/40` | `--red-40` | – | **NEW** | `#fcadad` |  |
 | `Red/45` | `--red-45` | `red-opaque/45` | **UPDATED** | `#fba3a3` |  |
 | `Red/50` | `--red-50` | `red-opaque/50` | **UPDATED** | `#fb9999` | v2 was `#fb9898`. Its value changed too. |
+| `Red/55` | `--red-55` | `red-opaque/55` | **UPDATED** | `#fb8e8e` |  |
 | `Red/60` | `--red-60` | – | **NEW** | `#fa8484` |  |
 | `Red/70` | `--red-70` | – | **NEW** | `#f97070` |  |
 | `Red/75` | `--red-75` | `red-opaque/75` | **UPDATED** | `#f96565` |  |
 | `Red/85` | `--red-85` | `red-opaque/85` | **UPDATED** | `#f85151` |  |
+| `Red/90` | `--red-90` | – | **NEW** | `#f84747` |  |
+| `Red/95` | `--red-95` | `red-opaque/95` | **UPDATED** | `#f73c3c` |  |
 | `Red/100` | `--red-100` | `red-opaque/100`, `red/100` | **MERGED** | `#f73232` |  |
 | `Red/110` | `--red-110` | – | **NEW** | `#f61515` |  |
 | `Red/115` | `--red-115` | `red-opaque/115` | **UPDATED** | `#f30909` | v2 was `#d22b2b`. Its value changed too. |
+| `Red/120` | `--red-120` | – | **NEW** | `#e50909` |  |
 | `Red/125` | `--red-125` | `red-opaque/125` | **UPDATED** | `#d60808` | v2 was `#b92626`. Its value changed too. |
 | `Red/130` | `--red-130` | – | **NEW** | `#c80808` |  |
 | `Red/135` | `--red-135` | `red-opaque/135` | **UPDATED** | `#ba0707` | v2 was `#a12020`. Its value changed too. |
@@ -406,10 +435,12 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Orange/25` | `--orange-25` | `orange-opaque/25` | **UPDATED** | `#fcd8c4` |  |
 | `Orange/45` | `--orange-45` | `orange-opaque/45` | **UPDATED** | `#f9b995` |  |
 | `Orange/50` | `--orange-50` | `orange-opaque/50` | **UPDATED** | `#f9b28a` | v2 was `#f9b189`. Its value changed too. |
+| `Orange/55` | `--orange-55` | `orange-opaque/55` | **UPDATED** | `#f8aa7e` |  |
 | `Orange/60` | `--orange-60` | – | **NEW** | `#f7a272` |  |
 | `Orange/65` | `--orange-65` | `orange-opaque/65` | **UPDATED** | `#f79a66` |  |
 | `Orange/75` | `--orange-75` | `orange-opaque/75` | **UPDATED** | `#f58b4f` |  |
 | `Orange/80` | `--orange-80` | – | **NEW** | `#f58343` |  |
+| `Orange/85` | `--orange-85` | `orange-opaque/85` | **UPDATED** | `#f47b37` |  |
 | `Orange/90` | `--orange-90` | – | **NEW** | `#f3742b` |  |
 | `Orange/95` | `--orange-95` | `orange-opaque/95` | **UPDATED** | `#f36c20` |  |
 | `Orange/100` | `--orange-100` | `orange-opaque/100`, `orange/100` | **MERGED** | `#f26414` |  |
@@ -427,8 +458,10 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Indigo/5` | `--indigo-5` | `indigo-opaque/5` | **UPDATED** | `#f3f3fe` |  |
 | `Indigo/10` | `--indigo-10` | `indigo-opaque/10` | **UPDATED** | `#e8e8fd` |  |
 | `Indigo/15` | `--indigo-15` | `indigo-opaque/15` | **UPDATED** | `#dcdcfb` |  |
+| `Indigo/18` | `--indigo-18` | – | **NEW** | `#d5d5fb` |  |
 | `Indigo/20` | `--indigo-20` | – | **NEW** | `#d1d1fa` |  |
 | `Indigo/25` | `--indigo-25` | `indigo-opaque/25` | **UPDATED** | `#c5c5f9` |  |
+| `Indigo/30` | `--indigo-30` | – | **NEW** | `#bab9f8` |  |
 | `Indigo/40` | `--indigo-40` | – | **NEW** | `#a3a2f5` |  |
 | `Indigo/45` | `--indigo-45` | `indigo-opaque/45` | **UPDATED** | `#9797f4` |  |
 | `Indigo/50` | `--indigo-50` | `indigo-opaque/50` | **UPDATED** | `#8c8bf3` | v2 was `#8b8bf3`. Its value changed too. |
@@ -454,6 +487,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Violet/8` | `--violet-8` | – | **NEW** | `#f3f0fa` |  |
 | `Violet/20` | `--violet-20` | – | **NEW** | `#e1daf3` |  |
 | `Violet/35` | `--violet-35` | `violet-opaque/35` | **UPDATED** | `#cbbeea` |  |
+| `Violet/50` | `--violet-50` | `violet-opaque/50` | **UPDATED** | `#b5a3e1` | v2 was `#b5a2e1`. Its value changed too. |
 | `Violet/55` | `--violet-55` | `violet-opaque/55` | **UPDATED** | `#ae99de` |  |
 | `Violet/65` | `--violet-65` | `violet-opaque/65` | **UPDATED** | `#9f87d8` |  |
 | `Violet/75` | `--violet-75` | `violet-opaque/75` | **UPDATED** | `#9074d2` |  |
@@ -466,15 +500,20 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 | `Teal/15` | `--teal-15` | `teal-opaque/15` | **UPDATED** | `#e3f6f1` |  |
 | `Teal/40` | `--teal-40` | – | **NEW** | `#b5e7db` |  |
 | `Teal/75` | `--teal-75` | `teal-opaque/75` | **UPDATED** | `#74d2bb` |  |
+| `Teal/100` | `--teal-100` | `teal-opaque/100`, `teal/100` | **MERGED** | `#46c3a4` |  |
 | `Teal/105` | `--teal-105` | `teal-opaque/105` | **UPDATED** | `#3ebe9e` | v2 was `#43b99c`. Its value changed too. |
 | `Teal/120` | `--teal-120` | – | **NEW** | `#34a085` |  |
+| `Teal/130` | `--teal-130` | – | **NEW** | `#2d8c75` |  |
 | `Teal/140` | `--teal-140` | – | **NEW** | `#277864` |  |
 | `Teal/155` | `--teal-155` | `teal-opaque/155` | **UPDATED** | `#1d5a4b` | v2 was `#20584a`. Its value changed too. |
 | `Teal/170` | `--teal-170` | – | **NEW** | `#133c32` |  |
 | `Teal/180` | `--teal-180` | – | **NEW** | `#0d2821` |  |
 | `Teal/185` | `--teal-185` | `teal-opaque/185` | **UPDATED** | `#0a1e19` | v2 was `#0a1d19`. Its value changed too. |
+| `Magenta/30` | `--magenta-30` | – | **NEW** | `#fdc2df` |  |
 | `Magenta/55` | `--magenta-55` | `magenta-opaque/55` | **UPDATED** | `#fb8ec4` |  |
 | `Magenta/90` | `--magenta-90` | – | **NEW** | `#f8479f` |  |
+| `Magenta/100` | `--magenta-100` | `magenta-opaque/100`, `magenta/100` | **MERGED** | `#f73294` |  |
+| `Magenta/105` | `--magenta-105` | `magenta-opaque/105` | **UPDATED** | `#f6248d` | v2 was `#eb308d`. Its value changed too. |
 | `Magenta/130` | `--magenta-130` | – | **NEW** | `#c80867` |  |
 | `Magenta/145` | `--magenta-145` | `magenta-opaque/145` | **UPDATED** | `#9d0651` | v2 was `#881c51`. Its value changed too. |
 
@@ -482,7 +521,7 @@ v2 wrote an opaque step `navy-opaque/75` and an alpha one `navy/75`. v3 writes t
 
 All values: [Theme tokens](../../foundations/tokens/theme.md).
 
-**Aliases** is what the token points to in Light / Dark, and the next column the colour that gives. Set the alias in code, not the colour.
+**Aliases** is what the token points to in Light / Dark, and the next column the colour that gives. Set the alias in code, not the colour. Ash and Onyx are on the Theme tokens page.
 
 | v3 token | CSS variable | v2 token | Status | Aliases | Light / Dark | Note |
 |---|---|---|---|---|---|---|
@@ -1216,7 +1255,7 @@ v2 had four widths and v3 has seven, so a media query moves even where a token's
 
 All values: [Chart tokens](../../foundations/tokens/chart.md).
 
-`Chart/*`, `Mutual fund/*` and `Dividend/*` read Light / Dark. `Categorical/*`, `Diverging/*` and `Monochromatic/*` read Option 1 / Option 2 and so on, in Light; where one takes a `chart-line-*` colour, its Dark is that token's Dark.
+`Chart/*`, `Mutual fund/*` and `Dividend/*` read Light / Dark; their Ash and Onyx are on the Chart tokens page. `Categorical/*`, `Diverging/*` and `Monochromatic/*` read Option 1 / Option 2 and so on, in Light; where one takes a `chart-line-*` colour, its Dark is that token's Dark.
 
 v2's side is (v2) Extensions / Charts, which had Light only. Its asset class, sector, fund type and tax-saving sets are `Domain/*` in v3, in [Color](#color).
 
@@ -1406,8 +1445,12 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `background/yellow/75` | `Accent/Yellow/75` |  |
 | `background/yellow/100` | `Accent/Yellow/100` |  |
 | `black/5` | `Black/5A` |  |
+| `black/8` | `Black/8A` |  |
 | `black/12` | `Black/12A` |  |
+| `black/15` | `Black/15A` |  |
 | `black/20` | `Black/20A` |  |
+| `black/25` | `Black/25A` |  |
+| `black/30` | `Black/30A` |  |
 | `black/45` | `Black/45A` |  |
 | `black/50` | `Black/50A` |  |
 | `black/65` | `Black/65A` |  |
@@ -1419,10 +1462,12 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `blue-opaque/25` | `Blue/25` |  |
 | `blue-opaque/45` | `Blue/45` |  |
 | `blue-opaque/50` | `Blue/50` |  |
+| `blue-opaque/65` | `Blue/65` |  |
 | `blue-opaque/75` | `Blue/75` |  |
 | `blue-opaque/85` | `Blue/85` |  |
 | `blue-opaque/95` | `Blue/95` |  |
 | `blue-opaque/100` | `Blue/100` |  |
+| `blue-opaque/115` | `Blue/115` |  |
 | `blue-opaque/125` | `Blue/125` |  |
 | `blue-opaque/135` | `Blue/135` |  |
 | `blue-opaque/150` | `Blue/150` |  |
@@ -1526,6 +1571,7 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `green-opaque/15` | `Green/15` |  |
 | `green-opaque/25` | `Green/25` |  |
 | `green-opaque/50` | `Green/50` |  |
+| `green-opaque/65` | `Green/65` |  |
 | `green-opaque/75` | `Green/75` |  |
 | `green-opaque/100` | `Green/100` |  |
 | `green-opaque/105` | `Green/105` |  |
@@ -1596,7 +1642,10 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `link/on-color` | `Link/link-inverse` |  |
 | `link/visited` | `Link/link-visited` |  |
 | `magenta-opaque/55` | `Magenta/55` |  |
+| `magenta-opaque/100` | `Magenta/100` |  |
+| `magenta-opaque/105` | `Magenta/105` |  |
 | `magenta-opaque/145` | `Magenta/145` |  |
+| `magenta/100` | `Magenta/100` |  |
 | `Miscellaneous/empty` | `Chart/chart-empty` |  |
 | `miscellaneous/highlight` | `Miscellaneous/highlight` |  |
 | `miscellaneous/interactive` | `Miscellaneous/interactive` |  |
@@ -1657,8 +1706,10 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `orange-opaque/25` | `Orange/25` |  |
 | `orange-opaque/45` | `Orange/45` |  |
 | `orange-opaque/50` | `Orange/50` |  |
+| `orange-opaque/55` | `Orange/55` |  |
 | `orange-opaque/65` | `Orange/65` |  |
 | `orange-opaque/75` | `Orange/75` |  |
+| `orange-opaque/85` | `Orange/85` |  |
 | `orange-opaque/95` | `Orange/95` |  |
 | `orange-opaque/100` | `Orange/100` |  |
 | `orange-opaque/105` | `Orange/105` |  |
@@ -1676,9 +1727,12 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `purple-opaque/10` | `Purple/10` |  |
 | `purple-opaque/15` | `Purple/15` |  |
 | `purple-opaque/25` | `Purple/25` |  |
+| `purple-opaque/45` | `Purple/45` |  |
 | `purple-opaque/50` | `Purple/50` |  |
 | `purple-opaque/55` | `Purple/55` |  |
+| `purple-opaque/65` | `Purple/65` |  |
 | `purple-opaque/75` | `Purple/75` |  |
+| `purple-opaque/85` | `Purple/85` |  |
 | `purple-opaque/100` | `Purple/100` |  |
 | `purple-opaque/115` | `Purple/115` |  |
 | `purple/15` | `Purple/15A` |  |
@@ -1700,8 +1754,10 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `red-opaque/35` | `Red/35` |  |
 | `red-opaque/45` | `Red/45` |  |
 | `red-opaque/50` | `Red/50` |  |
+| `red-opaque/55` | `Red/55` |  |
 | `red-opaque/75` | `Red/75` |  |
 | `red-opaque/85` | `Red/85` |  |
+| `red-opaque/95` | `Red/95` |  |
 | `red-opaque/100` | `Red/100` |  |
 | `red-opaque/115` | `Red/115` |  |
 | `red-opaque/125` | `Red/125` |  |
@@ -2009,9 +2065,11 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `tax-saving/thaiesgx` | `Domain/Tax saving/thaiesgx` |  |
 | `teal-opaque/15` | `Teal/15` |  |
 | `teal-opaque/75` | `Teal/75` |  |
+| `teal-opaque/100` | `Teal/100` |  |
 | `teal-opaque/105` | `Teal/105` |  |
 | `teal-opaque/155` | `Teal/155` |  |
 | `teal-opaque/185` | `Teal/185` |  |
+| `teal/100` | `Teal/100` |  |
 | `text/buy` | `Text/text-positive` |  |
 | `text/disabled` | `Text/text-disabled` |  |
 | `text/error` | `Text/text-negative` |  |
@@ -2032,6 +2090,7 @@ Every v2 token a v3 token takes, A to Z, and where it goes. One in Removed is in
 | `title-03` | `Title 3` |  |
 | `violet-opaque/5` | `Violet/5` |  |
 | `violet-opaque/35` | `Violet/35` |  |
+| `violet-opaque/50` | `Violet/50` |  |
 | `violet-opaque/55` | `Violet/55` |  |
 | `violet-opaque/65` | `Violet/65` |  |
 | `violet-opaque/75` | `Violet/75` |  |
@@ -2168,29 +2227,29 @@ v2 tokens no v3 token takes, and what to use instead.
 | `Modal/*/max-width` (5 tokens) | `Breakpoint/Modal/<size>/Width`: one width, not a minimum and a maximum |
 | `Modal/*/text-margin-right` (5 tokens) | none: text fills the modal |
 | `Modal/*/class` (5 tokens) | none: the width itself decides |
-| `black/*` (16 tokens) | `Black/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
+| `black/*` (12 tokens) | `Black/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `blue/*` (12 tokens) | `Blue/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `blue-opaque/*` (11 tokens) | `Blue/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `blue-opaque/*` (9 tokens) | `Blue/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `gray/*` (11 tokens) | `Light Grey/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `gray-opaque/*` (19 tokens) | `Light Grey/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `green/*` (11 tokens) | `Green/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `green-opaque/*` (10 tokens) | `Green/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `green-opaque/*` (9 tokens) | `Green/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `indigo/*` (11 tokens) | `Indigo/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `indigo-opaque/*` (13 tokens) | `Indigo/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
-| `magenta/*` (14 tokens) | `Magenta/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `magenta-opaque/*` (24 tokens) | `Magenta/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `magenta/*` (13 tokens) | `Magenta/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
+| `magenta-opaque/*` (22 tokens) | `Magenta/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `navy/*` (8 tokens) | `Navy/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `navy-opaque/*` (13 tokens) | `Navy/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `orange/*` (11 tokens) | `Orange/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `orange-opaque/*` (12 tokens) | `Orange/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `orange-opaque/*` (10 tokens) | `Orange/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `purple/*` (11 tokens) | `Purple/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `purple-opaque/*` (17 tokens) | `Purple/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `purple-opaque/*` (14 tokens) | `Purple/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `red/*` (11 tokens) | `Red/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `red-opaque/*` (12 tokens) | `Red/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
-| `teal/*` (14 tokens) | `Teal/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `teal-opaque/*` (21 tokens) | `Teal/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `red-opaque/*` (10 tokens) | `Red/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `teal/*` (13 tokens) | `Teal/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
+| `teal-opaque/*` (20 tokens) | `Teal/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `violet/*` (13 tokens) | `Violet/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
-| `violet-opaque/*` (16 tokens) | `Violet/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
+| `violet-opaque/*` (15 tokens) | `Violet/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |
 | `white/*` (6 tokens) | `White/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `yellow/*` (12 tokens) | `Yellow/<step>A`, the same step with an `A`. No Theme or chart token uses it: take a Theme token first |
 | `yellow-opaque/*` (9 tokens) | `Yellow/<step>`, the same step. No Theme or chart token uses it: take a Theme token first |

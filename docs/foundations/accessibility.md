@@ -13,7 +13,7 @@ The standard is **WCAG 2.2 AA**.
 | An icon with no text, a status icon, a selected or focused state, a chart mark | 3:1 |
 | Disabled, and decoration such as a hairline | no minimum |
 
-- The `Text`, `Icon`, `Support` and `Link` tokens pass on `background-primary`, `background-secondary`, `layer-01` and `layer-02`, in Light and Dark. On any other surface, check again.
+- The `Text`, `Icon`, `Support` and `Link` tokens pass on `background-primary`, `background-secondary`, `layer-01` and `layer-02`, in all four themes; the few exceptions are in Theme issues. On any other surface, check again: on `layer-03` links and some status colours fall short in the dark themes.
 - Disabled means "can't interact" and nothing else. Never put a figure or a label people must read in `text-disabled`.
 
 ## Colour is never the only cue
