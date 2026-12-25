@@ -13,6 +13,15 @@ There are no v1 values on record, so this page can't say whether a colour change
 
 The Components collections, a component's own sizes and paddings, are not in these tables. [Not in these tables](#not-in-these-tables) lists everything left out, and why.
 
+### The four themes
+
+v3's Theme has four modes: **Light**, **Ash** (mid grey), **Onyx** (dark grey) and **Dark** (black). A token has the same name in all four; only what it aliases changes.
+
+- **Ship the ones your product needs.** Light alone is fine, and so is Light with one dark theme. Theme colour concept says what each is for.
+- **The tables below read Light / Dark.** For Ash or Onyx, take the same token's alias from its column in [Theme tokens](../../foundations/tokens/theme.md) and [Chart tokens](../../foundations/tokens/chart.md). Don't work it out from Dark: Ash's fields and secondary buttons are darker than the surface they sit on, and many data colours take their own step.
+- **Did you copy v3's colours before 26 December 2026?** Copy the Primitives and the Theme and chart tokens again, together. No name changed, but the `Grey` steps have new values, matched to iOS, and some tokens moved to another step. Light changes too: `background-secondary` was `#f2f2f2` and is now `#f2f2f7`.
+- **A token can't fix what doesn't use one.** Look for hard-coded colours, custom views, images and banners, and colours an API sends, in every theme you ship.
+
 ### How to read the tables
 
 One row per v3 token, with the v1 token or tokens it replaces, its name in code, its value, and a Status. Starting from a name in your code? **Find your v1 token** lists every v1 name A to Z with where it goes.
@@ -1449,7 +1458,7 @@ No. Go straight to v3 with this page; v2 is only the bridge its tables were trac
 
 ### Why move to v3?
 
-v3 follows Carbon's token structure and Apple's sizes, gives every colour a Dark value of its own, covers the product's data colours (Domain, Risk, Chart, including v1's tax-saving colours, which v2 dropped).
+v3 follows Carbon's token structure and Apple's sizes, gives every Theme colour a value for each of [four themes](#the-four-themes), covers the product's data colours (Domain, Risk, Chart, including v1's tax-saving colours, which v2 dropped).
 
 ### Can v1 and v3 run side by side?
 
@@ -1462,7 +1471,7 @@ No date has been announced. Neither gets new tokens or components.
 ### In what order should we migrate?
 
 1. Primitives, so the Theme has something to alias.
-2. Theme colour tokens (this page's Color table), each set to its alias.
+2. Theme colour tokens (this page's Color table), each set to its alias, in each theme you ship.
 3. Text styles.
 4. Spacing, Sizing and Radius.
 5. Breakpoints and layout.
@@ -1476,6 +1485,10 @@ The token has no v1 counterpart, so your product's theme doesn't have it yet. Ad
 ### A v1 token I use is in Removed. What now?
 
 Use the replacement its row names.
+
+### Do we need dark mode?
+
+No. A product that ships Light only can still adopt v3. Every Theme and Chart token also has a value for three dark themes, Ash, Onyx and Dark, so what is drawn with tokens follows the theme you turn on. Hard-coded colours, images, and colours sent by an API do not: check those screen by screen. Which theme to pick, and other dark theme questions, are in Theme colour concept.
 
 ### Where are the values?
 

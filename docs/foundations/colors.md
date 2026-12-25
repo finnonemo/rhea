@@ -32,7 +32,7 @@ Text or an icon that is blue, purple or orange only to tell it apart takes Tag's
 
 1. It means a gain, a loss, a status or a link: take that token.
 2. It names a category or a type: use the Display tag component.
-3. Neither: take `Tag/<Colour>/Tertiary/color`. It passes 4.5:1 on the four surfaces under [Contrast](#contrast), in both modes.
+3. Neither: take `Tag/<Colour>/Tertiary/color`. It passes 4.5:1 on the four surfaces under [Contrast](#contrast), in every theme.
 
 On a colour fill, text is `text-on-color` whatever its hue, as a Primary tag's is.
 
@@ -45,6 +45,8 @@ A CSS variable takes the last part of the token's path when that says its group,
   /* Primitives: the only place a hex is written */
   --black-85a: #000000d9;
   --white-100: #ffffff;
+  --grey-70: #3a3a3c;
+  --grey-85: #242426;
   --grey-90: #1c1c1e;
   --green-100: #00e76b;
 
@@ -52,6 +54,14 @@ A CSS variable takes the last part of the token's path when that says its group,
   --text-primary: var(--black-85a);       /* Text/text-primary */
   --layer-01: var(--white-100);           /* Layer/layer-01 */
   --accent-green-100: var(--green-100);  /* Accent/Green/100 */
+}
+[data-theme="ash"] {
+  --text-primary: var(--white-100);
+  --layer-01: var(--grey-70);
+}
+[data-theme="onyx"] {
+  --text-primary: var(--white-100);
+  --layer-01: var(--grey-85);
 }
 [data-theme="dark"] {
   --text-primary: var(--white-100);
@@ -63,4 +73,4 @@ A CSS variable takes the last part of the token's path when that says its group,
 
 ## Contrast
 
-The floor is WCAG 2.2 AA. `Text/*` and `Link/*` tokens are made to pass 4.5:1 on `background-primary`, `background-secondary`, `layer-01` and `layer-02` in both modes. On any other fill, check the pair. Disabled text has no target, so never put something the user must read in `text-disabled`.
+The floor is WCAG 2.2 AA. `Text/*` and `Link/*` tokens are made to pass 4.5:1 on `background-primary`, `background-secondary`, `layer-01` and `layer-02` in every theme. On any other fill, check the pair. Disabled text has no target, so never put something the user must read in `text-disabled`.
