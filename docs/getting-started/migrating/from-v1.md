@@ -36,6 +36,16 @@ One row per v3 token, with the v1 token or tokens it replaces, its name in code,
 
 VALUE CHANGED isn't used here, since v1 has no values on record. A v1 token no v3 token takes is in **Removed v1 tokens**, with what to use instead.
 
+### Find the old names in your code
+
+Download [`token-scan.mjs`](../../../tools/token-scan.mjs) and run it with Node 18 or later:
+
+```bash
+curl -fO https://raw.githubusercontent.com/finnonemo/rhea/main/tools/token-scan.mjs
+node token-scan.mjs <your repository> --from v1
+```
+
+It prints one line per use: the file and line, the v1 name, and its v3 token and status. It changes nothing. A token used by its hex isn't found.
 
 ### Components
 

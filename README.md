@@ -5,6 +5,7 @@ The public docs of the Finnomena Design System, v3: its components and design to
 | | |
 |---|---|
 | [Migration](docs/getting-started/migrating/README.md) | Move a product from v1 or v2 to v3 |
+| [Token scanner](tools/token-scan.mjs) | Find the v1 and v2 token names in your code, and what each becomes |
 | [Components](docs/components/README.md) | How to use each component: when, when not, where, and what to write |
 | [Hierarchy](docs/hierarchy.md) | Which button is loudest, and how many a screen may have |
 | [Colors](docs/foundations/colors.md) | Which colour token to use, and its name in code |
