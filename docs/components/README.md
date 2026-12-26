@@ -49,6 +49,7 @@ How to use each component: when to use it and when not to, where it goes, and wh
 - [Sliding button](sliding-button.md)
 - [Snackbar](snackbar.md)
 - [Stepper](stepper.md)
+- [System banner](system-banner.md)
 - [Tab Bar](tab-bar.md)
 - [Table](table.md)
 - [Tabs](tabs.md)
