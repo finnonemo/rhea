@@ -43,7 +43,7 @@ Base's minimum is a label, the expand button and a divider; the Header and the B
 
 ## Placement
 
-- A **vertical stack in the page's scrolling content**, at the content's width, **full-bleed** on `background-primary`, never inset in a card, a Grouped list or a Tile. On `background-secondary`, the stack first goes on a `background-primary` surface: there the header's `layer-01` row reads as a pill.
+- A **vertical stack in the page's scrolling content**, at the content's width, **full-bleed** on `background-primary`, never inset in a card, a Grouped list or a Tile. On `background-secondary`, the stack first goes on a `background-primary` surface.
 
 - **Do**: The stack runs full-bleed on the page background, one line under each panel.
 - **Don't**: The stack boxed in a card with margins: Core's panels never sit inset in a container.
