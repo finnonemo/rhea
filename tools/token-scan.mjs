@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Finds Finnomena Design System v1 and v2 token names in your code and says what each becomes in v3:
-//   node token-scan.mjs <your repository> [--from v1|v2]
+//   node token-scan.mjs . --from v2     the folder to look in, and v1 or v2 (both when left out)
 // One line per use: file:line, the old name, its v3 token and status. It needs Node 18 or later and nothing else, only
 // reads files, and sends nothing anywhere. A colour written as its hex isn't found.
 // Generated: a change made here is replaced by the next sync.
