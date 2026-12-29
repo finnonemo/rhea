@@ -2643,6 +2643,36 @@
           "prefix": "color"
         }
       }
+    },
+    "System banner": {
+      "Info": {
+        "background": {
+          "value": "{Indigo.100}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Success": {
+        "background": {
+          "value": "{Green.145}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Warning": {
+        "background": {
+          "value": "{Orange.125}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Error": {
+        "background": {
+          "value": "{Red.125}",
+          "type": "color",
+          "prefix": "color"
+        }
+      }
     }
   },
   "ash": {
@@ -5285,6 +5315,36 @@
         },
         "credit-other": {
           "value": "{Grey.45}",
+          "type": "color",
+          "prefix": "color"
+        }
+      }
+    },
+    "System banner": {
+      "Info": {
+        "background": {
+          "value": "{Indigo.50}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Success": {
+        "background": {
+          "value": "{Green.115}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Warning": {
+        "background": {
+          "value": "{Orange.90}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Error": {
+        "background": {
+          "value": "{Red.90}",
           "type": "color",
           "prefix": "color"
         }
@@ -7935,6 +7995,36 @@
           "prefix": "color"
         }
       }
+    },
+    "System banner": {
+      "Info": {
+        "background": {
+          "value": "{Indigo.50}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Success": {
+        "background": {
+          "value": "{Green.115}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Warning": {
+        "background": {
+          "value": "{Orange.90}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Error": {
+        "background": {
+          "value": "{Red.90}",
+          "type": "color",
+          "prefix": "color"
+        }
+      }
     }
   },
   "dark": {
@@ -10577,6 +10667,36 @@
         },
         "credit-other": {
           "value": "{Grey.50}",
+          "type": "color",
+          "prefix": "color"
+        }
+      }
+    },
+    "System banner": {
+      "Info": {
+        "background": {
+          "value": "{Indigo.50}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Success": {
+        "background": {
+          "value": "{Green.115}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Warning": {
+        "background": {
+          "value": "{Orange.90}",
+          "type": "color",
+          "prefix": "color"
+        }
+      },
+      "Error": {
+        "background": {
+          "value": "{Red.90}",
           "type": "color",
           "prefix": "color"
         }

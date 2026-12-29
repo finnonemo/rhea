@@ -2,7 +2,7 @@
 
 <!-- generated: never edited by hand -->
 
-The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and the colour it resolves to. Tag, Banner, Button, Notification are one component's each. Figma's own helpers are left out.
+The `Theme` collection's tokens, 486 in 20 groups, with each mode's alias and the colour it resolves to. Tag, Banner, Button, Notification are one component's each. Figma's own helpers are left out.
 
 ## Text
 
@@ -580,3 +580,12 @@ The `Theme` collection's tokens, 482 in 19 groups, with each mode's alias and th
 | `Credit rating/credit-bbb` | `Orange/100` (#f26414) | `Orange/75` (#f58b4f) | `Orange/75` (#f58b4f) | `Orange/75` (#f58b4f) |
 | `Credit rating/credit-bbb-minus` | `Orange/125` (#ba4a0a) | `Orange/105` (#ec5d0d) | `Orange/105` (#ec5d0d) | `Orange/105` (#ec5d0d) |
 | `Credit rating/credit-other` | `Navy/25` (#c0c5ca) | `Grey/45` (#8e8e93) | `Grey/50` (#7c7c80) | `Grey/50` (#7c7c80) |
+
+## System banner
+
+| Token | Light | Ash | Onyx | Dark |
+|---|---|---|---|---|
+| `Info/background` | `Indigo/100` (#1817e7) | `Indigo/50` (#8c8bf3) | `Indigo/50` (#8c8bf3) | `Indigo/50` (#8c8bf3) |
+| `Success/background` | `Green/145` (#007f3b) | `Green/115` (#00c45b) | `Green/115` (#00c45b) | `Green/115` (#00c45b) |
+| `Warning/background` | `Orange/125` (#ba4a0a) | `Orange/90` (#f3742b) | `Orange/90` (#f3742b) | `Orange/90` (#f3742b) |
+| `Error/background` | `Red/125` (#d60808) | `Red/90` (#f84747) | `Red/90` (#f84747) | `Red/90` (#f84747) |

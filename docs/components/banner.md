@@ -46,7 +46,7 @@ Pick the `Status` by what the message says, not by how loud it should be: `Hiera
 - **Do**: a Message card for an offer or a campaign.
 - **Don't**: a banner for marketing. A banner is for the state of the page.
 
-- **A message for the whole app**, such as upcoming maintenance or a lost connection. That is Base's System banner, which Core doesn't have (Base, Usage).
+- **A message for the whole app**, such as upcoming maintenance or a lost connection.
 - **A decision the user must make before going on**: use an [Alert](alert.md), which is modal. A banner never interrupts (Base, Behavior: "presented non-modally").
 
 ## Anatomy

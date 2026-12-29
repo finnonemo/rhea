@@ -66,18 +66,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 986 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 990 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|
 | Primitives | 319 | 0 | 0 | 0 | 0 | 319 |
-| Color | 186 | 16 | 40 | 27 | 7 | 96 |
+| Color | 190 | 16 | 40 | 27 | 7 | 100 |
 | Button, Tag, Banner and Notification | 296 | 14 | 4 | 0 | 0 | 278 |
 | Typography | 18 | 0 | 8 | 0 | 1 | 9 |
 | Spacing, Sizing and Radius | 34 | 0 | 0 | 0 | 0 | 34 |
 | Breakpoint and Layout | 137 | 0 | 0 | 0 | 0 | 137 |
 | Chart | 120 | 4 | 3 | 0 | 0 | 113 |
-| **All** | 1110 | 34 | 55 | 27 | 8 | 986 |
+| **All** | 1114 | 34 | 55 | 27 | 8 | 990 |
 
 ### Names in code
 
@@ -616,6 +616,10 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Risk/Credit rating/credit-bbb` | `--credit-bbb` | – | **NEW** | `Orange/100 / Orange/75` | `#f26414 / #f58b4f` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Credit rating/credit-bbb-minus` | `--credit-bbb-minus` | – | **NEW** | `Orange/125 / Orange/105` | `#ba4a0a / #ec5d0d` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Credit rating/credit-other` | `--credit-other` | – | **NEW** | `Navy/25 / Grey/50` | `#c0c5ca / #7c7c80` | A risk gauge or mark fill, always shown with the level's number or name. |
+| `System banner/Info/background` | `--system-banner-info-background` | – | **NEW** | `Indigo/100 / Indigo/50` | `#1817e7 / #8c8bf3` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
+| `System banner/Success/background` | `--system-banner-success-background` | – | **NEW** | `Green/145 / Green/115` | `#007f3b / #00c45b` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
+| `System banner/Warning/background` | `--system-banner-warning-background` | – | **NEW** | `Orange/125 / Orange/90` | `#ba4a0a / #f3742b` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
+| `System banner/Error/background` | `--system-banner-error-background` | – | **NEW** | `Red/125 / Red/90` | `#d60808 / #f84747` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
 
 ## Button, Tag, Banner and Notification
 

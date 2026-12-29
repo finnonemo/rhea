@@ -105,7 +105,7 @@ The tables below give the v3 component for each v2 component.
 | v2 | v3 | What changes |
 |---|---|---|
 | Banner | [In-line banner](../../components/banner.md) or [Contextual banner](../../components/contextual-banner.md) | Pick by where the action sits: beside the message (In-line) or on its own line under it (Contextual). `Hierachy` High and Low become `Hierarchy` Primary and Secondary. The six statuses stay. |
-| System Banner | None | v3 has no message for the whole app, and a banner isn't used for one. An account's status, such as an expired KYC, takes a [Contextual banner](../../components/contextual-banner.md). Maintenance that stops the app takes an [Empty state](../../components/empty-state.md) over the whole page. Something the user must acknowledge first takes an [Alert](../../components/alert.md). A notice in advance or a lost connection has no v3 component: ask a designer. |
+| System Banner | [System banner](../../components/system-banner.md), for a message about the whole app only | v2 used it for one account's status too. A lost connection, planned maintenance or a required update takes a System banner. An account's status, such as an expired KYC, takes a [Contextual banner](../../components/contextual-banner.md). Maintenance that stops the app takes an [Empty state](../../components/empty-state.md) over the whole page. Something the user must acknowledge first takes an [Alert](../../components/alert.md). |
 | Snackbar | [Snackbar](../../components/snackbar.md) | It sits at the top of the screen. `Style` splits into `Leading` (Icon, None, Loading) and `Status` (Info, Success, Warning, Error); Failure and Deleted are gone. |
 | Toast | [Snackbar](../../components/snackbar.md) or [In-line banner](../../components/banner.md) | One short message: Snackbar. A title with a paragraph: In-line banner, or Contextual banner when the action needs its own line. `Advise` is gone. |
 | Tooltip | [Tooltip](../../components/tooltip.md) or [Toggletip](../../components/toggletip.md) | Tooltip names an icon-only button or defines a term, on the web. `Type=Standard`, and any tip opened by a tap, is Toggletip. |
@@ -193,18 +193,18 @@ These v3 components are already deprecated (🚫) and shouldn't be adopted:
 
 ## Summary
 
-Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 457 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
+Every product-facing v3 token, one row each, with its value. **NEW** is a token your product has to create: 461 in all. What is left out, and why: [Not in these tables](#not-in-these-tables).
 
 | Section | v3 tokens | NO CHANGE | UPDATED | VALUE CHANGED | SPLIT | MERGED | NEW |
 |---|---|---|---|---|---|---|---|
 | Primitives | 319 | 0 | 184 | 0 | 0 | 12 | 123 |
-| Color | 186 | 10 | 57 | 43 | 0 | 30 | 46 |
+| Color | 190 | 10 | 57 | 43 | 0 | 30 | 50 |
 | Button, Tag, Banner and Notification | 296 | 3 | 185 | 15 | 0 | 31 | 62 |
 | Typography | 18 | 0 | 16 | 0 | 0 | 1 | 1 |
 | Spacing, Sizing and Radius | 34 | 0 | 14 | 0 | 0 | 7 | 13 |
 | Breakpoint and Layout | 137 | 0 | 3 | 1 | 4 | 2 | 127 |
 | Chart | 120 | 0 | 35 | 0 | 0 | 0 | 85 |
-| **All** | 1110 | 13 | 494 | 59 | 4 | 83 | 457 |
+| **All** | 1114 | 13 | 494 | 59 | 4 | 83 | 461 |
 
 ### Names in code
 
@@ -734,6 +734,10 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Risk/Credit rating/credit-bbb` | `--credit-bbb` | – | **NEW** | `Orange/100 / Orange/75` | `#f26414 / #f58b4f` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Credit rating/credit-bbb-minus` | `--credit-bbb-minus` | – | **NEW** | `Orange/125 / Orange/105` | `#ba4a0a / #ec5d0d` | A risk gauge or mark fill, always shown with the level's number or name. |
 | `Risk/Credit rating/credit-other` | `--credit-other` | – | **NEW** | `Navy/25 / Grey/50` | `#c0c5ca / #7c7c80` | A risk gauge or mark fill, always shown with the level's number or name. |
+| `System banner/Info/background` | `--system-banner-info-background` | – | **NEW** | `Indigo/100 / Indigo/50` | `#1817e7 / #8c8bf3` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
+| `System banner/Success/background` | `--system-banner-success-background` | – | **NEW** | `Green/145 / Green/115` | `#007f3b / #00c45b` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
+| `System banner/Warning/background` | `--system-banner-warning-background` | – | **NEW** | `Orange/125 / Orange/90` | `#ba4a0a / #f3742b` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
+| `System banner/Error/background` | `--system-banner-error-background` | – | **NEW** | `Red/125 / Red/90` | `#d60808 / #f84747` | The solid fill of a System banner, under `text-inverse` and `icon-inverse`. No other component takes it. |
 
 ## Button, Tag, Banner and Notification
 

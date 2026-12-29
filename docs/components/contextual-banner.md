@@ -45,8 +45,6 @@ Which component to use:
 - **Do**: an Alert for a question the user must answer before going on.
 - **Don't**: a banner for it: the user can scroll past without answering.
 
-- **A message for the whole app**, such as upcoming maintenance: Base's System banner, which Core doesn't have.
-
 ## Anatomy
 
 A Contextual banner is a Container that holds a Leading icon, then a Content column with the Title and Description over the Action (Base, Anatomy and Specs: Alt layout; Carbon, Anatomy: Actionable).
@@ -72,7 +70,7 @@ A Contextual banner is a Container that holds a Leading icon, then a Content col
 - **Do**: one banner at the top of the form, with each field's own error.
 - **Caution**: avoid stacking banners: combine the messages into one.
 
-- Core has no System banner (Base's global message) either.
+- A message for the whole app is a [System banner](system-banner.md), its own set.
 
 ## Hierarchy
 
