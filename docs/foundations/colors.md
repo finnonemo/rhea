@@ -14,7 +14,8 @@ A colour goes through two tiers: a **Primitive** (`Navy/100`) holds the hex, and
 | A card, sheet or other container on the page | `Layer/*` |
 | A field's fill | `Field/*` |
 | A line or outline | `Border/*` |
-| A status: success, warning, error, info | `Support/*` |
+| A status, as an outline, a fill or a bar: success, warning, error, info | `Support/*` |
+| A status icon beside its message | `icon-positive`, `icon-warning`, `icon-negative` |
 | A gain or a loss, as text | `text-positive`, `text-negative` |
 | A gain or a loss, as a chart mark | `chart-positive`, `chart-negative` |
 | A category: an asset class, a sector, a tax-saving fund | `Domain/*` |

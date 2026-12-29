@@ -31,9 +31,9 @@ The `Theme` collection's tokens, 486 in 20 groups, with each mode's alias and th
 | `icon-on-color` | `White/100` (#ffffff) | `White/100` (#ffffff) | `White/100` (#ffffff) | `White/100` (#ffffff) |
 | `icon-on-color-disabled` | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) |
 | `icon-on-brand` | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) |
-| `icon-positive` | `Green/135` (#009646) | `Green/115` (#00c45b) | `Green/115` (#00c45b) | `Green/115` (#00c45b) |
+| `icon-positive` | `Green/155` (#006830) | `Green/105` (#00db66) | `Green/105` (#00db66) | `Green/105` (#00db66) |
 | `icon-warning` | `Orange/115` (#d3540c) | `Orange/85` (#f47b37) | `Orange/90` (#f3742b) | `Orange/90` (#f3742b) |
-| `icon-negative` | `Red/145` (#9d0606) | `Red/40` (#fcadad) | `Red/50` (#fb9999) | `Red/50` (#fb9999) |
+| `icon-negative` | `Red/145` (#9d0606) | `Red/40` (#fcadad) | `Red/45` (#fba3a3) | `Red/45` (#fba3a3) |
 | `icon-inverse` | `White/100` (#ffffff) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) | `Black/85A` (#000000d9) |
 | `icon-disabled` | `Black/45A` (#00000073) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) | `White/45A` (#ffffff73) |
 | `icon-inverse-disabled` | `White/45A` (#ffffff73) | `Black/45A` (#00000073) | `Black/45A` (#00000073) | `Black/45A` (#00000073) |

@@ -566,9 +566,9 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Icon/icon-on-color` | `--icon-on-color` | `icon/on-color` | **VALUE CHANGED** | `White/100 / White/100` | `#ffffff / #ffffff` | v2 was `#ffffff / #01172b`. |
 | `Icon/icon-on-color-disabled` | `--icon-on-color-disabled` | `icon/on-color-disabled` | **VALUE CHANGED** | `White/45A / White/45A` | `#ffffff73 / #ffffff73` | v2 was `#ffffff73 / #01172b73`. |
 | `Icon/icon-on-brand` | `--icon-on-brand` | – | **NEW** | `Black/85A / Black/85A` | `#000000d9 / #000000d9` |  |
-| `Icon/icon-positive` | `--icon-positive` | `icon/positive`, `icon/buy` | **MERGED** | `Green/135 / Green/115` | `#009646 / #00c45b` | v2 was `#007436 / #009646`. Its value changed too. |
+| `Icon/icon-positive` | `--icon-positive` | `icon/positive`, `icon/buy` | **MERGED** | `Green/155 / Green/105` | `#006830 / #00db66` | v2 was `#007436 / #009646`. Its value changed too. |
 | `Icon/icon-warning` | `--icon-warning` | – | **NEW** | `Orange/115 / Orange/90` | `#d3540c / #f3742b` |  |
-| `Icon/icon-negative` | `--icon-negative` | `icon/negative`, `icon/error`, `icon/sell` | **MERGED** | `Red/145 / Red/50` | `#9d0606 / #fb9999` | v2 was `#f73232 / #f73232`. Its value changed too. |
+| `Icon/icon-negative` | `--icon-negative` | `icon/negative`, `icon/error`, `icon/sell` | **MERGED** | `Red/145 / Red/45` | `#9d0606 / #fba3a3` | v2 was `#f73232 / #f73232`. Its value changed too. |
 | `Icon/icon-inverse` | `--icon-inverse` | `icon/inverse` | **VALUE CHANGED** | `White/100 / Black/85A` | `#ffffff / #000000d9` | v2 was `#ffffff / #01172b`. |
 | `Icon/icon-disabled` | `--icon-disabled` | `icon/disabled` | **VALUE CHANGED** | `Black/45A / White/45A` | `#00000073 / #ffffff73` | v2 was `#01172b73 / #ffffff73`. |
 | `Icon/icon-inverse-disabled` | `--icon-inverse-disabled` | – | **NEW** | `White/45A / Black/45A` | `#ffffff73 / #00000073` |  |

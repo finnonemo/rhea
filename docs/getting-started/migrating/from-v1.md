@@ -448,9 +448,9 @@ All values: [Theme tokens](../../foundations/tokens/theme.md).
 | `Icon/icon-on-color` | `--icon-on-color` | `text-on-color` | **SPLIT** | `White/100 / White/100` | `#ffffff / #ffffff` |  |
 | `Icon/icon-on-color-disabled` | `--icon-on-color-disabled` | `text-on-color` | **SPLIT** | `White/45A / White/45A` | `#ffffff73 / #ffffff73` |  |
 | `Icon/icon-on-brand` | `--icon-on-brand` | – | **NEW** | `Black/85A / Black/85A` | `#000000d9 / #000000d9` |  |
-| `Icon/icon-positive` | `--icon-positive` | `order-buy` | **SPLIT** | `Green/135 / Green/115` | `#009646 / #00c45b` |  |
+| `Icon/icon-positive` | `--icon-positive` | `order-buy` | **SPLIT** | `Green/155 / Green/105` | `#006830 / #00db66` |  |
 | `Icon/icon-warning` | `--icon-warning` | – | **NEW** | `Orange/115 / Orange/90` | `#d3540c / #f3742b` |  |
-| `Icon/icon-negative` | `--icon-negative` | `text-negative`, `order-sell` | **MERGED** | `Red/145 / Red/50` | `#9d0606 / #fb9999` |  |
+| `Icon/icon-negative` | `--icon-negative` | `text-negative`, `order-sell` | **MERGED** | `Red/145 / Red/45` | `#9d0606 / #fba3a3` |  |
 | `Icon/icon-inverse` | `--icon-inverse` | `text-on-color` | **SPLIT** | `White/100 / Black/85A` | `#ffffff / #000000d9` |  |
 | `Icon/icon-disabled` | `--icon-disabled` | `text-disabled` | **SPLIT** | `Black/45A / White/45A` | `#00000073 / #ffffff73` |  |
 | `Icon/icon-inverse-disabled` | `--icon-inverse-disabled` | – | **NEW** | `White/45A / Black/45A` | `#ffffff73 / #00000073` |  |
