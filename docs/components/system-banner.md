@@ -22,7 +22,7 @@
 
 - At the top edge of the app, edge to edge, above the Navigation bar, on every screen until it is closed or the condition ends.
 - It pushes the screen down and the screen gets shorter, so a Button dock and Tab bar stay in view.
-- On a phone the screen draws the same fill behind the status bar.
+- On a phone the same fill covers the status bar: use `System banner - iPhone` or `System banner - Android`, which draw it, in place of the screen's own status bar while the banner shows. `System banner` alone is for the web and iPad.
 - One at a time.
 
 ## Content
