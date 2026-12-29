@@ -88,7 +88,7 @@ Eleven `State`s, as Text field's; a Date field passes through only a few in one 
 - **Do**: Read-only for a date the user can't change but that is sent.
 - **Don't**: Disabled for it: the date leaves the Tab order and isn't sent.
 
-- **Loading** while the date is checked, such as whether it is a working day. **Warning** for a date that can go through but that the user should check, such as a holiday that moves the transfer to the next working day. **Skeleton** while the screen first loads (Carbon, States). **Focus** is the field focused before typing; the keyboard's Focus ring is Text field's.
+- **Loading** while the date is checked, such as whether it is a working day. **Warning** for a date that can go through but that the user should check, such as a holiday that moves the transfer to the next working day. **Skeleton** while the screen first loads (Carbon, States). **Active** is editing after a tap or a click; **Focus** is the field reached from the keyboard; the keyboard's Focus ring is Text field's.
 
 ## Content
 

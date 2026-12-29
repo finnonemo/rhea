@@ -93,7 +93,7 @@ Eleven `State`s; a field passes through only a few in one task (Base). Which to 
 - **Do**: on the review step, the answers are List items.
 - **Don't**: Read-only fields on a review screen.
 
-- **Loading** while the value is checked, such as a referral code. **Warning** for a value that can go through but may cause a problem the user should check (Carbon, States). **Skeleton** while the screen first loads (Carbon). **Focus** is editing.
+- **Loading** while the value is checked, such as a referral code. **Warning** for a value that can go through but may cause a problem the user should check (Carbon, States). **Skeleton** while the screen first loads (Carbon). **Active** is editing after a tap or a click; **Focus** is the field reached from the keyboard.
 
 ## Amounts
 

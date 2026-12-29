@@ -72,7 +72,7 @@ Nine `State`s; a PIN code passes through only a few in one task.
 - **Do**: A wrong PIN: every cell turns red, and the message says what to do.
 - **Don't**: One cell marked wrong: the code is checked as a whole, never digit by digit.
 
-- **Loading** while the code is checked; **Success** when it is right, just before the next screen; **Skeleton** while the screen first loads. **Disabled** only when the user can't type, such as once the code is on its way: it leaves the Tab order on the web, but a mobile screen reader still finds it and announces it as unavailable, and a value still in a Disabled field isn't sent. **Focus** is the field focused before typing.
+- **Loading** while the code is checked; **Success** when it is right, just before the next screen; **Skeleton** while the screen first loads. **Disabled** only when the user can't type, such as once the code is on its way: it leaves the Tab order on the web, but a mobile screen reader still finds it and announces it as unavailable, and a value still in a Disabled field isn't sent. **Active** is editing after a tap or a click; **Focus** is the field reached from the keyboard.
 
 ## Autofill and paste
 

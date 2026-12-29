@@ -92,7 +92,7 @@ Ten `State`s, Text field's without Loading. Which to use when, as [Text field's 
 - **Do**: Read-only for text the user can't change but that is sent with the reply.
 - **Don't**: Disabled for it: the text leaves the Tab order and isn't sent.
 
-- **Warning** for text that can go through but that the user should check first, such as a phone number or an account number typed into a message (Carbon, States). **Skeleton** while the screen first loads (Carbon). **Focus** is editing.
+- **Warning** for text that can go through but that the user should check first, such as a phone number or an account number typed into a message (Carbon, States). **Skeleton** while the screen first loads (Carbon). **Active** is editing after a tap or a click; **Focus** is the field reached from the keyboard.
 
 ## Content
 

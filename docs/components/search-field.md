@@ -97,7 +97,7 @@ Seven `State`s. Which to use when:
 - **Loading** when the results take more than a moment: the spinner takes Clear's place (Carbon, Search pattern). The list keeps the last results until the new ones arrive (ours).
 - **Skeleton** while the screen first loads (Carbon).
 - **Disabled** dims the field, its text and its glyphs, as Text field's does: out of the Tab order on the web, still found and announced as unavailable by a mobile screen reader, its value not sent.
-- **Focus** is the focused, empty field; **Active** is editing, with the cursor.
+- **Active** is editing after a tap or a click, with the cursor; **Focus** is the field reached from the keyboard.
 
 ## Content
 

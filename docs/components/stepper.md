@@ -95,7 +95,7 @@ Eleven `State`s, as Text field's; a Stepper passes through only a few in one tas
 - **Do**: Read-only for a value the user can't change but that is sent.
 - **Don't**: Disabled for it: the value leaves the Tab order and isn't sent.
 
-- **Loading** while the value is checked, such as the units left to sell; the buttons stay on. **Warning** for a value that can go through but may cause a problem the user should check. **Skeleton** while the screen first loads (Carbon, States). **Focus** is the field focused before typing.
+- **Loading** while the value is checked, such as the units left to sell; the buttons stay on. **Warning** for a value that can go through but may cause a problem the user should check. **Skeleton** while the screen first loads (Carbon, States). **Active** is editing after a tap or a click; **Focus** is the field reached from the keyboard.
 
 ## Units
 

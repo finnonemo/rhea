@@ -80,7 +80,7 @@ Three Sizes, by the Field's min height, as Text field's: Large 56 the default, M
 
 ## States
 
-Eleven `State`s, as [Text field's](text-field.md): Error and Success check the value as it is typed, a required password left empty is an Error once the user tries to go on, Loading while the value is checked, Skeleton while the screen first loads, and Disabled on every field while the form is being sent: out of the Tab order on the web, still found and announced as unavailable by a mobile screen reader, its value not sent. **Focus** is editing; A wrong password at sign-in is the sign-in Pattern's outcome: its message names the pair, "อีเมลหรือรหัสผ่านไม่ถูกต้อง", not which of the two was wrong.
+Eleven `State`s, as [Text field's](text-field.md): Error and Success check the value as it is typed, a required password left empty is an Error once the user tries to go on, Loading while the value is checked, Skeleton while the screen first loads, and Disabled on every field while the form is being sent: out of the Tab order on the web, still found and announced as unavailable by a mobile screen reader, its value not sent. **Active** is editing after a tap or a click; **Focus** is the field reached from the keyboard; A wrong password at sign-in is the sign-in Pattern's outcome: its message names the pair, "อีเมลหรือรหัสผ่านไม่ถูกต้อง", not which of the two was wrong.
 
 ## Content
 
