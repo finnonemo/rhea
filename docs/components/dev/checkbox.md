@@ -85,11 +85,23 @@ Divider                Full-bleed only, under the row
 | State | On the web | What happens |
 |---|---|---|
 | Active | `:active` | the row's fill changes, Full-bleed only |
-| Focus | `:focus-visible` | Full-bleed: a 2 ring just inside the row, following its radius. Inset and Icon only: a square 2 ring round the box, with a 2 gap |
+| Focus | `:focus-visible` | Full-bleed: a 2 ring just inside the row, following its radius. Inset and Icon only: a square 2 ring on the edge of the 24 × 24 box, round the drawn square |
 | Disabled | `disabled` | the box and texts dim, and it keeps its value |
 | Skeleton | no text | the box stays, and a bar of 80 × 8 in `--skeleton-background` stands for the label |
 
-There is no Hover, Error or Read-only look. **Open questions 1 and 2**
+There is no Hover look.
+
+### A required box left empty
+
+The box keeps its look. Show a message under the group, as [Text field](text-field.md) does for an Error:
+
+- The text is in `--text-negative`, Subheadline, 8 under the last row. Its icon, `circle-exclamation`, is 15, in `--icon-negative`, 4 before the text.
+- Show it after the user tries to go on, not before, and take it away once the box is checked.
+- On the web, set `aria-invalid="true"` on the box, and tie the message to it with `aria-describedby`.
+
+### Read-only
+
+A Checkbox has no read-only look. Where the user can't change a choice, show it as text, for example "Fund news: On". Don't use Disabled for this.
 
 ## Behaviour
 
@@ -130,6 +142,7 @@ One way to write it, not the only one.
 - [ ] Every colour comes from a token in the tables above, with no hex in the component.
 - [ ] A tap on the label, the Subtitle or the space beside them changes the box.
 - [ ] Space changes it and Tab leaves it; the ring shows for the Tab key and not for a mouse.
+- [ ] Going on with a required box empty shows the message, and a screen reader reads it with the box.
 - [ ] A long Thai label wraps, and the box stays on its first line.
 - [ ] With text at 200%, nothing is cut.
 - [ ] A parent with some children checked shows the minus, and a screen reader says "mixed".
@@ -142,15 +155,12 @@ One way to write it, not the only one.
 | `--border-subtle` | `Border/border-subtle` | Black/12A `#0000001f` | White/18A `#ffffff2e` | White/18A `#ffffff2e` | White/18A `#ffffff2e` |
 | `--focus` | `Focus/focus` | Indigo/65 `#6968ef` | Indigo/40 `#a3a2f5` | Indigo/55 `#807ff2` | Indigo/55 `#807ff2` |
 | `--icon-disabled` | `Icon/icon-disabled` | Black/45A `#00000073` | White/45A `#ffffff73` | White/45A `#ffffff73` | White/45A `#ffffff73` |
+| `--icon-negative` | `Icon/icon-negative` | Red/145 `#9d0606` | Red/40 `#fcadad` | Red/45 `#fba3a3` | Red/45 `#fba3a3` |
 | `--icon-primary` | `Icon/icon-primary` | Black/85A `#000000d9` | White/100 `#ffffff` | White/100 `#ffffff` | White/100 `#ffffff` |
 | `--layer-01` | `Layer/layer-01` | White/100 `#ffffff` | Grey/70 `#3a3a3c` | Grey/85 `#242426` | Grey/90 `#1c1c1e` |
 | `--layer-active-01` | `Layer/layer-active-01` | Navy/8A `#01172b14` | Black/25A `#00000040` | White/12A `#ffffff1f` | White/12A `#ffffff1f` |
 | `--skeleton-background` | `Skeleton/skeleton-background` | Navy/10 `#e6e8ea` | Grey/65 `#48484a` | Grey/80 `#2c2c2e` | Grey/80 `#2c2c2e` |
 | `--text-disabled` | `Text/text-disabled` | Black/45A `#00000073` | White/45A `#ffffff73` | White/45A `#ffffff73` | White/45A `#ffffff73` |
+| `--text-negative` | `Text/text-negative` | Red/145 `#9d0606` | Red/40 `#fcadad` | Red/45 `#fba3a3` | Red/45 `#fba3a3` |
 | `--text-primary` | `Text/text-primary` | Black/85A `#000000d9` | White/100 `#ffffff` | White/100 `#ffffff` | White/100 `#ffffff` |
 | `--text-secondary` | `Text/text-secondary` | Black/65A `#000000a6` | White/70A `#ffffffb2` | White/65A `#ffffffa6` | White/65A `#ffffffa6` |
-
-## Open questions
-
-1. **A required box left empty.** The design has no Error look, but a consent box needs one. This draft leaves the box as it is and shows a message under the group in `--text-negative` with its icon, as [Text field](text-field.md) does, tied to the group with `aria-describedby`, with `aria-invalid="true"` on the box.
-2. **Read-only.** The design has none. This draft shows the value as text instead.

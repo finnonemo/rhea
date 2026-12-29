@@ -70,6 +70,8 @@ Checks can be nested under a parent (Base, Parent-child relationships; Carbon, N
 - **Disabled**: dims the box and the text; the user can't change it.
 - **Skeleton**: while loading, the box keeps its place and an 80 bar stands for the value.
 - **Active**: the row's pressed fill, Full-bleed only.
+- **Required and left empty**, as a consent the user must give: the box keeps its look, and a message shows under the group, never under one row. It is [Text field](text-field.md)'s Error message: `text-negative` at Subheadline with `circle-exclamation` in `icon-negative`, 8 under the last row. It shows after the user tries to go on, and goes once the box is checked.
+- **Read-only**: there is no such look. Show the choice as text, as "รับข่าวสาร: เปิด", never as a Disabled box.
 
 ## Content
 
