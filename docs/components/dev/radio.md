@@ -72,7 +72,7 @@ Divider                Full-bleed only, under the row
 
 - In px, with the token's name in code where it has one.
 - The height is a minimum: the row grows when the label wraps, when it has a Subtitle or when the user enlarges text. The circle stays on the label's first line.
-- The label wraps and is never cut. In Figma an Inset label stays on one line; this draft wraps it too. **Open question 1**
+- The label wraps and is never cut.
 - A Full-bleed row also has 8 outside its fill at each side, so the fill doesn't touch the edge of the list.
 - Stack a group, one option a row, never side by side. An indented Inset option sits one box and one gap (32) in.
 - Leave 32 between a group and the next part of a form, or 24 or 16 where the form is tight.
@@ -84,7 +84,7 @@ Divider                Full-bleed only, under the row
 | State | On the web | What happens |
 |---|---|---|
 | Active | `:active` | the row's fill changes, Full-bleed only |
-| Focus | `:focus-visible` | Full-bleed: a 2 ring just inside the row, following its radius. Inset and Icon only: a round 2 ring on the edge of the 24 × 24 box, round the circle |
+| Focus | `:focus-visible` | Full-bleed: a 2 ring just inside the row, following its radius. Inset and Icon only: a round 2 ring, 4 outside the 24 × 24 box with a 2 gap (32 × 32) |
 | Disabled | `disabled` | the circle and texts dim, and it keeps its value |
 | Skeleton | no text | the circle stays, and a bar of 80 × 8 in `--skeleton-background` stands for the label |
 
@@ -137,7 +137,7 @@ A group is one stop for the Tab key. Inside it, the arrow keys move the focus, a
 | Up or Left arrow | moves to the previous radio and selects it; from the first, to the last |
 | Space | selects the radio in focus |
 
-The arrow keys skip a disabled radio. Going round from the last to the first is this draft's answer. **Open question 2**
+The arrow keys skip a disabled radio. Going round from the last to the first is this draft's answer. **Open question 1**
 
 ## Example
 
@@ -180,5 +180,4 @@ One way to write it, not the only one.
 
 ## Open questions
 
-1. **A long Inset label.** The design draws it on one line. This draft wraps it, as Full-bleed does.
-2. **The ends of a group.** The design doesn't say what an arrow key does on the last radio. This draft goes round to the first, as native radios do in most browsers.
+1. **The ends of a group.** The design doesn't say what an arrow key does on the last radio. This draft goes round to the first, as native radios do in most browsers.

@@ -85,7 +85,7 @@ Divider                Full-bleed only, under the row
 | State | On the web | What happens |
 |---|---|---|
 | Active | `:active` | the row's fill changes, Full-bleed only |
-| Focus | `:focus-visible` | Full-bleed: a 2 ring just inside the row, following its radius. Inset and Icon only: a square 2 ring on the edge of the 24 × 24 box, round the drawn square |
+| Focus | `:focus-visible` | Full-bleed: a 2 ring just inside the row, following its radius. Inset and Icon only: a square 2 ring, 4 outside the 24 × 24 box with a 2 gap (32 × 32) |
 | Disabled | `disabled` | the box and texts dim, and it keeps its value |
 | Skeleton | no text | the box stays, and a bar of 80 × 8 in `--skeleton-background` stands for the label |
 

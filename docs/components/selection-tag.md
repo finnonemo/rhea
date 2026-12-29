@@ -118,7 +118,7 @@ How loud a tag is, not how important an action is.
 
 ## States
 
-Three `State`s and `Selected`. Which to use when:
+Four `State`s and `Selected`. Which to use when:
 
 - **Selected** marks the chosen tags: the check and the 2 px ring, the fill unchanged (Hierarchy above). In a scope row, one is always selected; in a filter group, none selected means no filter.
 - **Disabled** for a filter that can't be used now, such as a category with no funds in this portfolio, with the reason next to it, never as the only cue ([rule 6](../hierarchy.md)). A Disabled tag leaves the focus order (Carbon, States: "completely removes the interactive function"). Primary and Secondary look the same when Disabled (Base, Spec). A Disabled tag that is selected keeps the check, in the Disabled colour; its ring barely shows.
@@ -127,7 +127,7 @@ Three `State`s and `Selected`. Which to use when:
 - **Don't**: A filter turned off with no reason given.
 
 - **Hover** is a pointer's feedback only, never a Hierarchy change.
-- **Focus**: keyboard focus is on each tag, Tab between the tags of a group, Enter or Space to select; on a removable tag, on its remove (Carbon).
+- **Focus**: keyboard focus is on each tag, Tab between the tags of a group, Enter or Space to select; on a removable tag, on its remove (Carbon). `State=Focus` keeps the Enabled look and draws a ring outside the tag, apart from Selected's own ring. On a removable tag the set rings the whole tag; code rings the remove.
 
 ## Content
 

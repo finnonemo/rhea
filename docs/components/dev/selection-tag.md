@@ -89,16 +89,16 @@ The table is for the White color.
 
 ## States
 
-![Primary, Secondary and Tertiary tags, not selected and selected, when enabled, hovered and disabled, in Light and Dark](pictures/selection-tag-states.png)
+![Primary, Secondary and Tertiary tags, not selected and selected, when enabled, hovered, focused and disabled, in Light and Dark](pictures/selection-tag-states.png)
 
 | State | On the web | What happens |
 |---|---|---|
 | Selected | `aria-pressed="true"` | the check and the thicker ring |
 | Hover | `:hover` | the fill changes; pointer only |
 | Disabled | `disabled` | dimmed, and out of the Tab order; say why beside it |
-| Focus | `:focus-visible` | the design has no Focus look. **Open question 2** |
+| Focus | `:focus-visible` | the look stays, and a ring 2 `--sizing-focus-ring` thick in `--focus` goes round the tag, with a 2 gap. Its radius is 12 (Large, Medium) or 8 (Small, XSmall) |
 
-- The fill and the ring change in 70 ms, `cubic-bezier(0.2, 0, 0.38, 0.9)`. The check appears at once. With reduced motion the change stays, as it is color only. **Open question 5**
+- The fill and the ring change in 70 ms, `cubic-bezier(0.2, 0, 0.38, 0.9)`. The check appears at once. With reduced motion the change stays, as it is color only. **Open question 4**
 
 There is no Pressed or Skeleton look.
 
@@ -176,7 +176,6 @@ One way to write it, not the only one.
 ## Open questions
 
 1. **Touch target.** The design sets no tap area for the tag itself. This draft extends it to 48 high where no other tag is near, and to half the gap between rows where one is.
-2. **Focus.** The design has no Focus look. This draft uses the Button's ring: 2 thick in `--focus`, with a 2 gap outside the tag.
-3. **Large text.** The design's height is fixed, so large text spills out. This draft treats the height as a minimum, and lets the tag grow.
-4. **One of a row.** The design calls every tag a button. This draft keeps `aria-pressed` for a row where one is always on; radio buttons would also fit.
-5. **Motion.** The design names none. This draft uses the Button's change of color, 70 ms.
+2. **Large text.** The design's height is fixed, so large text spills out. This draft treats the height as a minimum, and lets the tag grow.
+3. **One of a row.** The design calls every tag a button. This draft keeps `aria-pressed` for a row where one is always on; radio buttons would also fit.
+4. **Motion.** The design names none. This draft uses the Button's change of color, 70 ms.

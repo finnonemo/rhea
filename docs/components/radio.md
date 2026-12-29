@@ -46,6 +46,7 @@ A Radio is a round input and its value; a group adds a group label above it (Car
 | Icon only | the radio alone in a 48 × 48 target, nested in a List item, a Selection tile or a Table row that owns the tap and the accessible name |
 
 - **Alignment**: `Left`, the radio at the leading end and the value after it, as Carbon and Base place them, in a form and a settings sheet. Inset and Icon only are Left only.
+- Inset wraps its value under a width the layout gives it: place it at Fill. An instance still set to Hug stays 48 wide.
 
 ## Placement
 

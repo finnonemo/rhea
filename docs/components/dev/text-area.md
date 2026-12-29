@@ -49,7 +49,6 @@ Line under the field         helper text (optional), or the state's message with
 | **Line under the field** | All | Subheadline | 15 / 0.9375 | 24 / 1.5 | 400 |
 
 - The typeface is Finnomena Trek. Use rem in code, so that text follows the reader's own size.
-- Unlike Text field, the Title is Regular (400) on Medium and Small.
 
 ## Structure and size
 

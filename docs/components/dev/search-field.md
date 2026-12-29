@@ -24,12 +24,11 @@ Helper text                  optional, off by default
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Enabled** | `--field` | none | `--text-secondary` | `--text-primary` | `--text-placeholder` | `--text-helper` | `--icon-secondary` | nothing |
 | **Pressed** | `--field-hover` | none | `--text-secondary` | `--text-primary` | `--text-placeholder` | `--text-helper` | `--icon-secondary` | nothing |
-| **Focus** | `--field` | `--focus`, 3 | `--text-secondary` | `--text-primary` | `--text-placeholder` | `--text-helper` | `--icon-secondary` | nothing |
+| **Focus** | `--field` | `--focus`, 3 | `--text-secondary` | `--text-primary` | `--text-placeholder` | `--text-helper` | `--icon-secondary` | Clear, `--icon-primary` |
 | **Active** | `--background-primary` | `--border-strong`, 3 | `--text-secondary` | `--text-primary` | `--text-placeholder` | `--text-helper` | `--icon-secondary` | Clear, `--icon-primary` |
 | **Loading** | `--field` | none | `--text-secondary` | `--text-primary` | `--text-placeholder` | `--text-helper` | `--icon-secondary` | spinner |
 | **Disabled** | `--field-disabled` | none | `--text-disabled` | `--text-disabled` | `--text-disabled` | `--text-disabled` | `--icon-disabled` | nothing |
 
-- The design draws no Clear in Focus. This draft shows it there too when there is text. **Open question 2**
 - The number after a stroke is its width. Draw the stroke so that it doesn't move the text, for example as an inset `box-shadow`.
 - **Icons** are Font Awesome Sharp Solid: `magnifying-glass` and, for Clear, `circle-xmark`.
 - **Skeleton**, while the screen first loads: the box alone, in `--skeleton-element`. No icon, text, label or helper text.
@@ -91,7 +90,7 @@ There is no Error, Success, Warning or Read-only state.
 
 **Telling Focus from Active on the web:** CSS alone can't, because `:focus-visible` matches an input however it was reached. Remember the last input in script: a Tab key press sets `data-input="keyboard"` on the page's root, a `pointerdown` sets `data-input="pointer"`. Active is the default, so a field still shows it is in use if the script doesn't run.
 
-Loading keeps the look of focus: a focused field keeps its Active or Focus fill and stroke while the spinner shows. **Open question 6**
+Loading keeps the look of focus: a focused field keeps its Active or Focus fill and stroke while the spinner shows. **Open question 5**
 
 ## Behaviour
 
@@ -107,7 +106,7 @@ Loading keeps the look of focus: a focused field keeps its Active or Focus fill 
 
 ### Clear
 
-- Clear shows from the first character, while focus is in the field or on Clear. It hides when the field is empty or loses focus. **Open question 2**
+- Clear shows from the first character, while focus is in the field or on Clear. It hides when the field is empty or loses focus.
 - A press empties the field, puts focus back in the input and shows the list as it was before typing.
 - A press must not take focus or close the keyboard on the way.
 - If Clear has focus when the spinner takes its place, move focus to the input.
@@ -127,8 +126,8 @@ Loading keeps the look of focus: a focused field keeps its Active or Focus fill 
 
 - The placeholder is never the name, even when its words are the same.
 - Hide the magnifier and the spinner from a screen reader.
-- **Say what was found.** After the list changes, put the number of results, or that there are none, in a polite live region (`role="status"`). Say it when the user pauses, not at each character, and don't move focus. **Open question 3**
-- When Clear has keyboard focus, draw a 2 ring in `--focus` round its icon, with a 2 gap. **Open question 4**
+- **Say what was found.** After the list changes, put the number of results, or that there are none, in a polite live region (`role="status"`). Say it when the user pauses, not at each character, and don't move focus. **Open question 2**
+- When Clear has keyboard focus, draw a 2 ring in `--focus` round its icon, with a 2 gap. **Open question 3**
 
 ## Example
 
@@ -185,8 +184,7 @@ One way to write it, not the only one.
 ## Open questions
 
 1. **Clear's hit area.** The design gives Clear no target of its own. This draft gives it 48 × 48.
-2. **Clear in keyboard focus.** The design draws Clear while the user edits after a click or a tap, and not in the Focus state. This draft shows it there too, or the keyboard could not reach it.
-3. **Reading out the results.** The design doesn't say. This draft reads the number of results after a pause in typing.
-4. **Clear's focus look.** The design has none. This draft adds a ring round the icon.
-5. **Hover.** The design has no hover look, so this draft shows no change on hover.
-6. **Loading while focused.** The design draws Loading with the resting look only. This draft keeps the focused look, so the user can see where they are typing.
+2. **Reading out the results.** The design doesn't say. This draft reads the number of results after a pause in typing.
+3. **Clear's focus look.** The design has none. This draft adds a ring round the icon.
+4. **Hover.** The design has no hover look, so this draft shows no change on hover.
+5. **Loading while focused.** The design draws Loading with the resting look only. This draft keeps the focused look, so the user can see where they are typing.

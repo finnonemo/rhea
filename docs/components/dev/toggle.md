@@ -46,7 +46,7 @@ Detail                 Default only, optional: one short line beside the switch
 | Element | Size | Text style | Font size, px / rem | Line height, px / rem | Weight |
 | --- | --- | --- | --- | --- | --- |
 | **Title** | Default | Headline | 17 / 1.0625 | 24 / 1.5 | 500 |
-| **Detail** | Default | Subheadline | 15 / 0.9375 | 24 / 1.5 | 400 |
+| **Detail** | Default | Subheadline | 15 / 0.9375 | 24 / 1.5 | 700 |
 
 - The typeface is Finnomena Trek. Use rem in code, so that text follows the reader's own size.
 

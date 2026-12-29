@@ -49,7 +49,7 @@ Touch target          at least 48 × 48, invisible
 - **none** is no fill: the surface shows through.
 - Secondary Inverse also has a 1 px border in `--border-subtle`, except when Disabled or Skeleton.
 - Primary Inverse has a shadow: y 4, blur 16, black at 12%, except when Disabled or Skeleton.
-- Primary and Secondary of Type Default, Brand and Danger have a soft shadow in every state: y 8, blur 40, black at 12%. Tertiary has none. **Open question 1**
+- No other button has a shadow.
 - The focus ring is 2 thick with a 2 gap outside the circle, on keyboard focus only (`:focus-visible`).
 
 | Which | Disabled: fill | icon | Skeleton: fill |
@@ -95,7 +95,7 @@ Touch target          at least 48 × 48, invisible
 | Hover | `:hover` | the fill changes |
 | Keyboard focus | `:focus-visible` | the hover fill, and the ring |
 | Pressed | `:active` | the fill changes |
-| Loading | `aria-busy="true"` | the fill stays, a spinner replaces the icon, and more taps do nothing. **Open question 4** |
+| Loading | `aria-busy="true"` | the fill stays, a spinner replaces the icon, and more taps do nothing. **Open question 3** |
 | Disabled | `disabled` | avoid it: an icon alone can't say what is missing |
 | Skeleton | no button | a plain circle while the screen first loads |
 
@@ -106,7 +106,7 @@ Touch target          at least 48 × 48, invisible
 
 - **Tooltip, web only:** show the name in a [Tooltip](../tooltip.md) after 100 ms of hover, and at once on keyboard focus. Close it 300 ms after the pointer leaves the button and the tip, and at once on blur or Esc.
 - A phone has no tooltip. There the icon alone must say what it does, or use a Button with a label.
-- **A button that turns something on and off**, such as sound: keep one name and set `aria-pressed`, or change the name with the icon ("ปิดเสียง", then "เปิดเสียง"). Don't do both. **Open question 2**
+- **A button that turns something on and off**, such as sound: keep one name and set `aria-pressed`, or change the name with the icon ("ปิดเสียง", then "เปิดเสียง"). Don't do both. **Open question 1**
 - **Danger:** the tap on Secondary Danger opens a confirmation. It doesn't delete yet.
 
 ## Accessibility
@@ -124,7 +124,7 @@ Touch target          at least 48 × 48, invisible
 - An icon font reads out its own characters if you don't hide it.
 - The tooltip shows the same words as the name. Make sure a screen reader says them once: don't also link the tooltip with `aria-describedby`.
 - **What is read:** the name, then "button".
-- **Large text:** the circle is a fixed size, and the icon outgrows it at the largest text sizes. **Open question 3**
+- **Large text:** the circle is a fixed size, and the icon outgrows it at the largest text sizes. **Open question 2**
 
 ## Example
 
@@ -188,7 +188,6 @@ One way to write it, not the only one.
 
 ## Open questions
 
-1. **The soft shadow.** The design draws it on Primary and Secondary (Default, Brand, Danger), while [Button](button.md) has none. This draft keeps it, as the design shows it.
-2. **A button that is "on".** The design has no selected look. Where the icon has a natural pair (sound on, sound off), this draft changes the icon. Where it has none (a favourite heart), this draft uses the Regular glyph for off and Solid for on, with `aria-pressed`.
-3. **Large text.** This draft keeps the circle and the icon at their fixed sizes, and on iOS shows the name in the Large Content Viewer.
-4. **Loading and focus.** The design says a loading button can't be tapped. On the web, ignore the tap rather than setting `disabled`, which would drop keyboard focus.
+1. **A button that is "on".** The design has no selected look. Where the icon has a natural pair (sound on, sound off), this draft changes the icon. Where it has none (a favourite heart), this draft uses the Regular glyph for off and Solid for on, with `aria-pressed`.
+2. **Large text.** This draft keeps the circle and the icon at their fixed sizes, and on iOS shows the name in the Large Content Viewer.
+3. **Loading and focus.** The design says a loading button can't be tapped. On the web, ignore the tap rather than setting `disabled`, which would drop keyboard focus.
