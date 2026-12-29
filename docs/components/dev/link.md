@@ -21,6 +21,8 @@ A Link goes somewhere and does nothing else. A tap that saves, sends, buys, canc
 
 ## Color
 
+![Primary and Highlight when enabled, hovered, active and visited, in Light and Dark, with the tokens of the label and the fill](pictures/link-color.png)
+
 | Style | State | Label | Icon | Fill | Focus ring |
 | --- | --- | --- | --- | --- | --- |
 | **Highlight** | Enabled | `--link-primary` | `--link-primary` | none | none |
@@ -53,6 +55,10 @@ A Link goes somewhere and does nothing else. A tap that saves, sends, buys, canc
 
 ## Structure and size
 
+![Large, Medium and Small, with the height, the padding, the gap and the text style of each](pictures/link-size.png)
+
+![The three sizes, each in a touch target 48 high](pictures/link-touch.png)
+
 | Size | Min height | Padding left, right | Padding top, bottom | Gap | Radius | Icon |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Large** | 36 | 2 `--spacing-01` | 6 | 8 `--spacing-03` | 8 `--radius-sm` | 17 |
@@ -64,6 +70,8 @@ A Link goes somewhere and does nothing else. A tap that saves, sends, buys, canc
 - These boxes are for a standalone Link. An inline link is text: no padding, no box.
 
 ## States
+
+![Primary and Highlight in each state, in Light and Dark](pictures/link-states.png)
 
 | State | On the web |
 |---|---|

@@ -16,6 +16,8 @@ Line under the field         helper text, or the state's message with its icon
 
 ## Color
 
+![Six states in Light and Dark, with the tokens of the fill, the stroke, the value and the line under the field](pictures/text-field-color.png)
+
 | State | Field fill | Field stroke | Title | Value | Placeholder | Line under the field | Icon |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Enabled** | `--field` | none | `--text-secondary` | `--text-primary` | `--text-placeholder` | `--text-helper` | none |
@@ -40,8 +42,8 @@ Line under the field         helper text, or the state's message with its icon
 | Element | Size | Text style | Font size, px / rem | Line height, px / rem | Weight |
 | --- | --- | --- | --- | --- | --- |
 | **Title** | Large | Headline | 17 / 1.0625 | 24 / 1.5 | 500 |
-| **Title** | Medium | Callout | 16 / 1 | 24 / 1.5 | 400 |
-| **Title** | Small | Subheadline | 15 / 0.9375 | 24 / 1.5 | 400 |
+| **Title** | Medium | Callout | 16 / 1 | 24 / 1.5 | 700 |
+| **Title** | Small | Subheadline | 15 / 0.9375 | 24 / 1.5 | 700 |
 | **Value, placeholder, unit** | Large | Body | 17 / 1.0625 | 24 / 1.5 | 400 |
 | **Value, placeholder, unit** | Medium | Callout | 16 / 1 | 24 / 1.5 | 400 |
 | **Value, placeholder, unit** | Small | Subheadline | 15 / 0.9375 | 24 / 1.5 | 400 |
@@ -50,6 +52,10 @@ Line under the field         helper text, or the state's message with its icon
 - The typeface is Finnomena Trek. Use rem in code, so that text follows the reader's own size.
 
 ## Structure and size
+
+![A Large field, 56 high with 16 at each side, 8 under its Title and 8 above its helper text, with the text style of each](pictures/text-field-structure.png)
+
+![Large, Medium and Small: 56, 48 and 36 high, with 16 at each side, and the text style of the Title](pictures/text-field-size.png)
 
 | Size | Field min height | Padding left, right | Gap inside | Radius | Warning icon | Spinner |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -64,6 +70,8 @@ Line under the field         helper text, or the state's message with its icon
 - The Title and the line under the field wrap. The value and the placeholder stay on one line and end in "…".
 
 ## States
+
+![The eleven states in Light and Dark](pictures/text-field-states.png)
 
 | State | On the web | When |
 |---|---|---|

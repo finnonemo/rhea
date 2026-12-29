@@ -28,6 +28,8 @@ Touch target          at least 48 × 48, invisible
 
 ## Color
 
+![Seven buttons in Light and Dark, one for each Hierarchy and Type, with the tokens of its fill and label](pictures/button-color.png)
+
 | Hierarchy | Type | Fill | Fill, hover and keyboard focus | Fill, pressed | Label | Icon | Focus ring |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Primary** | Default | `--button-primary` | `--button-primary-hover` | `--button-primary-active` | `--text-on-color` | `--icon-on-color` | `--focus` |
@@ -66,6 +68,12 @@ Touch target          at least 48 × 48, invisible
 
 ## Structure and size
 
+![The six sizes, with the height, the padding, the gaps and the text style of each](pictures/button-size.png)
+
+![Large and Medium with a Subtitle: the padding above and below is smaller, and the height is the same](pictures/button-subtitle.png)
+
+![Small and XSmall in a touch target 48 high, and the focus ring round a button](pictures/button-touch-and-focus.png)
+
 | Size | Min height | Min width | Padding left, right | Padding top, bottom | Padding top, bottom, with a Subtitle | Gap | Icon |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **XSmall** | 28 | none | 12 `--spacing-04` | 4 `--spacing-02` | not used | 4 `--spacing-02` | 13 |
@@ -82,6 +90,8 @@ Touch target          at least 48 × 48, invisible
 - Medium is the default. Large is for the bar at the bottom of a screen and a sheet's footer. Buttons side by side share one size.
 
 ## States
+
+![Primary, Secondary and Tertiary in each state, in Light and Dark](pictures/button-states.png)
 
 | State | On the web | What happens |
 |---|---|---|
