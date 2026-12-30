@@ -41,31 +41,31 @@ The `(v3) Extensions / Charts` library's colour tokens. Chart, Mutual fund and D
 
 ## Mutual fund
 
-| Token | light | dark | ash | onyx |
+| Token | light | ash | onyx | dark |
 |---|---|---|---|---|
-| `balanced/01` | `Navy/160` | `Navy/60` | `Navy/50` | `Navy/60` |
-| `balanced/02` | `Navy/100` | `Navy/50` | `Navy/40` | `Navy/50` |
+| `balanced/01` | `Navy/160` | `Navy/50` | `Navy/60` | `Navy/60` |
+| `balanced/02` | `Navy/100` | `Navy/40` | `Navy/50` | `Navy/50` |
 | `balanced/03` | `Navy/90` | `Navy/25` | `Navy/25` | `Navy/25` |
 | `balanced/04` | `Navy/80` | `Navy/15` | `Navy/15` | `Navy/15` |
 | `balanced/05` | `Navy/65` | `Navy/8` | `Navy/8` | `Navy/8` |
-| `commodities/01` | `Yellow/185` | `Yellow/160` | `Yellow/150` | `Yellow/160` |
-| `commodities/02` | `Yellow/175` | `Yellow/145` | `Yellow/140` | `Yellow/145` |
+| `commodities/01` | `Yellow/185` | `Yellow/150` | `Yellow/160` | `Yellow/160` |
+| `commodities/02` | `Yellow/175` | `Yellow/140` | `Yellow/145` | `Yellow/145` |
 | `commodities/03` | `Yellow/165` | `Yellow/130` | `Yellow/130` | `Yellow/130` |
 | `commodities/04` | `Yellow/155` | `Yellow/100` | `Yellow/100` | `Yellow/100` |
 | `commodities/05` | `Yellow/150` | `Yellow/25` | `Yellow/25` | `Yellow/25` |
-| `equity/01` | `Purple/130` | `Purple/100` | `Purple/85` | `Purple/100` |
-| `equity/02` | `Purple/115` | `Purple/90` | `Purple/75` | `Purple/90` |
-| `equity/03` | `Purple/100` | `Purple/75` | `Purple/65` | `Purple/75` |
-| `equity/04` | `Purple/90` | `Purple/60` | `Purple/55` | `Purple/60` |
-| `equity/05` | `Purple/75` | `Purple/50` | `Purple/45` | `Purple/50` |
-| `fixed-income/01` | `Green/165` | `Green/140` | `Green/130` | `Green/140` |
-| `fixed-income/02` | `Green/155` | `Green/130` | `Green/115` | `Green/130` |
-| `fixed-income/03` | `Green/150` | `Green/115` | `Green/100` | `Green/115` |
-| `fixed-income/04` | `Green/140` | `Green/100` | `Green/65` | `Green/100` |
-| `fixed-income/05` | `Green/130` | `Green/50` | `Green/40` | `Green/50` |
-| `reits/01` | `Blue/160` | `Blue/150` | `Blue/140` | `Blue/150` |
-| `reits/02` | `Blue/155` | `Blue/140` | `Blue/130` | `Blue/140` |
-| `reits/03` | `Blue/150` | `Blue/130` | `Blue/115` | `Blue/130` |
+| `equity/01` | `Purple/130` | `Purple/85` | `Purple/100` | `Purple/100` |
+| `equity/02` | `Purple/115` | `Purple/75` | `Purple/90` | `Purple/90` |
+| `equity/03` | `Purple/100` | `Purple/65` | `Purple/75` | `Purple/75` |
+| `equity/04` | `Purple/90` | `Purple/55` | `Purple/60` | `Purple/60` |
+| `equity/05` | `Purple/75` | `Purple/45` | `Purple/50` | `Purple/50` |
+| `fixed-income/01` | `Green/165` | `Green/130` | `Green/140` | `Green/140` |
+| `fixed-income/02` | `Green/155` | `Green/115` | `Green/130` | `Green/130` |
+| `fixed-income/03` | `Green/150` | `Green/100` | `Green/115` | `Green/115` |
+| `fixed-income/04` | `Green/140` | `Green/65` | `Green/100` | `Green/100` |
+| `fixed-income/05` | `Green/130` | `Green/40` | `Green/50` | `Green/50` |
+| `reits/01` | `Blue/160` | `Blue/140` | `Blue/150` | `Blue/150` |
+| `reits/02` | `Blue/155` | `Blue/130` | `Blue/140` | `Blue/140` |
+| `reits/03` | `Blue/150` | `Blue/115` | `Blue/130` | `Blue/130` |
 | `reits/04` | `Blue/140` | `Blue/100` | `Blue/100` | `Blue/100` |
 | `reits/05` | `Blue/135` | `Blue/50` | `Blue/50` | `Blue/50` |
 
