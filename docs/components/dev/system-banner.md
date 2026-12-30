@@ -89,7 +89,8 @@ Bar                    full width, square corners, at least 48 high
 - At the top edge, edge to edge, above the navigation bar, on every screen.
 - It pushes the screen down and the screen gets shorter, so a bottom bar stays in view. It never covers content.
 - On a phone, paint the same fill behind the status bar. The status bar's clock and icons are light in Light and dark in the dark themes, the reverse of the page's.
-- A Snackbar shows under it. **Open question 2** covers sheets and dialogs.
+- A Snackbar shows under it.
+- A [Sheet](sheet.md) and an [Alert](alert.md) open under it too: the bar stays in view above them and above the dimmed screen, on iOS and Android. **Open question 2** covers the web, and a system sheet or dialog.
 
 ## States
 
@@ -193,6 +194,6 @@ For a bar that is a button, put the button inside the element with the role. A r
 ## Open questions
 
 1. **Hover and press on a bar that is a button.** The design leaves them to code and gives no colour. This draft lays Close's hover and pressed fills over the bar.
-2. **Sheets and dialogs.** The design proposes that they open under the bar, once developers confirm that iOS and Android can do it. This draft does the same on the web, and lets a system sheet or dialog cover the bar.
+2. **Sheets and dialogs.** The design says how they stack on iOS and Android, and not on the web. This draft does the same on the web. A system sheet, an Android dialog window and a web `showModal()` draw over the app, so put the bar in a layer above them, or draw the sheet inside the app's own window.
 3. **A closed message.** The design doesn't say whether it comes back. This draft keeps it closed for that event, across launches, and shows a new event again.
 4. **Focus after it leaves.** The design doesn't say. This draft moves focus back to the element that had it before, or else to the start of the main content.

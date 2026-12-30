@@ -92,11 +92,13 @@ There is no Hover look.
 
 ### A required group left unanswered
 
-A Radio has no error look: the circles, the labels and the rows stay as they are. The form shows the message instead:
+A Radio has no error look: the circles, the labels and the rows stay as they are. Show a message under the group, as [Checkbox](checkbox.md) does:
 
-- Show an In-line [Banner](../banner.md), `Status=Error`, at the top of the form. It names the question, for example "กรุณาเลือกระดับขาดทุนที่รับได้".
-- Show it after the user tries to go on, not before.
-- On the web, set `aria-invalid="true"` on the group (`role="radiogroup"`) until an option is selected.
+- The text is in `--text-negative`, Subheadline, 8 under the last row. Its icon, `circle-exclamation`, is 15, in `--icon-negative`, 4 before the text.
+- It names the question, for example "กรุณาเลือกระดับขาดทุนที่รับได้".
+- Show it after the user tries to go on, not before, and take it away once an option is selected.
+- On the web, set `aria-invalid="true"` on the group (`role="radiogroup"`), and tie the message to the group with `aria-describedby`.
+- A form with several errors may also show one In-line [Banner](banner.md) at its top. It adds to the message and never replaces it.
 
 ### Read-only
 
@@ -109,7 +111,7 @@ A Radio has no read-only look. Where the user can't change a choice, show it as 
 - **How a group opens:** it may open with nothing selected. Select an option in advance only where a sensible default helps the user.
 - **A question the user must answer for themselves**, such as a risk or suitability question, or a consent asked as a choice, always opens with nothing selected.
 - Where "none" is a real answer, add an option for it.
-- **Left unanswered:** keep the button that goes on enabled. On a tap, show the banner described under States.
+- **Left unanswered:** keep the button that goes on enabled. On a tap, show the message described under States.
 - Changes take 70 ms, `cubic-bezier(0.2, 0, 0.38, 0.9)`. They are colour only, so reduced motion keeps them.
 
 ## Accessibility
@@ -158,6 +160,7 @@ One way to write it, not the only one.
 - [ ] Only one option in a group can be selected.
 - [ ] Tab stops once in the group, and the arrow keys move and select inside it.
 - [ ] Tab into an empty group selects nothing.
+- [ ] Going on with a required group unanswered shows the message under it, and a screen reader reads it with the group.
 - [ ] The ring shows for the keyboard and not for a mouse.
 - [ ] A long Thai label wraps, and the circle stays on its first line.
 - [ ] With text at 200%, nothing is cut.
@@ -170,11 +173,13 @@ One way to write it, not the only one.
 | `--border-subtle` | `Border/border-subtle` | Black/12A `#0000001f` | White/18A `#ffffff2e` | White/18A `#ffffff2e` | White/18A `#ffffff2e` |
 | `--focus` | `Focus/focus` | Indigo/65 `#6968ef` | Indigo/40 `#a3a2f5` | Indigo/55 `#807ff2` | Indigo/55 `#807ff2` |
 | `--icon-disabled` | `Icon/icon-disabled` | Black/45A `#00000073` | White/45A `#ffffff73` | White/45A `#ffffff73` | White/45A `#ffffff73` |
+| `--icon-negative` | `Icon/icon-negative` | Red/145 `#9d0606` | Red/40 `#fcadad` | Red/45 `#fba3a3` | Red/45 `#fba3a3` |
 | `--icon-primary` | `Icon/icon-primary` | Black/85A `#000000d9` | White/100 `#ffffff` | White/100 `#ffffff` | White/100 `#ffffff` |
 | `--layer-01` | `Layer/layer-01` | White/100 `#ffffff` | Grey/70 `#3a3a3c` | Grey/85 `#242426` | Grey/90 `#1c1c1e` |
 | `--layer-active-01` | `Layer/layer-active-01` | Navy/8A `#01172b14` | Black/25A `#00000040` | White/12A `#ffffff1f` | White/12A `#ffffff1f` |
 | `--skeleton-background` | `Skeleton/skeleton-background` | Navy/10 `#e6e8ea` | Grey/65 `#48484a` | Grey/80 `#2c2c2e` | Grey/80 `#2c2c2e` |
 | `--text-disabled` | `Text/text-disabled` | Black/45A `#00000073` | White/45A `#ffffff73` | White/45A `#ffffff73` | White/45A `#ffffff73` |
+| `--text-negative` | `Text/text-negative` | Red/145 `#9d0606` | Red/40 `#fcadad` | Red/45 `#fba3a3` | Red/45 `#fba3a3` |
 | `--text-primary` | `Text/text-primary` | Black/85A `#000000d9` | White/100 `#ffffff` | White/100 `#ffffff` | White/100 `#ffffff` |
 | `--text-secondary` | `Text/text-secondary` | Black/65A `#000000a6` | White/70A `#ffffffb2` | White/65A `#ffffffa6` | White/65A `#ffffffa6` |
 

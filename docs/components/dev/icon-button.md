@@ -84,7 +84,7 @@ Touch target          at least 48 × 48, invisible
 - Sizes are in px, with the token's name in code where it has one. The circle is fully round (`border-radius: 9999px`) and has no padding.
 - The icon is one glyph from Font Awesome Sharp Solid. It is never a word, a number or initials.
 - Small and XSmall look smaller than 48 but still take a 48 × 48 tap. Keep two targets from overlapping.
-- Buttons side by side share one Size. A bar holds three at most; put the rest in a [Menu](../menu.md) behind an `ellipsis-vertical` button.
+- Buttons side by side share one Size. A bar holds three at most; put the rest in a [Menu](menu.md) behind an `ellipsis-vertical` button.
 
 ## States
 
