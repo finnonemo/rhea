@@ -95,7 +95,7 @@ A group of tiles is one kind: Selection tiles for a choice, Action tiles for pla
 - **Do**: Every tile in the group takes the same leading content, so the titles line up.
 - **Don't**: An icon, none and a label in one group: the titles start in three places.
 
-- **Trailing**: a `Label` for an amount or a status (two lines, the trailing description under it); a `Badge` dot for something new inside; a `Thumbnail` for a document the tile opens; a `Display tag` for one short word, green, at the top right, inline, on the title's line when there is no leading content (Base: badges and tags take up space in the layout when labels wrap).
+- **Trailing**: a `Label` for an amount or a status (two lines, the trailing description under it); a `Badge` dot for something new inside; a `Thumbnail` for a document the tile opens; a `Title tag` (Selection tile, `Stacked`) for one short word right after the title, where the top right holds the control; set the title to hug when it fits one line beside it; a `Display tag` for one short word, green, at the top right, inline, on the title's line when there is no leading content (Base: badges and tags take up space in the layout when labels wrap).
 - Labels wrap; they don't truncate (Base, Wrapping and truncation).
 
 ## Layout
@@ -107,7 +107,7 @@ A group of tiles is one kind: Selection tiles for a choice, Action tiles for pla
 - **Enabled** at rest; **Active** while pressed, the fill swapped for `layer-active-01` or `-02`.
 - **Focus**: the ring outside the tile, a 2 gap and a 2 `Focus/focus` stroke, radius 16.
 - **Skeleton** while the content loads: placeholder bars in the tile's own fill (Base, Loading).
-- **No Disabled**: an option the user can't take is left out of the group.
+- **Disabled**, Selection tile only: where the user should know the option exists but can't take it now, with the reason beside it ([Hierarchy](../hierarchy.md) rule 6). A `ban` icon stands where nothing is picked; a picked Radio or Checkbox keeps its grey mark, so the current choice still shows. Any other option the user can't take is left out of the group, and an Action tile has no Disabled.
 
 ## Content
 
