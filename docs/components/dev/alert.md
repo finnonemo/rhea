@@ -13,7 +13,7 @@ An Alert is a small window over a dimmed screen. It asks one question and waits 
 | Two short answers | Side by side: Dismiss, then Preferred |
 | A label that doesn't fit, a third answer or large text | Stacked: Other, Preferred, then Dismiss |
 | A message the user can only acknowledge | an Alert with one button, "ตกลง", and no Dismiss |
-| More than three choices, or choices about something the user just did | an Action Sheet |
+| More than three choices, or choices about something the user just did | an [Action Sheet](action-sheet.md) |
 | A form, long content or several steps | a [Sheet](sheet.md) |
 | News that needs no answer | a [Snackbar](snackbar.md) |
 

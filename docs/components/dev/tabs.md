@@ -16,7 +16,7 @@ Tabs move between groups of related content on one screen, one group at a time.
 
 - Pill is always Intrinsic. Underline comes in Medium only; Pill in Medium and Small.
 - When one label doesn't fit whole on a 375 wide screen at the largest text size you support, use Intrinsic.
-- To change the unit or period of one view, use a [Segmented control](segmented-control.md). For the app's main destinations, use a [Tab Bar](../tab-bar.md).
+- To change the unit or period of one view, use a [Segmented control](segmented-control.md). For the app's main destinations, use a [Tab Bar](tab-bar.md).
 
 ## Anatomy
 

@@ -16,7 +16,7 @@ A Sheet is a surface over the screen for one task that belongs to what is behind
 | Each change shows on the screen behind, such as a chart's period | non-modal: no scrim, and the screen behind still works |
 | Everything else | modal: with a scrim |
 
-For one question with two or three answers, use an [Alert](alert.md). For a list of actions, use an Action Sheet.
+For one question with two or three answers, use an [Alert](alert.md). For a list of actions, use an [Action Sheet](action-sheet.md).
 
 | Platform | Build it with |
 |---|---|
@@ -128,7 +128,7 @@ Sheet                    the surface, with a shadow
 | Presses Escape, goes Back on Android, or makes the two-finger scrub in VoiceOver | closes | the same |
 | Taps outside | closes | uses the screen behind; the sheet stays |
 
-- **With changes that aren't saved**, every one of these but the Primary asks first, on every platform: show an Action Sheet with two choices, discard the changes or stay, and keep the sheet open behind it. With nothing changed, close at once.
+- **With changes that aren't saved**, every one of these but the Primary asks first, on every platform: show an [Action Sheet](action-sheet.md) with two choices, discard the changes or stay, and keep the sheet open behind it. With nothing changed, close at once.
 - **With an Alert open over it**, Escape or Back closes only the Alert, and focus goes back into the Sheet. Make the Sheet inert too while the Alert is open.
 
 **The two heights (detents)**
