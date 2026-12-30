@@ -119,7 +119,7 @@ If Title 1 is still too wide, this draft scrolls the figure sideways and keeps t
 | Skeleton | your own class | while the screen first loads |
 
 - **Telling Focus from Active on the web:** CSS alone can't, because `:focus-visible` matches an input however it was reached. Remember the last input in script, as for a [Text field](text-field.md).
-- There is no Success, Warning or Read-only. An amount the user can't change is shown as a [Value](../value.md), not as a field.
+- There is no Success, Warning or Read-only. An amount the user can't change is shown as a [Value](value.md), not as a field.
 - **Error in focus:** keep the error stroke and add a ring outside it: 2 thick in `--focus`, a 2 gap, radius 12. **Open question 2**
 
 ## Typing the amount
