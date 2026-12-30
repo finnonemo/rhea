@@ -4,7 +4,7 @@
 
 ## Overview
 
-A Select is a field whose tap opens a list to choose one value from: Menu on iOS, Dropdown menu on Android and web (Carbon; Base, Input & forms). Its Title always shows above it, the prompt or the chosen value sits in the Field before a chevron, and its Helper text, or the state's message, sits under it. Choosing is quicker than typing, so offer a Select wherever the answers are known (Base, Input & forms: "Offer alternatives").
+A Select is a field whose tap opens a list to choose one value from: a [Menu](menu.md), in the platform's look (Carbon; Base, Input & forms). Its Title always shows above it, the prompt or the chosen value sits in the Field before a chevron, and its Helper text, or the state's message, sits under it. Choosing is quicker than typing, so offer a Select wherever the answers are known (Base, Input & forms: "Offer alternatives").
 
 ## When to use
 
@@ -39,7 +39,7 @@ A Select is a Title, a Field and a Detail line (Carbon: label, field, helper tex
 
 - **A column of full-width rows**: one Select per row in the form's column, the Title above it, full width inside the 16 inset on a phone (HIG).
 - **A grid only at Regular width**, 16 apart, each field about as wide as what it holds (Text field; Carbon, Placement: flush to the grid columns).
-- **The list opens under the field**: a Menu on iOS, a Dropdown menu elsewhere, upward only where there is no room below (HIG's picker; Carbon, Direction). The screen places it; the set doesn't draw it.
+- **The list opens under the field**: a [Menu](menu.md), upward only where there is no room below (HIG's picker; Carbon, Direction). The screen places it; the set doesn't draw it.
 
 - **Do**: one Select per row, full width inside the 16 inset.
 - **Don't**: two Selects across on a phone: the values cut short at large type.
@@ -52,7 +52,7 @@ Three Sizes, by the Field's min height. A Select takes the Size of the form it s
 | --- | --- | --- |
 | Large | 56 | the default; a short form, or a Select on its own on the screen, as a filter (Carbon's large) |
 | Medium | 48 | a long form, where the column runs past a screen |
-| Small | 36 | a dense form or a tool, where space is tight; with `Show Title` and `Show Detail` off, inline in a 48 or 56 bar |
+| Small | 36 | a dense form or a tool, where space is tight; with `Show Title` and `Show Detail` off, inline in a 48 or 56 bar: 48 high to the touch, the 36 field at its top |
 
 - **Do**: the Select takes the form's Size: here Medium 48, as the Text field above it.
 - **Don't**: a Small Select under a Medium Text field.
@@ -68,7 +68,7 @@ Three Sizes, by the Field's min height. A Select takes the Size of the form it s
 
 ## The list
 
-What the Select opens is a Menu's or a Dropdown menu's, not this set's: the rules here are what a screen puts in it.
+What the Select opens is a Menu's, not this set's: the rules here are what a screen puts in it.
 
 - **Order**: by what the options are (amounts and dates increasing, names alphabetical in Thai order), else the most chosen first (Carbon, List order).
 - **Options**: short, one line each, with no decorative icon; the chosen one carries the check (Carbon, Option text). A long option ends in "…" in the field (Content).

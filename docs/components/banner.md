@@ -55,7 +55,7 @@ An In-line banner is a Container that holds a Leading icon, a Title and Descript
 
 1. **Container**: inset, rounded 16, with the Status's fill and border on Primary, and `background-primary` with `border-subtle` on Secondary.
 2. **Leading icon**: the Status's glyph. It is `Artwork=Icon` (Large) or `Artwork=Badge` (3XLarge), or none. Base allows a 24 icon or a 40 badge and no illustration or photo; the set offers nothing else.
-3. **Title**: one line. `Title` off for a message that needs no title.
+3. **Title**: a few words; a longer one wraps. `Title` off for a message that needs no title.
 4. **Tag**: a Display tag after the Title, the state of the setting the banner is about.
 5. **Description**: the message and its next step. It wraps.
 6. **Link**: one underlined [Link](link.md) on its own line under the Description, off by default.
@@ -134,12 +134,13 @@ Turn `Tag` on to show the state of the setting or record the banner is about, ri
 What a Title, a Description, a button label and a tag say. A Why with no source is ours.
 
 - **Be brief**: under three lines on a phone, with a clear next step (Base, Content). Carbon's limit of two lines isn't taken: Thai runs longer than English, and Base's three is the looser of the two.
+- **Keep the Title to a few words**, on one line where you can, and put the rest in the Description. A Title that doesn't fit wraps to the next line and is never cut (Base). In Figma the Title hugs its words so that a tag can follow them: when it is too long for the banner, set that Title's width to Fill.
 - **Punctuation**: no full stop in Thai. Use an end mark only between two sentences, or a question mark for a question (Base, Content; Carbon: no period after a title).
 - Don't rely on bold or colour inside the copy to carry meaning: a screen reader reads the banner as one string (Carbon, Title).
 
 | Part | Rule | Do | Don't | Why |
 | --- | --- | --- | --- | --- |
-| Title | What happened or what stopped, in a few words on one line | ชำระเงินไม่สำเร็จ | เกิดข้อผิดพลาดบางอย่าง | The user scans the Title first, and an error's Title says what can't be done (Carbon, Title) |
+| Title | What happened or what stopped, in a few words | ชำระเงินไม่สำเร็จ | เกิดข้อผิดพลาดบางอย่าง | The user scans the Title first, and an error's Title says what can't be done (Carbon, Title) |
 | Description | The next step, in one or two short sentences that don't repeat the Title | ตรวจยอดเงินในบัญชี แล้วลองอีกครั้ง | การชำระเงินของคุณไม่สำเร็จ | An error must say what the user can do about it (Carbon, Body content; Base, Content: a clear next step) |
 | Description, length | Under three lines on a phone | ราคา NAV อัปเดตทุกวันทำการ | ราคา NAV ที่แสดงเป็นราคาของวันทำการก่อนหน้า ซึ่งบริษัทจัดการกองทุนจะประกาศหลังตลาดปิด และอาจเปลี่ยนแปลงได้ตามประกาศของแต่ละบริษัท โดยราคาที่ใช้ซื้อขายจริงคือราคา ณ สิ้นวันทำการที่ส่งคำสั่ง ไม่ใช่ราคาที่แสดงในหน้านี้ | Enlarged text turns three lines into six; the rest belongs on the page the banner links to (Base, Content) |
 | Button › Label | One or two words that say what the button does | ลองอีกครั้ง | คลิกที่นี่ | The label is read on its own by a screen reader, so it names the action (Carbon, Action button) |

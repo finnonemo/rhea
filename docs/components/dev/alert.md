@@ -86,7 +86,7 @@ There is no close button (X), no icon and no picture.
 - The height fits the content.
 - The buttons are 48 high, Medium, and so are the [Text fields](text-field.md). Nothing here needs a larger touch target.
 - **Stack the buttons when a label is wider than 82.** Measure it with the text size the user has set.
-- The fields fill the same width as the buttons. **Open question 2**
+- The fields fill the same width as the buttons.
 - With no Message, the 24 stays under the Title.
 - There is no Skeleton.
 
@@ -98,7 +98,7 @@ There is no close button (X), no icon and no picture.
 2. A [Sheet](sheet.md) and its scrim, if one is open.
 3. The Alert's scrim, which covers everything below.
 4. The Alert.
-5. The [System banner](system-banner.md), if one is showing: it stays in view above the Alert and isn't dimmed. **Open question 3**
+5. The [System banner](system-banner.md), if one is showing: it stays in view above the Alert and isn't dimmed. **Open question 2**
 
 ## States
 
@@ -106,7 +106,7 @@ There is no close button (X), no icon and no picture.
 
 | State | On the web | What happens |
 |---|---|---|
-| The action is running | `aria-busy="true"` on Preferred | Preferred shows Button's Loading and the Alert stays open. It closes when the action is done. **Open question 4** |
+| The action is running | `aria-busy="true"` on Preferred | Preferred shows Button's Loading and the Alert stays open. It closes when the action is done. **Open question 3** |
 | An entry is wrong | `aria-invalid="true"` on the field | the Alert stays open, and the field shows Error with a message under it |
 
 The Alert itself has no hover, pressed or focus look. Only its buttons and fields have states.
@@ -126,7 +126,7 @@ The Alert itself has no hover, pressed or focus look. Only its buttons and field
 - It never closes on a timer.
 - It opens after something the user did, not when the app opens.
 - **One at a time.** Never open an Alert from an Alert: close the first one, then open the next.
-- **Over a Sheet:** the Sheet stays open and dimmed. Escape or Back closes only the Alert, and the next press is for the Sheet. Make the Sheet inert too while the Alert is open. **Open question 5**
+- **Over a Sheet:** the Sheet stays open and dimmed. Escape or Back closes only the Alert, and the next press is for the Sheet. Make the Sheet inert too while the Alert is open. **Open question 4**
 - **The page behind doesn't scroll** and can't be used. On the web, set `overflow: hidden` on the page, and keep the scrollbar's space with `scrollbar-gutter: stable`, so the page doesn't jump.
 - **Text fields:** check the entry when the user taps Preferred. If it is wrong, show the Error in the field and move focus to it. Never open a second Alert to say so.
 
@@ -144,7 +144,7 @@ The Alert itself has no hover, pressed or focus look. Only its buttons and field
 **Large text and small screens**
 
 - Every text wraps and the Alert grows. Stack the buttons at large text sizes, since a Thai label breaks in the middle of a word in a narrow column.
-- When the Alert is taller than the screen, or the keyboard is open, see **Open question 6**.
+- When the Alert is taller than the screen, or the keyboard is open, see **Open question 5**.
 
 ## Accessibility
 
@@ -231,8 +231,7 @@ One way to write it, not the only one.
 ## Open questions
 
 1. **iOS, when the Alert must stay open.** The design asks for Loading and for an Error in the field, but the system alert closes on every tap and can show neither. This draft uses the system alert for a plain question. With a field, keep Preferred off until the entry can be used. When the app must check it with a server, or the action takes time, use a Sheet.
-2. **The fields' width.** The design file draws the fields 272 wide and the buttons 268, so the fields stand out by 4 at one side. This looks like a mistake. This draft makes both 268.
-3. **The System banner over an Alert.** The design wants the bar in view above the Alert, on iOS and Android. A system alert, an Android dialog window and a web `showModal()` all draw over the app, so put the bar in a layer above them, or draw the Alert inside the app's own window. On the web this draft does the same and leaves the bar out of the inert part, so that it is still announced and a pointer can close it. Tab stays in the Alert.
-4. **While the action runs.** The design doesn't say what Dismiss does. This draft turns it off, and Escape and Back do nothing, since closing would hide how the action ended. If the action fails, the Alert closes and an Error Snackbar offers to try again.
-5. **The scrim over a Sheet.** The design doesn't say whether the Alert brings a second one. This draft does, so that the Sheet is dimmed too.
-6. **An Alert taller than the screen.** The design lets the Alert grow and gives no limit, and at the largest text size it can be taller than a phone. This draft keeps it 16 from the top and bottom of the safe area, and 16 above the keyboard, centres it in the space that is left, scrolls the texts and the fields, and keeps the buttons in view.
+2. **The System banner over an Alert.** The design wants the bar in view above the Alert, on iOS and Android. A system alert, an Android dialog window and a web `showModal()` all draw over the app, so put the bar in a layer above them, or draw the Alert inside the app's own window. On the web this draft does the same and leaves the bar out of the inert part, so that it is still announced and a pointer can close it. Tab stays in the Alert.
+3. **While the action runs.** The design doesn't say what Dismiss does. This draft turns it off, and Escape and Back do nothing, since closing would hide how the action ended. If the action fails, the Alert closes and an Error Snackbar offers to try again.
+4. **The scrim over a Sheet.** The design doesn't say whether the Alert brings a second one. This draft does, so that the Sheet is dimmed too.
+5. **An Alert taller than the screen.** The design lets the Alert grow and gives no limit, and at the largest text size it can be taller than a phone. This draft keeps it 16 from the top and bottom of the safe area, and 16 above the keyboard, centres it in the space that is left, scrolls the texts and the fields, and keeps the buttons in view.

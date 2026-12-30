@@ -14,10 +14,10 @@ A List item is one row of a vertical list: a leading part, a title with an optio
 
 ## When not to use
 
-- **A plain list of checkboxes**: Checkbox `Type=Full-bleed`, `Alignment=Right`. `Trailing=Checkbox` is for a row that needs a leading part, a Chevron or a Detail beside its box. One list never mixes the two: their titles differ in weight.
+- **A plain list of checkboxes**: Checkbox `Type=Full-bleed`, `Alignment=Right`. `Trailing=Checkbox` is for a row that needs a leading part beside its box (`List item control` has no Chevron or Detail). One list never mixes the two: their titles differ in weight.
 
 - **Do**: A plain checklist: Checkbox rows, Alignment=Right.
-- **Don't**: List item rows for a plain checklist: Trailing=Checkbox is for a row that needs a leading part, a Chevron or a Detail.
+- **Don't**: List item rows for a plain checklist: Trailing=Checkbox is for a row that needs a leading part.
 
 - A form's consent box: Checkbox `Type=Inset`.
 - Data compared across columns under headers: a [Table](table.md) (Carbon: more than one column header is a Structured list or a data table).
@@ -78,7 +78,7 @@ A List item is one row of a vertical list: a leading part, a title with an optio
 - **Do**: One indicator per row, here a star for a fund the user follows.
 - **Don't**: Four glyphs on one row: when a row needs this many, split it into rows.
 
-- **Detail** is the row's current value (`ภาษา` · `ไทย`), one line; a date never truncates. **Pop-up** shows the chosen option and opens the choice in place (iOS's pop-up button). **Button** is a Link for a second action beside the row's own.
+- **Detail** is the row's current value (`ภาษา` · `ไทย`), one line; a date never truncates. **Pop-up** shows the chosen option and opens the choice in place (iOS's pop-up button). **Button** is a Link, and the only thing in its row that can be tapped: the row itself does nothing.
 
 ## Controls and selection
 

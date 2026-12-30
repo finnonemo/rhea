@@ -79,11 +79,11 @@ Container              radius 16, with a border inside its edge
 | **Warning** | `triangle-exclamation` |
 | **Error** | `circle-exclamation` |
 | **Info** | `circle-info` |
-| **Caution major** | `circle-check` |
-| **Caution minor** | `circle-check` |
+| **Caution major** | `diamond-exclamation` |
+| **Caution minor** | `diamond-exclamation` |
 
 - Icons are Font Awesome Sharp Solid.
-- Success and both Cautions share one glyph, and Artwork=None has none. So the words must always say how things stand.
+- Both Cautions share one glyph, and Artwork=None has none. So the words must always say how things stand.
 
 ## Typography
 
@@ -129,7 +129,7 @@ Container              radius 16, with a border inside its edge
 - Beside Close there is no padding: the space inside its own 48 × 48 takes its place.
 - The text takes the width that is left. The Description wraps; write for three lines at most on a phone.
 - The Tag follows the Title's last word, and goes to the next line when both don't fit.
-- **A Title that doesn't fit on one line** wraps in code. **Open question 1**
+- **A Title that doesn't fit on one line** wraps to the next. It is never cut.
 - At the largest text sizes, put the action under the text, so that the words keep their width.
 - There is no Skeleton.
 
@@ -155,14 +155,14 @@ The banner itself has no hover, pressed, focus or disabled look, and a tap on it
 | Warning, Caution | when the cause is gone, or on Close, if the page still makes sense without it |
 | Info, Success | on Close, when the cause is gone, or after a number of times that your product sets |
 
-- **Open question 5** covers the Cautions.
+- **Open question 4** covers the Cautions.
 - It never leaves on a timer. That is a Snackbar.
 - When the state changes, change the Status and the words in the same banner.
 - The link opens a page or a sheet and changes nothing. The action does the work.
 
 **Motion**
 
-A banner that loads with the page doesn't move. One that comes or goes later moves like this. **Open question 2**
+A banner that loads with the page doesn't move. One that comes or goes later moves like this. **Open question 1**
 
 | Change | Web and Android | Reduced motion |
 |---|---|---|
@@ -173,7 +173,7 @@ On iOS, use the `.smooth` spring. The banner gives no haptic.
 
 ## Accessibility
 
-**When it is announced.** Announced means that a screen reader says it at once, wherever the user is. **Open question 3**
+**When it is announced.** Announced means that a screen reader says it at once, wherever the user is. **Open question 2**
 
 | The banner | Announced | Web | iOS | Android |
 |---|---|---|---|---|
@@ -198,7 +198,7 @@ On iOS, use the `.smooth` spring. The banner gives no haptic.
 - The link and the button are read alone, so their words must make sense alone: "ดูตารางราคา", not "คลิกที่นี่".
 - **Keyboard:** Tab reaches the link and the action. The banner adds no keys of its own.
 - **Focus:** showing a banner never moves focus.
-- **When Close removes it**, don't let focus fall to the top of the document. **Open question 4**
+- **When Close removes it**, don't let focus fall to the top of the document. **Open question 3**
 
 ## Example
 
@@ -310,8 +310,7 @@ If this banner has a link, put it beside the element with the role, not inside i
 
 ## Open questions
 
-1. **A long Title.** In the design the Title stays on one line, and a longer one is cut at the banner's edge. The design's own rule for enlarged text says that nothing is cut. This draft asks writers for a short Title and lets it wrap in code.
-2. **Motion.** The design gives the banner none. This draft uses the design's times for a small part that opens in the page.
-3. **When it is announced.** The design doesn't say. This draft announces only a banner that appears or changes while the user is on the page: politely, or at once for an Error that follows the user's action.
-4. **Focus after Close.** The design doesn't say. This draft moves focus to the next element after the banner that takes focus, or else to the heading of the section it was in.
-5. **When a Caution leaves.** The design has a rule for the other four Statuses, and none for the Cautions. This draft gives them the Warning's.
+1. **Motion.** The design gives the banner none. This draft uses the design's times for a small part that opens in the page.
+2. **When it is announced.** The design doesn't say. This draft announces only a banner that appears or changes while the user is on the page: politely, or at once for an Error that follows the user's action.
+3. **Focus after Close.** The design doesn't say. This draft moves focus to the next element after the banner that takes focus, or else to the heading of the section it was in.
+4. **When a Caution leaves.** The design has a rule for the other four Statuses, and none for the Cautions. This draft gives them the Warning's.

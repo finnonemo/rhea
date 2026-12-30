@@ -77,13 +77,13 @@ Always a title: it tells the user, and a screen reader, where they are (Base, Us
 ## Dismissing
 
 - **Always an explicit way out**: an X or Close in the Header, or Cancel in the Footer. A swipe down, a tap on the dimming and Esc close it too, but only as extras: some users never find them (Base, Dismissal).
-- **Unsaved changes**: a swipe down on a sheet with unsaved changes asks first, with an [Action Sheet](action-sheet.md) on iOS (HIG).
+- **Unsaved changes**: a sheet with unsaved changes always asks before it closes, on every platform and whichever way the user leaves: X or Close, Cancel, a swipe down, Esc, Back or a tap on the dimming. It asks with an [Action Sheet](action-sheet.md): discard the changes, or stay. With nothing changed it closes at once.
 - Done is always paired with Close, or with Back on a later step, and never all three (HIG, iOS). On `iOS=False`, the X on the trailing side (Base: dismiss X on the right) and the action in the Footer.
 
-- **Do**: an X in the Header closes the sheet without saving.
+- **Do**: an X in the Header closes the sheet, and asks first when there are unsaved changes.
 - **Don't**: no X and no Cancel: only a swipe or a tap on the dimming closes it.
 
-- **Do**: iOS: Close on the leading side, Done on the trailing side, so the user can leave without saving.
+- **Do**: iOS: Close on the leading side, Done on the trailing side, so saving isn't the only way out.
 - **Don't**: Done alone: saving looks like the only way out.
 
 ## Long content

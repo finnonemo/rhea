@@ -40,7 +40,7 @@ Sheet                    the surface, with a shadow
 
 ## Color
 
-![A Medium sheet over a dimmed screen in Light and Dark, with the tokens of the scrim, the surface, the grabber, the title and the grey header button](pictures/sheet-color.png)
+![A Medium sheet over a dimmed screen in Light and Dark, with the tokens of the scrim, the surface, the grabber, the title and Close](pictures/sheet-color.png)
 
 | Part | Token |
 | --- | --- |
@@ -52,8 +52,7 @@ Sheet                    the surface, with a shadow
 | **Line** over the footer, 1 high | `--border-subtle` |
 | **Scrim**, over the whole screen | `--miscellaneous-overlay` |
 
-- **In every picture on this page, the two header buttons are stand-ins.** Yours has Close at the trailing end, in the grey of the left button, and nothing at the leading end unless a step goes back. **Open question 1**
-- Close is the Secondary Medium [Icon button](icon-button.md). Its hover, pressed and focus looks are on that page.
+- Close is the Secondary Medium [Icon button](icon-button.md): grey, at the trailing end. The leading end is empty unless a step goes back. Its hover, pressed and focus looks are on that page.
 - One Primary button in a sheet at most, in the Footer.
 
 ## Typography
@@ -101,12 +100,12 @@ Sheet                    the surface, with a shadow
 - The 52 above a Large sheet is Android's status bar in the design file. Use the real height of the status bar there, and 52 on the web.
 - The footer's buttons are Large [Buttons](button.md), 56 high. Stacked: Primary, then Cancel under it. In a row: at the trailing end, Primary last.
 - The line over the footer shows only while content scrolls under it.
-- The centred sheet has a scrim too, and no Grabber. **Open question 2**
+- The centred sheet has a scrim too, and no Grabber. **Open question 1**
 - There is no Skeleton. The content brings its own.
 
 **Safe area and keyboard**
 
-- The surface goes down to the edge of the screen, behind the system's gesture bar. The Footer's buttons, or the end of the Content, stay above it. **Open question 3**
+- The surface goes down to the edge of the screen, behind the system's gesture bar. The Footer's buttons, or the end of the Content, stay above it. **Open question 2**
 - When the keyboard opens, the Footer sits on top of it, and the field in use scrolls into view.
 
 **What is over what**, from the bottom:
@@ -115,7 +114,7 @@ Sheet                    the surface, with a shadow
 2. The scrim, which covers all of it.
 3. The Sheet. **One at a time:** to open another, close this one first.
 4. An [Alert](alert.md) with its own scrim, over the Sheet.
-5. The [System banner](system-banner.md), if one is showing: it stays in view above them all and isn't dimmed. **Open question 4**
+5. The [System banner](system-banner.md), if one is showing: it stays in view above them all and isn't dimmed. **Open question 3**
 
 ## Behaviour
 
@@ -123,18 +122,18 @@ Sheet                    the surface, with a shadow
 
 | The user | Modal | Non-modal |
 |---|---|---|
-| Taps Close or Cancel | closes, saves nothing | the same |
+| Taps Close or Cancel | closes | the same |
 | Taps the Primary | checks, saves, then closes | the same |
-| Swipes a bottom sheet down | closes, saves nothing | the same |
-| Presses Escape, goes Back on Android, or makes the two-finger scrub in VoiceOver | closes, saves nothing | the same |
-| Taps outside | closes, saves nothing | uses the screen behind; the sheet stays |
+| Swipes a bottom sheet down | closes | the same |
+| Presses Escape, goes Back on Android, or makes the two-finger scrub in VoiceOver | closes | the same |
+| Taps outside | closes | uses the screen behind; the sheet stays |
 
-- **With changes that aren't saved**, ask first with an Action Sheet, and don't close yet. **Open question 5**
+- **With changes that aren't saved**, every one of these but the Primary asks first, on every platform: show an Action Sheet with two choices, discard the changes or stay, and keep the sheet open behind it. With nothing changed, close at once.
 - **With an Alert open over it**, Escape or Back closes only the Alert, and focus goes back into the Sheet. Make the Sheet inert too while the Alert is open.
 
 **The two heights (detents)**
 
-- Drag the Grabber or the Header to move the sheet. Let go, and it goes to a height or closes. **Open question 6**
+- Drag the Grabber or the Header to move the sheet. Let go, and it goes to a height or closes. **Open question 4**
 - **Without dragging:** the Grabber is a button. A tap, Enter or Space moves the sheet to the other height, and Close closes it. So nobody has to drag.
 - With one height only, leave the Grabber out.
 
@@ -147,7 +146,7 @@ Sheet                    the surface, with a shadow
 **Checking and waiting**
 
 - When an entry is wrong, the sheet stays open and the [field](text-field.md) shows its Error. Check a field when the user leaves it, never before they type. A problem that isn't in one field goes in an In-line banner at the top of the Content.
-- For a short wait, show Loading on the Primary. For a long one, cover the Content with a loading state and turn the Primary off. **Open question 9** covers closing the sheet while it waits.
+- For a short wait, show Loading on the Primary. For a long one, cover the Content with a loading state and turn the Primary off. **Open question 7** covers closing the sheet while it waits.
 
 **Motion**
 
@@ -165,7 +164,7 @@ Sheet                    the surface, with a shadow
 **Large text**
 
 - The Header grows with its Title, and the Content scrolls. Nothing is cut except a Title past its last line, so put the words that matter first.
-- When little room is left for the Content, see **Open question 7**.
+- When little room is left for the Content, see **Open question 5**.
 
 ## Accessibility
 
@@ -179,14 +178,14 @@ Sheet                    the surface, with a shadow
 | Scrim | no role and no Tab stop | the system's | the system's |
 
 - **What is read when it opens:** the Title, then the item that has focus. After a change of height: "Expanded" or "Collapsed", from the Grabber's own state. Don't add a live region.
-- **Where focus starts:** on the first control in the sheet. **Open question 8**
+- **Where focus starts:** on the first control in the sheet. **Open question 6**
 - **Focus trap, modal:** Tab and Shift+Tab go round the sheet and never leave it. Make the page behind inert (`inert` on the web), so that a screen reader can't reach it either.
 - **Non-modal:** no trap, no `inert` and no `aria-modal`. Tab can leave the sheet.
 - **Order:** the Header, the Content, the Footer.
 - **When it closes,** focus goes back to the element that opened it. If that is gone, move it to the nearest heading.
 - A Title that ends in "…" keeps its full words for a screen reader.
 
-**On iOS,** Close is at the leading end and Done at the trailing end. Always give Done with Close, so that the user can leave without saving. To ask before a swipe loses changes, use `isModalInPresentation` or `.interactiveDismissDisabled()`. For a non-modal sheet, use `.presentationBackgroundInteraction(.enabled)`.
+**On iOS,** Close is at the leading end and Done at the trailing end. Always give Done with Close, so that saving isn't the only way out. To ask before a swipe loses changes, use `isModalInPresentation` or `.interactiveDismissDisabled()`. For a non-modal sheet, use `.presentationBackgroundInteraction(.enabled)`.
 
 ## Example
 
@@ -219,7 +218,7 @@ One way to write it, not the only one.
 - [ ] It rises from the bottom below 988, and is centred and 600 wide from 988.
 - [ ] Close or Cancel is always in view, and there is one Primary at most.
 - [ ] Enter on the Grabber changes the height, and a screen reader says so.
-- [ ] A tap on the scrim, Escape and Back close it; with unsaved changes, they ask first.
+- [ ] Close, Cancel, a swipe down, a tap on the scrim, Escape and Back close it; with unsaved changes, each asks first.
 - [ ] Tab never leaves a modal sheet, and focus goes back to where it was.
 - [ ] The page behind a modal sheet doesn't scroll; behind a non-modal one, it does.
 - [ ] Only the Content scrolls. The Header and the Footer stay.
@@ -244,12 +243,10 @@ One way to write it, not the only one.
 
 ## Open questions
 
-1. **Close's colour.** The design's words ask for a white Close, but its header now draws grey buttons, and the sheet it ships has a back arrow and a navy plus in place of Close. This draft uses the grey one.
-2. **The Grabber on a centred sheet.** The design file shows one, but a centred sheet has one height. This draft leaves it out.
-3. **The bottom safe area.** The design doesn't give it for Android and the web. This draft adds the system's own inset (`env(safe-area-inset-bottom)` on the web) under the Footer's 16.
-4. **The System banner over a Sheet.** The design wants the bar in view above the Sheet, on iOS and Android. A system sheet, an Android dialog window and a web `showModal()` all draw over the app, so put the bar in a layer above them, or draw the Sheet inside the app's own window. On the web this draft does the same and leaves the bar out of the inert part. Tab stays in the Sheet. The design doesn't say how high a Large sheet is then: this draft puts its top at the bar's bottom edge.
-5. **Changes that aren't saved.** The design asks first only for a swipe on iOS, and says that Close leaves without saving. This draft differs: it asks on every platform, and for Close, Cancel, Escape, Back and a tap on the scrim too.
-6. **Where a drag ends.** The design gives no distance. This draft goes to the nearest height, and closes when the sheet is dragged below half of Medium or thrown down fast. On Android, keep the platform's own rule.
-7. **Medium with little room.** The design doesn't say what happens on a short screen or with the largest text. This draft opens at Large when Medium can't show the Header, the Footer and one row of the Content.
-8. **Focus at the start, and on the Grabber.** The design says the first control or the Primary (Cancel when the action is destructive), but not when to use which, nor what the Grabber looks like in focus. This draft starts on Close, or on the first field when the sheet is a form, and puts the Grabber after Close in the Tab order. Its ring is 2 thick with a 2 gap round the bar, in `--focus`. A non-modal sheet takes focus only when the user opened it.
-9. **Closing while it waits.** The design doesn't say. While the Primary is Loading, this draft turns Close and Cancel off, and a swipe, Escape, Back and a tap on the scrim do nothing, as in an Alert. While content loads, all of them work.
+1. **The Grabber on a centred sheet.** The design file shows one, but a centred sheet has one height. This draft leaves it out.
+2. **The bottom safe area.** The design doesn't give it for Android and the web. This draft adds the system's own inset (`env(safe-area-inset-bottom)` on the web) under the Footer's 16.
+3. **The System banner over a Sheet.** The design wants the bar in view above the Sheet, on iOS and Android. A system sheet, an Android dialog window and a web `showModal()` all draw over the app, so put the bar in a layer above them, or draw the Sheet inside the app's own window. On the web this draft does the same and leaves the bar out of the inert part. Tab stays in the Sheet. The design doesn't say how high a Large sheet is then: this draft puts its top at the bar's bottom edge.
+4. **Where a drag ends.** The design gives no distance. This draft goes to the nearest height, and closes when the sheet is dragged below half of Medium or thrown down fast. On Android, keep the platform's own rule.
+5. **Medium with little room.** The design doesn't say what happens on a short screen or with the largest text. This draft opens at Large when Medium can't show the Header, the Footer and one row of the Content.
+6. **Focus at the start, and on the Grabber.** The design says the first control or the Primary (Cancel when the action is destructive), but not when to use which, nor what the Grabber looks like in focus. This draft starts on Close, or on the first field when the sheet is a form, and puts the Grabber after Close in the Tab order. Its ring is 2 thick with a 2 gap round the bar, in `--focus`. A non-modal sheet takes focus only when the user opened it.
+7. **Closing while it waits.** The design doesn't say. While the Primary is Loading, this draft turns Close and Cancel off, and a swipe, Escape, Back and a tap on the scrim do nothing, as in an Alert. While content loads, all of them work.

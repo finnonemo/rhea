@@ -55,9 +55,9 @@ In a bar whose own label names it, a Select may drop the Title and the line unde
 
 | Element | Size | Text style | Font size, px / rem | Line height, px / rem | Weight |
 | --- | --- | --- | --- | --- | --- |
-| **Title** | Large | Headline | 17 / 1.0625 | 24 / 1.5 | 700 |
-| **Title** | Medium | Callout | 16 / 1 | 24 / 1.5 | 700 |
-| **Title** | Small | Subheadline | 15 / 0.9375 | 24 / 1.5 | 700 |
+| **Title** | Large | Headline | 17 / 1.0625 | 24 / 1.5 | 500 |
+| **Title** | Medium | Callout | 16 / 1 | 24 / 1.5 | 400 |
+| **Title** | Small | Subheadline | 15 / 0.9375 | 24 / 1.5 | 400 |
 | **Prompt, value** | Large | Body | 17 / 1.0625 | 24 / 1.5 | 400 |
 | **Prompt, value** | Medium | Callout | 16 / 1 | 24 / 1.5 | 400 |
 | **Prompt, value** | Small | Subheadline | 15 / 0.9375 | 24 / 1.5 | 400 |
@@ -226,4 +226,3 @@ One way to write it, not the only one.
 4. **The list's place and width.** The design says under the field, and no more. This draft makes it as wide as the field and 4 below it, the gap a Selection tag keeps from its menu.
 5. **The role of your own button.** The design names a button that opens a list, and moves focus into the list. This draft adds `role="combobox"`, so that Error and Read-only can be read out. With that role, focus stays on the button.
 6. **Keys.** The design doesn't list any. The table is this draft's.
-7. **The Title's weight.** It is bold here, and Medium or Regular in Text field, so the two don't match in one form. This page shows the design as it is now.
