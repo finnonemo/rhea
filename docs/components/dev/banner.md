@@ -24,7 +24,7 @@ An In-line banner is a message about one page or one feature. It sits in the pag
 | turn the setting it is about on or off | Toggle |
 | do two things that an icon alone makes clear | 2 Icon Buttons; one action is better |
 
-For a long button label or two buttons, use a Contextual banner, which gives them a line of their own. For the whole app, use a [System banner](system-banner.md). For feedback on what the user just did, use a [Snackbar](snackbar.md).
+For a long button label or two buttons, use a [Contextual banner](contextual-banner.md), which gives them a line of their own. For the whole app, use a [System banner](system-banner.md). For feedback on what the user just did, use a [Snackbar](snackbar.md).
 
 ## Anatomy
 

@@ -104,7 +104,7 @@ Touch target          at least 48 × 48, invisible
 
 ## Behaviour
 
-- **Tooltip, web only:** show the name in a [Tooltip](../tooltip.md) after 100 ms of hover, and at once on keyboard focus. Close it 300 ms after the pointer leaves the button and the tip, and at once on blur or Esc.
+- **Tooltip, web only:** show the name in a [Tooltip](tooltip.md) after 100 ms of hover, and at once on keyboard focus. Close it 300 ms after the pointer leaves the button and the tip, and at once on blur or Esc.
 - A phone has no tooltip. There the icon alone must say what it does, or use a Button with a label.
 - **A button that turns something on and off**, such as sound: keep one name and set `aria-pressed`, or change the name with the icon ("ปิดเสียง", then "เปิดเสียง"). Don't do both. **Open question 1**
 - **Danger:** the tap on Secondary Danger opens a confirmation. It doesn't delete yet.

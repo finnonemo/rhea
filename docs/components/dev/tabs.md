@@ -73,7 +73,7 @@ Tab panel                the content of the selected tab
 
 - The typeface is Finnomena Trek. Use rem in code, so that text follows the reader's own size.
 - The weight stays Regular when selected, so tabs don't move.
-- The icon is from Font Awesome Sharp Solid, 15, in the box of a 24 line. The count is a [Badge](../badge.md).
+- The icon is from Font Awesome Sharp Solid, 15, in the box of a 24 line. The count is a [Badge](badge.md).
 
 ## Structure and size
 

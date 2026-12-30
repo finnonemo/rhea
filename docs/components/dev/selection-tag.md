@@ -14,7 +14,7 @@ A Selection tag is a word or two that the user taps to choose, usually one of a 
 | Take back something the user entered | Removable tag: an `xmark` after the Label; only the `xmark` acts |
 
 - One job for each tag. Never put a menu and a remove on the same one.
-- A word that nobody taps is a Display tag. A form's choice or an agreement is a [Checkbox](checkbox.md). Two to five views with one always on are a [Segmented control](segmented-control.md).
+- A word that nobody taps is a [Display tag](display-tag.md). A form's choice or an agreement is a [Checkbox](checkbox.md). Two to five views with one always on are a [Segmented control](segmented-control.md).
 
 Choose one Hierarchy, one Color and one Size for a group. Secondary is the usual Hierarchy; Primary is for the main filter row of a view; Tertiary is the quietest.
 
