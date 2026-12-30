@@ -84,10 +84,10 @@ The trigger is the Tertiary Default Medium [Icon button](icon-button.md) with `e
 | Part | Width | Padding top, bottom | Padding left, right | Radius |
 | --- | --- | --- | --- | --- |
 | **Menu** | 238 | 10 | 16 `--spacing-05` | 12 `--radius-md` |
-| **Section title** | fills the menu | 4 `--spacing-02`, 8 `--spacing-03` | 8 `--spacing-03` | none |
+| **Section title** | fills the menu | 4 `--spacing-02`, 8 `--spacing-03` | 6, 8 `--spacing-03` | none |
 | **Separator** | fills the menu | 10 | 8 `--spacing-03` | none; the line is 1 high |
 
-- The sample rows show each kind of row. They are not in a good order: see the rules above.
+- The sample rows show each kind of row, with Danger last. A Section title starts where the text of a row with no Symbol does.
 - In px, with the token's name in code where it has one. The menu is always this wide; its height follows its rows.
 - A Section title has the smaller space above it. It stays on one line and ends in "…".
 

@@ -10,7 +10,7 @@ An Icon button shows no words. **Give every one a name** for a screen reader: se
 | Need | Use |
 |---|---|
 | Most icon actions | Secondary Default |
-| Inside a surface that has its own edge: a bar, a banner, a sheet header, a list row | Tertiary Default |
+| Inside a surface that has its own edge: a bar, a banner, a list row. Not a sheet's Close, which is Secondary Default | Tertiary Default |
 | The one main action of a screen, such as add | Primary Default |
 | A branded moment | Primary Brand |
 | Start a deletion, then confirm it | Secondary Danger |
