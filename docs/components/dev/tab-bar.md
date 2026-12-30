@@ -30,7 +30,7 @@ Bar                      full width, at the bottom edge, over the content; no fi
 
 ## Color
 
-![A tab bar with a Search button and one with a Prominent button, in Light and Dark, with the tokens of the surface, the selected pill, the icons and the titles. The Dark bars show the same placeholder icon and title on every tab](pictures/tab-bar-color.png)
+![A tab bar with a Search button and one with a Prominent button, in Light and Dark, with the tokens of the surface, the selected pill, the icons and the titles](pictures/tab-bar-color.png)
 
 | Part | Fill | Icon | Title |
 | --- | --- | --- | --- |
